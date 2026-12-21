@@ -14,7 +14,7 @@ A large shadow library can publish its holdings through more than one layer: bul
 | Provider records for content-addressed copies (for example, on IPFS) | being researched; nothing measured yet |
 | Other layers | none measured yet |
 
-In case 1 the catalog is ATor's `torrentlist_combined.json`, pinned to one commit and checked by its SHA-256 in the recount, the restore drill and the build of the second snapshot. It lists each torrent's info-hash, collection, size, status and the size of its .torrent file.
+In case 1 the catalog is `torrentlist_combined.json` from ATor, a public seeder-health dashboard for the library's torrents, pinned to one commit and checked by its SHA-256 in the recount, the restore drill and the build of the second snapshot. It lists each torrent's info-hash, collection, size, status and the size of its .torrent file.
 
 ## 2. Gather what can be verified, without content
 
@@ -28,7 +28,7 @@ A snapshot freezes the descriptors held at one moment into a directory that, wit
 
 ## 4. Restore drill
 
-Copy a snapshot to a second machine, leave the original machine out of it, and work in a test environment with no network connection: check the copy's hashes against a separately kept record, run separately written check scripts against the copy and the pinned catalog and compare them with each other, rebuild the test server's index from the manifest, and serve and verify every descriptor over loopback. Time each step.
+Copy a snapshot to a second machine, leave the original machine out of it, and work in a test environment with no network connection: check the copy's hashes against a separately kept record, run separately written check scripts against the copy and the pinned catalog and compare their results with each other, rebuild the test server's index from the manifest, and serve and verify every descriptor over loopback. Time each step.
 
 ## 5. Test that ordinary clients can use a snapshot
 

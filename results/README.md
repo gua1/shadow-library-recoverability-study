@@ -46,7 +46,7 @@ Reading `client-timing.json`:
 - Per-connection counts and first-attempt times for the raw client can include the previous descriptor's connection, because the window that assigns connections to a descriptor opens 2 ms early; some first-attempt times are negative for that reason. The stage times are not affected.
 - In the failing Transmission runs, the last row can include the next run's first connection.
 - In `tr-ns-utp-clear`, the summary keeps six failure entries for ten failed tests; why four have none is not known.
-- Millisecond figures carry some noise from other load on the machine. The second-scale delays repeated across descriptors run under the same settings.
+- Millisecond figures carry some noise from other load on the machine. Delays of about a second or longer repeated across descriptors run under the same settings.
 
 ## License
 

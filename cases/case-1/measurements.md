@@ -12,7 +12,7 @@ Types of evidence on this page:
 
 The tables and the text beside them identify documented, inferred, modeled and synthetic figures.
 
-Terms: a **swarm** is the set of peers sharing one torrent, and a **seeder** is a peer that says it has all of it. A torrent is identified by its **info-hash**, the SHA-1 of its descriptor (every torrent in case 1 is BitTorrent v1). The **DHT** is the trackerless network clients use to find peers. **Loopback** means a program talking to another program on the same machine, with nothing sent over a network.
+Terms: a torrent's **descriptor** is its info dictionary, the part of a .torrent file that names its files and carries its piece hashes. A **swarm** is the set of peers sharing one torrent, and a **seeder** is a peer that says it has all of it. A torrent is identified by its **info-hash**, the SHA-1 of its descriptor (every torrent in case 1 is BitTorrent v1). The **DHT** is the trackerless network clients use to find peers. **Loopback** means a program talking to another program on the same machine, with nothing sent over a network.
 
 ## The catalog
 
@@ -161,7 +161,7 @@ Peers advertising nearly complete copies of all three were seen, but none upload
 
 The study's test server answers metadata requests (the BitTorrent extension for fetching a torrent's descriptor from peers, BEP 9) from a snapshot and nothing else: it advertises no pieces, never sends content, and does not support protocol encryption. All of these tests ran on one machine, in a test environment with no network connection, against a local test tracker where one was needed.
 
-241 descriptors from R2, spread evenly by size rank from 138 bytes to 15,118,905 bytes, with the second largest added so that both descriptors over 8 MiB are in, were fetched one at a time by each client. libtorrent was given the server's address directly; aria2 and Transmission found it through the local test tracker. Each client otherwise ran with its default settings apart from these and any change a row names: for libtorrent, listening on loopback with DHT, local discovery, UPnP and NAT-PMP off; for aria2, DHT, local discovery and peer exchange off, metadata-only mode, a 20 s stop timeout and a debug log; for Transmission, DHT, local discovery, peer exchange and port forwarding off. Every real-snapshot result in this section comes from one run. Times are for successful fetches.
+241 descriptors from R2, spread evenly by size rank from 138 bytes to 15,118,905 bytes, with the second largest added so that both descriptors over 8 MiB are in, were tested one at a time with each client. libtorrent was given the server's address directly; aria2 and Transmission found it through the local test tracker. Each client otherwise ran with its default settings apart from these and any change a row names: for libtorrent, listening on loopback with DHT, local discovery, UPnP and NAT-PMP off; for aria2, DHT, local discovery and peer exchange off, metadata-only mode, a 20 s stop timeout and a debug log; for Transmission, DHT, local discovery, peer exchange and port forwarding off. Every real-snapshot result in this section comes from one run. Times are for successful fetches.
 
 | Run | When (UTC) |
 |---|---|
@@ -192,7 +192,7 @@ Changing `tick_interval` (25 ms to 1,000 ms) or `connection_speed`, or turning t
 
 </details>
 
-**aria2.** Five option settings were tried (three options). None removed the one-second plaintext retry while still fetching: the two that require encryption remove the retry by forbidding plaintext, so nothing is fetched from this server. On both real descriptors over 8 MiB (15,118,905 and 9,120,526 bytes), aria2 received the server's metadata size, logged it as 0, and stopped without sending a request. The exact limit, 8,388,608 bytes accepted and one byte more refused, was measured on synthetic data (below).
+**aria2.** Five settings of three options were tried. None removed the one-second plaintext retry while still fetching: the two that require encryption remove the retry by forbidding plaintext, so nothing is fetched from this server. On both real descriptors over 8 MiB (15,118,905 and 9,120,526 bytes), aria2 received the server's metadata size, logged it as 0, and stopped without sending a request. The exact limit, 8,388,608 bytes accepted and one byte more refused, was measured on synthetic data (below).
 
 **Transmission.** Transmission was tested as its command-line client, transmission-cli 4.0.5. With its peer at the loopback address, it never opened a connection: its source code treats any 127.x.x.x address as one it will not connect to (documented). The working configuration gave it a second test address on the same machine, with uTP off and encryption "clear preferred", and fetched 241 of 241. A control in the same setup with the loopback peer address fetched 0 of 3. The other settings tried (3 to 10 descriptors each) failed in different ways:
 
@@ -207,7 +207,7 @@ Why the plaintext retry never asks for metadata is not known. Transmission's own
 
 ### The test server itself
 
-It stayed up through every malformed input tried. After being killed mid-transfer and restarted, it was listening again in about 0.10 s; the interrupted fetch had to start over. Two weaknesses were found. First, while 2,100 connections that never sent anything were held open, a normal fetch timed out after 30 s, because a 2,000-connection limit is taken before the handshake is read; with the server's 120 s idle timeout, such a lockout could last up to about 120 s (inferred from the setting). Second, a metadata request that arrives before the peer's extension handshake is dropped without a reply; none of the three clients sends one that early.
+It stayed up through every malformed input tried. After being killed mid-transfer and restarted, it was listening again in about 0.10 s; the interrupted fetch had to start over. Two weaknesses were found. First, while 2,100 connections that never sent anything were held open, a normal fetch timed out after 30 s, because each connection counts toward the 2,000-connection limit before the server reads the handshake; with the server's 120 s idle timeout, such a lockout could last up to about 120 s (inferred from the setting). Second, a metadata request that arrives before the peer's extension handshake is dropped without a reply; none of the three clients sends one that early.
 
 <details>
 <summary>Memory and CPU</summary>
@@ -219,7 +219,7 @@ It stayed up through every malformed input tried. After being killed mid-transfe
 | 10,000 | 23.6 MiB | 23.7 MiB | 25.2 s | 112.0 s | 10,000 of 10,000 |
 | 20,385 (all of R2, 7.95 GB) | 29.7 MiB | 29.8 MiB | 48.8 s | 172.6 s | 20,385 of 20,385 |
 
-The largest memory increase seen while serving was 0.36 MiB. That memory is mostly the index and the interpreter, and stays flat because each 16 KiB block is read from the pack when it is asked for, is inferred.
+The largest memory increase seen while serving was 0.36 MiB. The study infers that the index and interpreter account for most of the server's memory use and that memory use stays flat because the server reads each 16 KiB block from the pack on request.
 
 </details>
 

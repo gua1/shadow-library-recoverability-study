@@ -1,8 +1,10 @@
 # What survives when a shadow library goes dark
 
-This repository measures what is still reachable of a large shadow library after its site goes offline, and tests whether a verified copy of what is reachable can be restored and used. It is written as a method to repeat for other libraries, one case at a time. Case 1, Anna's Archive, which went offline in mid-December 2026, is the first.
+This repository measures how much of a large shadow library's BitTorrent metadata is still reachable after its site goes offline, and tests whether a verified copy of what is reachable can be restored and used. It is written as a method to repeat for other libraries, one case at a time. Case 1, Anna's Archive, which went offline in mid-December 2026, is the first.
 
 ## Case 1 in short
+
+A descriptor is the part of a .torrent file that names its files and carries its piece hashes; a snapshot is a frozen, checksummed set of descriptors. Both are explained under [How it works](#how-it-works).
 
 | Question | Answer so far |
 |---|---|
@@ -27,7 +29,7 @@ A large library of this kind can publish through several layers. So far the meth
 
 ## Boundaries
 
-No book or paper content, .torrent file, magnet link or list of info-hashes is published here, and the study has not downloaded any book or paper content. The test server that serves descriptors has only been run on closed test setups and has not been offered to the public; the study's cache of recently seen peers has only been simulated. Nothing here describes an individual peer: only counts and other totals are published. This is an independent study.
+No book or paper content, .torrent file, magnet link or list of info-hashes is published here, and the study has not downloaded any book or paper content. The test server that serves descriptors has only been run on closed test setups and has not been offered to the public; the study's experimental cache of recently seen peers, for finding seeders that come and go, has only been simulated. Nothing here describes an individual peer: only counts and other totals are published. This is an independent study.
 
 ## License
 
