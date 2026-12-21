@@ -1,0 +1,4949 @@
+{
+ "stage_summary": {
+  "raw-traced": {
+   "label": "raw-traced",
+   "kind": "raw",
+   "note": "raw requester, staged responder, both under strace",
+   "tested": 241,
+   "ok": 241,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 1,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 241,
+     "median": 1,
+     "p95": 1,
+     "min": 1,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 241,
+     "median": 0.000927,
+     "p95": 0.005023,
+     "min": -0.001976,
+     "max": 0.027708
+    },
+    "connect_s": {
+     "n": 241,
+     "median": 0.000937,
+     "p95": 0.005023,
+     "min": 0.00057,
+     "max": 0.027708
+    },
+    "handshake_s": {
+     "n": 241,
+     "median": 0.000124,
+     "p95": 0.000617,
+     "min": 9e-05,
+     "max": 0.006174
+    },
+    "ext_s": {
+     "n": 241,
+     "median": 0.000564,
+     "p95": 0.003576,
+     "min": 0.000345,
+     "max": 0.007098
+    },
+    "firstreq_s": {
+     "n": 241,
+     "median": 0.000427,
+     "p95": 0.041972,
+     "min": 1.9e-05,
+     "max": 0.049744
+    },
+    "transfer_s": {
+     "n": 241,
+     "median": 0.002578,
+     "p95": 0.05299,
+     "min": 6.8e-05,
+     "max": 0.2928
+    },
+    "verify_s": {
+     "n": 241,
+     "median": 0.000745,
+     "p95": 0.008439,
+     "min": 0.000245,
+     "max": 0.051645
+    },
+    "req_gap_ms": {
+     "n": 232,
+     "median": 0.332194,
+     "p95": 1.056,
+     "min": 0.190667,
+     "max": 2.3505
+    },
+    "total_s": {
+     "n": 241,
+     "median": 0.007979,
+     "p95": 0.085406,
+     "min": 0.001865,
+     "max": 0.346803
+    },
+    "c_connect_s": {
+     "n": 241,
+     "median": 0.00037,
+     "p95": 0.002711,
+     "min": 0.000229,
+     "max": 0.008367
+    },
+    "c_handshake_s": {
+     "n": 241,
+     "median": 0.000695,
+     "p95": 0.005347,
+     "min": 0.000401,
+     "max": 0.028058
+    },
+    "c_ext_s": {
+     "n": 241,
+     "median": 0.000376,
+     "p95": 0.001731,
+     "min": 0.000253,
+     "max": 0.003547
+    },
+    "c_firstreq_s": {
+     "n": 241,
+     "median": 0.000107,
+     "p95": 0.000598,
+     "min": 7.2e-05,
+     "max": 0.002002
+    },
+    "c_transfer_s": {
+     "n": 241,
+     "median": 0.00461,
+     "p95": 0.082258,
+     "min": 0.000412,
+     "max": 0.321578
+    },
+    "c_verify_s": {
+     "n": 241,
+     "median": 9.7e-05,
+     "p95": 0.003125,
+     "min": 2.8e-05,
+     "max": 0.021338
+    },
+    "c_total_s": {
+     "n": 241,
+     "median": 0.007979,
+     "p95": 0.085406,
+     "min": 0.001865,
+     "max": 0.346803
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 0.346803,
+    "transfer_s": 0.2928,
+    "nreq": 923,
+    "req_gap_ms": 0.31753
+   }
+  },
+  "raw-untraced": {
+   "label": "raw-untraced",
+   "kind": "raw",
+   "note": "raw requester, staged responder, no strace",
+   "tested": 241,
+   "ok": 241,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 241,
+     "median": 2,
+     "p95": 3,
+     "min": 1,
+     "max": 4
+    },
+    "first_attempt_s": {
+     "n": 241,
+     "median": -0.000806,
+     "p95": 0.000458,
+     "min": -0.001997,
+     "max": 0.003236
+    },
+    "connect_s": {
+     "n": 241,
+     "median": 0.0002,
+     "p95": 0.000591,
+     "min": 0.000132,
+     "max": 0.003236
+    },
+    "handshake_s": {
+     "n": 241,
+     "median": 3.1e-05,
+     "p95": 6.9e-05,
+     "min": 2.3e-05,
+     "max": 0.000229
+    },
+    "ext_s": {
+     "n": 241,
+     "median": 0.000108,
+     "p95": 0.000208,
+     "min": 7.9e-05,
+     "max": 0.001234
+    },
+    "firstreq_s": {
+     "n": 241,
+     "median": 4.6e-05,
+     "p95": 0.041368,
+     "min": 1.6e-05,
+     "max": 0.045522
+    },
+    "transfer_s": {
+     "n": 241,
+     "median": 0.00064,
+     "p95": 0.015975,
+     "min": 5.9e-05,
+     "max": 0.085478
+    },
+    "verify_s": {
+     "n": 241,
+     "median": 0.000132,
+     "p95": 0.002953,
+     "min": 4.7e-05,
+     "max": 0.015153
+    },
+    "req_gap_ms": {
+     "n": 232,
+     "median": 0.095625,
+     "p95": 0.16025,
+     "min": 0.072909,
+     "max": 0.5708
+    },
+    "total_s": {
+     "n": 241,
+     "median": 0.001701,
+     "p95": 0.045452,
+     "min": 0.000579,
+     "max": 0.101166
+    },
+    "c_connect_s": {
+     "n": 241,
+     "median": 6.3e-05,
+     "p95": 0.000157,
+     "min": 4.1e-05,
+     "max": 0.002052
+    },
+    "c_handshake_s": {
+     "n": 241,
+     "median": 0.000169,
+     "p95": 0.00059,
+     "min": 5e-05,
+     "max": 0.003184
+    },
+    "c_ext_s": {
+     "n": 241,
+     "median": 3.1e-05,
+     "p95": 6.8e-05,
+     "min": 1.6e-05,
+     "max": 0.000179
+    },
+    "c_firstreq_s": {
+     "n": 241,
+     "median": 1.7e-05,
+     "p95": 2.3e-05,
+     "min": 8e-06,
+     "max": 4.1e-05
+    },
+    "c_transfer_s": {
+     "n": 241,
+     "median": 0.001068,
+     "p95": 0.0448,
+     "min": 0.000152,
+     "max": 0.085548
+    },
+    "c_verify_s": {
+     "n": 241,
+     "median": 9e-05,
+     "p95": 0.002888,
+     "min": 1.7e-05,
+     "max": 0.01513
+    },
+    "c_total_s": {
+     "n": 241,
+     "median": 0.001701,
+     "p95": 0.045452,
+     "min": 0.000579,
+     "max": 0.101166
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 0.101166,
+    "transfer_s": 0.085478,
+    "nreq": 923,
+    "req_gap_ms": 0.092666
+   }
+  },
+  "raw-origresp": {
+   "label": "raw-origresp",
+   "kind": "raw",
+   "note": "raw requester against the unmodified responder (client-side times only)",
+   "tested": 241,
+   "ok": 241,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 241,
+     "median": 0,
+     "p95": 0,
+     "min": 0,
+     "max": 0
+    },
+    "total_s": {
+     "n": 241,
+     "median": 0.001126,
+     "p95": 0.021312,
+     "min": 0.000363,
+     "max": 0.10041
+    },
+    "c_connect_s": {
+     "n": 241,
+     "median": 4.8e-05,
+     "p95": 0.000115,
+     "min": 3.8e-05,
+     "max": 0.003564
+    },
+    "c_handshake_s": {
+     "n": 241,
+     "median": 0.000125,
+     "p95": 0.000295,
+     "min": 0.000109,
+     "max": 0.031007
+    },
+    "c_ext_s": {
+     "n": 241,
+     "median": 2.4e-05,
+     "p95": 3.9e-05,
+     "min": 1.7e-05,
+     "max": 0.000525
+    },
+    "c_firstreq_s": {
+     "n": 241,
+     "median": 1.7e-05,
+     "p95": 2.2e-05,
+     "min": 8e-06,
+     "max": 2.6e-05
+    },
+    "c_transfer_s": {
+     "n": 241,
+     "median": 0.00076,
+     "p95": 0.015937,
+     "min": 0.000125,
+     "max": 0.083215
+    },
+    "c_verify_s": {
+     "n": 241,
+     "median": 7.9e-05,
+     "p95": 0.002917,
+     "min": 1.4e-05,
+     "max": 0.016785
+    },
+    "c_total_s": {
+     "n": 241,
+     "median": 0.001126,
+     "p95": 0.021312,
+     "min": 0.000363,
+     "max": 0.10041
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 0.10041,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "lt213-timeline": {
+   "label": "lt213-timeline",
+   "kind": "lt",
+   "note": "",
+   "tested": 3,
+   "ok": 3,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2,
+   "nonbt_first_total": 3,
+   "stages": {
+    "n_conn": {
+     "n": 3,
+     "median": 2,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 3,
+     "median": 4.950851,
+     "p95": 4.95715,
+     "min": 4.502833,
+     "max": 4.95715
+    },
+    "connect_s": {
+     "n": 3,
+     "median": 5.95072,
+     "p95": 5.957717,
+     "min": 5.501217,
+     "max": 5.957717
+    },
+    "handshake_s": {
+     "n": 3,
+     "median": 0.000158,
+     "p95": 0.000313,
+     "min": 0.000142,
+     "max": 0.000313
+    },
+    "ext_s": {
+     "n": 3,
+     "median": 0.00072,
+     "p95": 0.002716,
+     "min": 0.000545,
+     "max": 0.002716
+    },
+    "firstreq_s": {
+     "n": 3,
+     "median": 0.040256,
+     "p95": 0.041015,
+     "min": 0.039265,
+     "max": 0.041015
+    },
+    "transfer_s": {
+     "n": 3,
+     "median": 0.004622,
+     "p95": 0.600573,
+     "min": 0.000173,
+     "max": 0.600573
+    },
+    "verify_s": {
+     "n": 3,
+     "median": 0.001435,
+     "p95": 0.30721,
+     "min": 0.000786,
+     "max": 0.30721
+    },
+    "req_gap_ms": {
+     "n": 2,
+     "median": 0.70608,
+     "p95": 0.760833,
+     "min": 0.651328,
+     "max": 0.760833
+    },
+    "total_s": {
+     "n": 3,
+     "median": 6.006068,
+     "p95": 6.900205,
+     "min": 5.54331,
+     "max": 6.900205
+    },
+    "lt_first_connect_s": {
+     "n": 3,
+     "median": 0.949485,
+     "p95": 0.956558,
+     "min": 0.500285,
+     "max": 0.956558
+    },
+    "lt_utp_attempt_s": {
+     "n": 3,
+     "median": 0.949485,
+     "p95": 0.956558,
+     "min": 0.500285,
+     "max": 0.956558
+    },
+    "lt_utp_fail_s": {
+     "n": 3,
+     "median": 3.949968,
+     "p95": 3.955543,
+     "min": 3.499835,
+     "max": 3.955543
+    },
+    "lt_tcp_attempts": {
+     "n": 3,
+     "median": 2,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 3,
+     "median": 4.951247,
+     "p95": 4.957524,
+     "min": 4.503558,
+     "max": 4.957524
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 3,
+     "median": 5.950063,
+     "p95": 5.956851,
+     "min": 5.502038,
+     "max": 5.956851
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 6.900205,
+    "transfer_s": 0.600573,
+    "nreq": 923,
+    "req_gap_ms": 0.651328
+   }
+  },
+  "lt2010-timeline": {
+   "label": "lt2010-timeline",
+   "kind": "lt",
+   "note": "",
+   "tested": 3,
+   "ok": 3,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2,
+   "nonbt_first_total": 3,
+   "stages": {
+    "n_conn": {
+     "n": 3,
+     "median": 2,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 3,
+     "median": 4.946668,
+     "p95": 4.955281,
+     "min": 4.501065,
+     "max": 4.955281
+    },
+    "connect_s": {
+     "n": 3,
+     "median": 5.947214,
+     "p95": 5.958873,
+     "min": 5.501107,
+     "max": 5.958873
+    },
+    "handshake_s": {
+     "n": 3,
+     "median": 0.000173,
+     "p95": 0.00243,
+     "min": 0.000165,
+     "max": 0.00243
+    },
+    "ext_s": {
+     "n": 3,
+     "median": 0.000745,
+     "p95": 0.001013,
+     "min": 0.000639,
+     "max": 0.001013
+    },
+    "firstreq_s": {
+     "n": 3,
+     "median": 0.040573,
+     "p95": 0.041,
+     "min": 0.040486,
+     "max": 0.041
+    },
+    "transfer_s": {
+     "n": 3,
+     "median": 0.004713,
+     "p95": 0.5789,
+     "min": 0.00012,
+     "max": 0.5789
+    },
+    "verify_s": {
+     "n": 3,
+     "median": 0.002836,
+     "p95": 0.23564,
+     "min": 0.001014,
+     "max": 0.23564
+    },
+    "req_gap_ms": {
+     "n": 2,
+     "median": 0.701663,
+     "p95": 0.7755,
+     "min": 0.627826,
+     "max": 0.7755
+    },
+    "total_s": {
+     "n": 3,
+     "median": 6.008339,
+     "p95": 6.803418,
+     "min": 5.545884,
+     "max": 6.803418
+    },
+    "lt_first_connect_s": {
+     "n": 3,
+     "median": 0.945565,
+     "p95": 0.95624,
+     "min": 0.500237,
+     "max": 0.95624
+    },
+    "lt_utp_attempt_s": {
+     "n": 3,
+     "median": 0.945565,
+     "p95": 0.95624,
+     "min": 0.500237,
+     "max": 0.95624
+    },
+    "lt_utp_fail_s": {
+     "n": 3,
+     "median": 3.945451,
+     "p95": 3.953771,
+     "min": 3.49983,
+     "max": 3.953771
+    },
+    "lt_tcp_attempts": {
+     "n": 3,
+     "median": 2,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 3,
+     "median": 4.947346,
+     "p95": 4.956293,
+     "min": 4.504106,
+     "max": 4.956293
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 3,
+     "median": 5.946158,
+     "p95": 5.954561,
+     "min": 5.500283,
+     "max": 5.954561
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 6.803418,
+    "transfer_s": 0.5789,
+    "nreq": 923,
+    "req_gap_ms": 0.627826
+   }
+  },
+  "lt213-default": {
+   "label": "lt213-default",
+   "kind": "lt",
+   "note": "",
+   "tested": 241,
+   "ok": 241,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2,
+   "nonbt_first_total": 241,
+   "stages": {
+    "n_conn": {
+     "n": 241,
+     "median": 2,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 241,
+     "median": 4.950478,
+     "p95": 4.992538,
+     "min": 4.484283,
+     "max": 5.003513
+    },
+    "connect_s": {
+     "n": 241,
+     "median": 5.950533,
+     "p95": 5.99281,
+     "min": 5.484416,
+     "max": 6.005416
+    },
+    "handshake_s": {
+     "n": 241,
+     "median": 0.000154,
+     "p95": 0.001591,
+     "min": 0.00012,
+     "max": 0.006484
+    },
+    "ext_s": {
+     "n": 241,
+     "median": 0.000688,
+     "p95": 0.0034,
+     "min": 0.000412,
+     "max": 0.010392
+    },
+    "firstreq_s": {
+     "n": 241,
+     "median": 0.040895,
+     "p95": 0.042377,
+     "min": 2.5e-05,
+     "max": 0.045152
+    },
+    "transfer_s": {
+     "n": 241,
+     "median": 0.005437,
+     "p95": 0.121359,
+     "min": 9e-05,
+     "max": 0.597982
+    },
+    "verify_s": {
+     "n": 241,
+     "median": 0.001489,
+     "p95": 0.059018,
+     "min": 0.000354,
+     "max": 0.246731
+    },
+    "req_gap_ms": {
+     "n": 232,
+     "median": 0.787312,
+     "p95": 1.9728,
+     "min": 0.462765,
+     "max": 6.7796
+    },
+    "total_s": {
+     "n": 241,
+     "median": 6.000379,
+     "p95": 6.044747,
+     "min": 5.54644,
+     "max": 6.370124
+    },
+    "lt_first_connect_s": {
+     "n": 241,
+     "median": 0.948066,
+     "p95": 0.989574,
+     "min": 0.483006,
+     "max": 0.998422
+    },
+    "lt_utp_attempt_s": {
+     "n": 241,
+     "median": 0.948066,
+     "p95": 0.989574,
+     "min": 0.483006,
+     "max": 0.998422
+    },
+    "lt_utp_fail_s": {
+     "n": 241,
+     "median": 3.948364,
+     "p95": 3.99122,
+     "min": 3.482918,
+     "max": 4.435703
+    },
+    "lt_tcp_attempts": {
+     "n": 241,
+     "median": 2,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 241,
+     "median": 4.951285,
+     "p95": 4.993116,
+     "min": 4.484671,
+     "max": 5.003874
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 241,
+     "median": 5.949305,
+     "p95": 5.991976,
+     "min": 5.483687,
+     "max": 6.004815
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 6.370124,
+    "transfer_s": 0.597982,
+    "nreq": 923,
+    "req_gap_ms": 0.648522
+   }
+  },
+  "lt2010-default": {
+   "label": "lt2010-default",
+   "kind": "lt",
+   "note": "",
+   "tested": 241,
+   "ok": 241,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2,
+   "nonbt_first_total": 241,
+   "stages": {
+    "n_conn": {
+     "n": 241,
+     "median": 2,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 241,
+     "median": 4.950381,
+     "p95": 4.992195,
+     "min": 4.484385,
+     "max": 5.003388
+    },
+    "connect_s": {
+     "n": 241,
+     "median": 5.950546,
+     "p95": 5.991548,
+     "min": 5.484885,
+     "max": 6.009981
+    },
+    "handshake_s": {
+     "n": 241,
+     "median": 0.000172,
+     "p95": 0.002018,
+     "min": 0.000124,
+     "max": 0.004692
+    },
+    "ext_s": {
+     "n": 241,
+     "median": 0.00067,
+     "p95": 0.003911,
+     "min": 0.00043,
+     "max": 0.017161
+    },
+    "firstreq_s": {
+     "n": 241,
+     "median": 0.040784,
+     "p95": 0.04324,
+     "min": 2.4e-05,
+     "max": 0.05823
+    },
+    "transfer_s": {
+     "n": 241,
+     "median": 0.006339,
+     "p95": 0.112264,
+     "min": 8.6e-05,
+     "max": 0.566929
+    },
+    "verify_s": {
+     "n": 241,
+     "median": 0.002208,
+     "p95": 0.064209,
+     "min": 0.000593,
+     "max": 0.216078
+    },
+    "req_gap_ms": {
+     "n": 232,
+     "median": 0.820334,
+     "p95": 2.652,
+     "min": 0.463571,
+     "max": 5.8017
+    },
+    "total_s": {
+     "n": 241,
+     "median": 6.000549,
+     "p95": 6.049017,
+     "min": 5.545862,
+     "max": 6.319571
+    },
+    "lt_first_connect_s": {
+     "n": 241,
+     "median": 0.948107,
+     "p95": 0.989302,
+     "min": 0.483298,
+     "max": 1.003997
+    },
+    "lt_utp_attempt_s": {
+     "n": 241,
+     "median": 0.948107,
+     "p95": 0.989302,
+     "min": 0.483298,
+     "max": 1.003997
+    },
+    "lt_utp_fail_s": {
+     "n": 241,
+     "median": 3.948502,
+     "p95": 3.991554,
+     "min": 3.483252,
+     "max": 4.450549
+    },
+    "lt_tcp_attempts": {
+     "n": 241,
+     "median": 2,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 241,
+     "median": 4.951873,
+     "p95": 4.993655,
+     "min": 4.48521,
+     "max": 5.004624
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 241,
+     "median": 5.949352,
+     "p95": 5.990644,
+     "min": 5.484071,
+     "max": 6.002866
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 6.309647,
+    "transfer_s": 0.566929,
+    "nreq": 923,
+    "req_gap_ms": 0.614832
+   }
+  },
+  "aria2-default": {
+   "label": "aria2-default",
+   "kind": "aria2",
+   "note": "",
+   "tested": 241,
+   "ok": 239,
+   "failure_reasons": {
+    "aria2: errorCode=1 Peer didn't provide metadata_size. It seems that it doesn't have whole metadata.": 2
+   },
+   "conn_per_descriptor_median": 2,
+   "nonbt_first_total": 241,
+   "stages": {
+    "n_conn": {
+     "n": 239,
+     "median": 2,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "tracker_s": {
+     "n": 239,
+     "median": 0.032057,
+     "p95": 0.059356,
+     "min": 0.020573,
+     "max": 0.103502
+    },
+    "first_attempt_s": {
+     "n": 239,
+     "median": 1.039393,
+     "p95": 1.069195,
+     "min": 1.025121,
+     "max": 1.116745
+    },
+    "connect_s": {
+     "n": 239,
+     "median": 2.042651,
+     "p95": 2.073024,
+     "min": 2.027506,
+     "max": 2.118792
+    },
+    "handshake_s": {
+     "n": 239,
+     "median": 0.000147,
+     "p95": 0.000827,
+     "min": 0.000126,
+     "max": 0.003232
+    },
+    "ext_s": {
+     "n": 239,
+     "median": 0.000699,
+     "p95": 0.003105,
+     "min": 0.000396,
+     "max": 0.007054
+    },
+    "firstreq_s": {
+     "n": 239,
+     "median": 0.000316,
+     "p95": 0.041513,
+     "min": 2.1e-05,
+     "max": 0.044875
+    },
+    "transfer_s": {
+     "n": 239,
+     "median": 0.006041,
+     "p95": 0.149704,
+     "min": 0.000114,
+     "max": 0.260681
+    },
+    "verify_s": {
+     "n": 239,
+     "median": 0.000502,
+     "p95": 0.00814,
+     "min": 0.000201,
+     "max": 0.012958
+    },
+    "req_gap_ms": {
+     "n": 230,
+     "median": 0.8624,
+     "p95": 1.94925,
+     "min": 0.5575,
+     "max": 6.028429
+    },
+    "total_s": {
+     "n": 239,
+     "median": 2.070417,
+     "p95": 2.213241,
+     "min": 2.035404,
+     "max": 2.309825
+    },
+    "a_retry_logged_s": {
+     "n": 239,
+     "median": 1.039979,
+     "p95": 1.069922,
+     "min": 1.025544,
+     "max": 1.117174
+    },
+    "a_retry_to_plain_accept_s": {
+     "n": 239,
+     "median": 1.002292,
+     "p95": 1.006648,
+     "min": 1.001178,
+     "max": 1.013616
+    },
+    "a_announce_to_first_accept_s": {
+     "n": 239,
+     "median": 1.006457,
+     "p95": 1.012744,
+     "min": 1.003689,
+     "max": 1.022717
+    },
+    "a_got_to_saved_s": {
+     "n": 239,
+     "median": 1.00628,
+     "p95": 1.013424,
+     "min": 1.002899,
+     "max": 1.07608
+    },
+    "a_process_s": {
+     "n": 239,
+     "median": 4.087595,
+     "p95": 4.239057,
+     "min": 4.047482,
+     "max": 4.331002
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "tr127-orig": {
+   "label": "tr127-orig",
+   "kind": "tr",
+   "note": "",
+   "tested": 3,
+   "ok": 0,
+   "failure_reasons": {
+    "Transmission: no metadata before the run's time limit (last log lines withheld)": 3
+   },
+   "conn_per_descriptor_median": null,
+   "nonbt_first_total": 0,
+   "stages": {},
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "tr127-clear": {
+   "label": "tr127-clear",
+   "kind": "tr",
+   "note": "",
+   "tested": 3,
+   "ok": 0,
+   "failure_reasons": {
+    "Transmission: no metadata before the run's time limit (last log lines withheld)": 3
+   },
+   "conn_per_descriptor_median": null,
+   "nonbt_first_total": 0,
+   "stages": {},
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "tr-ns-orig": {
+   "label": "tr-ns-orig",
+   "kind": "tr",
+   "note": "",
+   "tested": 3,
+   "ok": 0,
+   "failure_reasons": {
+    "Transmission: no metadata before the run's time limit (last log lines withheld)": 3
+   },
+   "conn_per_descriptor_median": null,
+   "nonbt_first_total": 4,
+   "stages": {},
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "tr-ns-packaged": {
+   "label": "tr-ns-packaged",
+   "kind": "tr",
+   "note": "",
+   "tested": 3,
+   "ok": 0,
+   "failure_reasons": {
+    "Transmission: no metadata before the run's time limit (last log lines withheld)": 3
+   },
+   "conn_per_descriptor_median": null,
+   "nonbt_first_total": 3,
+   "stages": {},
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "tr-ns-peer127-clear": {
+   "label": "tr-ns-peer127-clear",
+   "kind": "tr",
+   "note": "",
+   "tested": 3,
+   "ok": 0,
+   "failure_reasons": {
+    "Transmission: no metadata before the run's time limit (last log lines withheld)": 3
+   },
+   "conn_per_descriptor_median": null,
+   "nonbt_first_total": 1,
+   "stages": {},
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "tr-ns-required": {
+   "label": "tr-ns-required",
+   "kind": "tr",
+   "note": "",
+   "tested": 3,
+   "ok": 0,
+   "failure_reasons": {
+    "Transmission: no metadata before the run's time limit (last log lines withheld)": 3
+   },
+   "conn_per_descriptor_median": null,
+   "nonbt_first_total": 3,
+   "stages": {},
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "tr-ns-utp-clear": {
+   "label": "tr-ns-utp-clear",
+   "kind": "tr",
+   "note": "",
+   "tested": 10,
+   "ok": 0,
+   "failure_reasons": {
+    "Transmission: no metadata before the run's time limit (last log lines withheld)": 6
+   },
+   "conn_per_descriptor_median": null,
+   "nonbt_first_total": 0,
+   "stages": {},
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "tr-ns-clear": {
+   "label": "tr-ns-clear",
+   "kind": "tr",
+   "note": "",
+   "tested": 241,
+   "ok": 241,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 1,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 241,
+     "median": 1,
+     "p95": 1,
+     "min": 1,
+     "max": 2
+    },
+    "tracker_s": {
+     "n": 241,
+     "median": 0.66921,
+     "p95": 0.758831,
+     "min": 0.632869,
+     "max": 0.801137
+    },
+    "first_attempt_s": {
+     "n": 241,
+     "median": 1.040658,
+     "p95": 1.073016,
+     "min": 1.029114,
+     "max": 1.094704
+    },
+    "connect_s": {
+     "n": 241,
+     "median": 1.040923,
+     "p95": 1.081215,
+     "min": 1.029114,
+     "max": 306.546394
+    },
+    "handshake_s": {
+     "n": 241,
+     "median": 0.498173,
+     "p95": 0.503436,
+     "min": 0.454358,
+     "max": 0.509156
+    },
+    "ext_s": {
+     "n": 241,
+     "median": 0.999376,
+     "p95": 1.004443,
+     "min": 0.98744,
+     "max": 1.01364
+    },
+    "firstreq_s": {
+     "n": 241,
+     "median": 0.000105,
+     "p95": 0.000251,
+     "min": 8.2e-05,
+     "max": 0.00407
+    },
+    "transfer_s": {
+     "n": 241,
+     "median": 3.497726,
+     "p95": 73.996071,
+     "min": 0.000361,
+     "max": 222.000591
+    },
+    "verify_s": {
+     "n": 241,
+     "median": 0.520463,
+     "p95": 0.988376,
+     "min": 0.031198,
+     "max": 3.649058
+    },
+    "req_gap_ms": {
+     "n": 232,
+     "median": 402.159235,
+     "p95": 583.282833,
+     "min": 3.817,
+     "max": 749.024
+    },
+    "total_s": {
+     "n": 241,
+     "median": 6.549418,
+     "p95": 77.703514,
+     "min": 3.032589,
+     "max": 387.682099
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 387.682099,
+    "transfer_s": 76.501572,
+    "nreq": 191,
+    "req_gap_ms": 402.634658
+   }
+  },
+  "c-C50-connection-speed-500": {
+   "label": "c-C50-connection-speed-500",
+   "kind": "lt",
+   "note": "concurrency 50: totals only",
+   "tested": 241,
+   "ok": 241,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 241,
+     "median": 0,
+     "p95": 0,
+     "min": 0,
+     "max": 0
+    },
+    "total_s": {
+     "n": 241,
+     "median": 6.048552,
+     "p95": 8.191767,
+     "min": 5.601136,
+     "max": 10.167122
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 10.167122,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "c-C50-default": {
+   "label": "c-C50-default",
+   "kind": "lt",
+   "note": "concurrency 50: totals only",
+   "tested": 241,
+   "ok": 241,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 241,
+     "median": 0,
+     "p95": 0,
+     "min": 0,
+     "max": 0
+    },
+    "total_s": {
+     "n": 241,
+     "median": 6.99407,
+     "p95": 8.542762,
+     "min": 5.561812,
+     "max": 9.661029
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 9.661029,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "c-C50-utp-off-enc-disabled": {
+   "label": "c-C50-utp-off-enc-disabled",
+   "kind": "lt",
+   "note": "concurrency 50: totals only",
+   "tested": 241,
+   "ok": 241,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 241,
+     "median": 0,
+     "p95": 0,
+     "min": 0,
+     "max": 0
+    },
+    "total_s": {
+     "n": 241,
+     "median": 2.015268,
+     "p95": 3.790455,
+     "min": 0.536968,
+     "max": 5.045306
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 5.045306,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "c-C50-utp-off-enc-disabled-tick-100ms": {
+   "label": "c-C50-utp-off-enc-disabled-tick-100ms",
+   "kind": "lt",
+   "note": "concurrency 50: totals only",
+   "tested": 241,
+   "ok": 241,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 241,
+     "median": 0,
+     "p95": 0,
+     "min": 0,
+     "max": 0
+    },
+    "total_s": {
+     "n": 241,
+     "median": 2.017833,
+     "p95": 4.486772,
+     "min": 0.14769,
+     "max": 5.964452
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 5.964452,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "m2010-H00-default": {
+   "label": "m2010-H00-default",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2.0,
+   "nonbt_first_total": 30,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 4.950984,
+     "p95": 4.999981,
+     "min": 4.50187,
+     "max": 5.006009
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 5.951034,
+     "p95": 5.993225,
+     "min": 5.502511,
+     "max": 5.999842
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000158,
+     "p95": 0.002169,
+     "min": 0.000127,
+     "max": 0.002297
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000659,
+     "p95": 0.002042,
+     "min": 0.000425,
+     "max": 0.002629
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040969,
+     "p95": 0.043224,
+     "min": 2.5e-05,
+     "max": 0.043354
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.005071,
+     "p95": 0.198155,
+     "min": 0.000117,
+     "max": 0.681916
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.0017,
+     "p95": 0.08486,
+     "min": 0.000516,
+     "max": 0.222815
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.8764,
+     "p95": 2.538,
+     "min": 0.5352,
+     "max": 4.004263
+    },
+    "total_s": {
+     "n": 30,
+     "median": 6.000126,
+     "p95": 6.175908,
+     "min": 5.544818,
+     "max": 6.585258
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.949416,
+     "p95": 0.991791,
+     "min": 0.499873,
+     "max": 0.993204
+    },
+    "lt_utp_attempt_s": {
+     "n": 30,
+     "median": 0.949416,
+     "p95": 0.991791,
+     "min": 0.499873,
+     "max": 0.993204
+    },
+    "lt_utp_fail_s": {
+     "n": 30,
+     "median": 3.948852,
+     "p95": 3.991798,
+     "min": 3.500038,
+     "max": 3.992688
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 30,
+     "median": 4.951891,
+     "p95": 5.000904,
+     "min": 4.502826,
+     "max": 5.006891
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 5.950235,
+     "p95": 5.992553,
+     "min": 5.50037,
+     "max": 5.99552
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 6.585258,
+    "transfer_s": 0.681916,
+    "nreq": 923,
+    "req_gap_ms": 0.739539
+   }
+  },
+  "m2010-H01-utp-off": {
+   "label": "m2010-H01-utp-off",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2.0,
+   "nonbt_first_total": 30,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 0.94789,
+     "p95": 0.99076,
+     "min": 0.502059,
+     "max": 0.991367
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 1.94824,
+     "p95": 1.989825,
+     "min": 1.501409,
+     "max": 1.991032
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000262,
+     "p95": 0.001232,
+     "min": 0.000138,
+     "max": 0.002758
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000723,
+     "p95": 0.001513,
+     "min": 0.00045,
+     "max": 0.001577
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.041119,
+     "p95": 0.042281,
+     "min": 2.6e-05,
+     "max": 0.04251
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.006242,
+     "p95": 0.136144,
+     "min": 0.000116,
+     "max": 0.705729
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.002471,
+     "p95": 0.113525,
+     "min": 0.000656,
+     "max": 0.207102
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.914643,
+     "p95": 2.364456,
+     "min": 0.6272,
+     "max": 3.210429
+    },
+    "total_s": {
+     "n": 30,
+     "median": 2.001969,
+     "p95": 2.088759,
+     "min": 1.544978,
+     "max": 2.677484
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.946559,
+     "p95": 0.989787,
+     "min": 0.500751,
+     "max": 0.990474
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 30,
+     "median": 0.949605,
+     "p95": 0.991291,
+     "min": 0.50471,
+     "max": 1.011383
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 1.947307,
+     "p95": 1.98859,
+     "min": 1.500438,
+     "max": 1.990078
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 2.677484,
+    "transfer_s": 0.705729,
+    "nreq": 923,
+    "req_gap_ms": 0.765377
+   }
+  },
+  "m2010-H02-enc-disabled": {
+   "label": "m2010-H02-enc-disabled",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 1.0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 4.950428,
+     "p95": 4.991405,
+     "min": 4.501386,
+     "max": 4.997231
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 4.950428,
+     "p95": 4.991405,
+     "min": 4.501386,
+     "max": 4.997231
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000168,
+     "p95": 0.002566,
+     "min": 0.000131,
+     "max": 0.004793
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000684,
+     "p95": 0.002584,
+     "min": 0.00046,
+     "max": 0.003232
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040684,
+     "p95": 0.042143,
+     "min": 0.00014,
+     "max": 0.048067
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.006652,
+     "p95": 0.146472,
+     "min": 0.000118,
+     "max": 0.772119
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001786,
+     "p95": 0.131103,
+     "min": 0.000668,
+     "max": 0.269485
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.783027,
+     "p95": 1.8612,
+     "min": 0.5115,
+     "max": 2.361167
+    },
+    "total_s": {
+     "n": 30,
+     "median": 5.001712,
+     "p95": 5.235871,
+     "min": 4.544881,
+     "max": 5.769735
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.948544,
+     "p95": 0.990008,
+     "min": 0.501121,
+     "max": 0.994491
+    },
+    "lt_utp_attempt_s": {
+     "n": 30,
+     "median": 0.948544,
+     "p95": 0.990008,
+     "min": 0.501121,
+     "max": 0.994491
+    },
+    "lt_utp_fail_s": {
+     "n": 30,
+     "median": 3.948361,
+     "p95": 3.994432,
+     "min": 3.500056,
+     "max": 4.48821
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 4.949207,
+     "p95": 4.990635,
+     "min": 4.50063,
+     "max": 4.994984
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 5.769735,
+    "transfer_s": 0.772119,
+    "nreq": 923,
+    "req_gap_ms": 0.837383
+   }
+  },
+  "m2010-H05-tick-100ms": {
+   "label": "m2010-H05-tick-100ms",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2.0,
+   "nonbt_first_total": 30,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 4.956307,
+     "p95": 5.001045,
+     "min": 4.108427,
+     "max": 5.001957
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 5.959271,
+     "p95": 6.001058,
+     "min": 5.112324,
+     "max": 6.003587
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000164,
+     "p95": 0.002695,
+     "min": 0.000134,
+     "max": 0.00371
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000647,
+     "p95": 0.005562,
+     "min": 0.000486,
+     "max": 0.006961
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040344,
+     "p95": 0.042134,
+     "min": 2.8e-05,
+     "max": 0.042494
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.006196,
+     "p95": 0.13284,
+     "min": 9.3e-05,
+     "max": 0.800008
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.0019,
+     "p95": 0.055472,
+     "min": 0.000649,
+     "max": 0.183316
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.892619,
+     "p95": 1.811,
+     "min": 0.554636,
+     "max": 1.941833
+    },
+    "total_s": {
+     "n": 30,
+     "median": 6.008498,
+     "p95": 6.092826,
+     "min": 5.153984,
+     "max": 6.833092
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.949313,
+     "p95": 0.989629,
+     "min": 0.099972,
+     "max": 0.995694
+    },
+    "lt_utp_attempt_s": {
+     "n": 30,
+     "median": 0.949313,
+     "p95": 0.989629,
+     "min": 0.099972,
+     "max": 0.995694
+    },
+    "lt_utp_fail_s": {
+     "n": 30,
+     "median": 3.952533,
+     "p95": 3.997216,
+     "min": 3.107103,
+     "max": 3.997462
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 30,
+     "median": 4.958176,
+     "p95": 5.002337,
+     "min": 4.109279,
+     "max": 5.004148
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 5.957332,
+     "p95": 6.000413,
+     "min": 5.108199,
+     "max": 6.002043
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 6.833092,
+    "transfer_s": 0.800008,
+    "nreq": 923,
+    "req_gap_ms": 0.867638
+   }
+  },
+  "m2010-H10-utp-off-enc-disabled": {
+   "label": "m2010-H10-utp-off-enc-disabled",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 1.0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 0.951358,
+     "p95": 0.997834,
+     "min": 0.504263,
+     "max": 1.004362
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 0.951358,
+     "p95": 0.997834,
+     "min": 0.504263,
+     "max": 1.004362
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000158,
+     "p95": 0.001089,
+     "min": 0.000133,
+     "max": 0.002395
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000604,
+     "p95": 0.003876,
+     "min": 0.000469,
+     "max": 0.004267
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040874,
+     "p95": 0.042272,
+     "min": 2.5e-05,
+     "max": 0.042278
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.004496,
+     "p95": 0.115399,
+     "min": 9.7e-05,
+     "max": 0.786238
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001604,
+     "p95": 0.05042,
+     "min": 0.000972,
+     "max": 0.191221
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.830205,
+     "p95": 1.288,
+     "min": 0.454,
+     "max": 1.37
+    },
+    "total_s": {
+     "n": 30,
+     "median": 1.001097,
+     "p95": 1.05274,
+     "min": 0.548573,
+     "max": 1.810376
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.949858,
+     "p95": 0.993301,
+     "min": 0.500829,
+     "max": 0.995584
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 0.949858,
+     "p95": 0.993301,
+     "min": 0.500829,
+     "max": 0.995584
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 1.810376,
+    "transfer_s": 0.786238,
+    "nreq": 923,
+    "req_gap_ms": 0.852704
+   }
+  },
+  "m2010-H11-utp-off-enc-disabled-tick-100ms": {
+   "label": "m2010-H11-utp-off-enc-disabled-tick-100ms",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 1.0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 0.951143,
+     "p95": 0.991157,
+     "min": 0.10081,
+     "max": 0.994211
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 0.951143,
+     "p95": 0.991157,
+     "min": 0.10081,
+     "max": 0.994211
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000165,
+     "p95": 0.001787,
+     "min": 0.000137,
+     "max": 0.003317
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000633,
+     "p95": 0.003304,
+     "min": 0.000472,
+     "max": 0.00658
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.04092,
+     "p95": 0.04232,
+     "min": 2.6e-05,
+     "max": 0.044293
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.005023,
+     "p95": 0.212894,
+     "min": 0.000141,
+     "max": 1.224474
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.002033,
+     "p95": 0.078901,
+     "min": 0.000885,
+     "max": 0.290174
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.777535,
+     "p95": 1.584,
+     "min": 0.4912,
+     "max": 2.296118
+    },
+    "total_s": {
+     "n": 30,
+     "median": 1.000727,
+     "p95": 1.131384,
+     "min": 0.144685,
+     "max": 2.259182
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.950286,
+     "p95": 0.990496,
+     "min": 0.10018,
+     "max": 0.991201
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 0.950286,
+     "p95": 0.990496,
+     "min": 0.10018,
+     "max": 0.991201
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 2.259182,
+    "transfer_s": 1.224474,
+    "nreq": 924,
+    "req_gap_ms": 1.326395
+   }
+  },
+  "m213-H00-default": {
+   "label": "m213-H00-default",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2.0,
+   "nonbt_first_total": 30,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 4.950674,
+     "p95": 4.995036,
+     "min": 4.504226,
+     "max": 5.000641
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 5.950368,
+     "p95": 5.996434,
+     "min": 5.504075,
+     "max": 5.9995
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000153,
+     "p95": 0.000875,
+     "min": 0.000125,
+     "max": 0.00228
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000785,
+     "p95": 0.003084,
+     "min": 0.000454,
+     "max": 0.003704
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.04102,
+     "p95": 0.044577,
+     "min": 2.9e-05,
+     "max": 0.045062
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.00534,
+     "p95": 0.186181,
+     "min": 0.000125,
+     "max": 0.647947
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001401,
+     "p95": 0.098495,
+     "min": 0.000373,
+     "max": 0.255665
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.899012,
+     "p95": 1.571412,
+     "min": 0.54025,
+     "max": 1.862833
+    },
+    "total_s": {
+     "n": 30,
+     "median": 6.001946,
+     "p95": 6.172533,
+     "min": 5.505598,
+     "max": 6.624595
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.948965,
+     "p95": 0.992577,
+     "min": 0.500052,
+     "max": 0.99527
+    },
+    "lt_utp_attempt_s": {
+     "n": 30,
+     "median": 0.948965,
+     "p95": 0.992577,
+     "min": 0.500052,
+     "max": 0.99527
+    },
+    "lt_utp_fail_s": {
+     "n": 30,
+     "median": 3.948558,
+     "p95": 3.992486,
+     "min": 3.502876,
+     "max": 3.995974
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 30,
+     "median": 4.951062,
+     "p95": 4.996059,
+     "min": 4.504673,
+     "max": 5.002921
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 5.949405,
+     "p95": 5.993158,
+     "min": 5.503399,
+     "max": 5.996602
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 6.624595,
+    "transfer_s": 0.647947,
+    "nreq": 923,
+    "req_gap_ms": 0.70271
+   }
+  },
+  "m213-H01-utp-off": {
+   "label": "m213-H01-utp-off",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2.0,
+   "nonbt_first_total": 30,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 0.950181,
+     "p95": 0.962196,
+     "min": 0.504999,
+     "max": 0.989205
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 1.951381,
+     "p95": 1.959978,
+     "min": 1.502499,
+     "max": 1.990714
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000181,
+     "p95": 0.001828,
+     "min": 0.000124,
+     "max": 0.006103
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000727,
+     "p95": 0.002839,
+     "min": 0.000459,
+     "max": 0.002844
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.04075,
+     "p95": 0.04351,
+     "min": 0.000294,
+     "max": 0.043579
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.005828,
+     "p95": 0.109259,
+     "min": 0.00014,
+     "max": 0.749046
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001473,
+     "p95": 0.088641,
+     "min": 0.000808,
+     "max": 0.224052
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.833025,
+     "p95": 1.7372,
+     "min": 0.584427,
+     "max": 3.9025
+    },
+    "total_s": {
+     "n": 30,
+     "median": 2.002072,
+     "p95": 2.105479,
+     "min": 1.551373,
+     "max": 2.775976
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.949124,
+     "p95": 0.960194,
+     "min": 0.502113,
+     "max": 0.988326
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 30,
+     "median": 0.95093,
+     "p95": 0.963701,
+     "min": 0.507365,
+     "max": 0.989798
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 1.949534,
+     "p95": 1.958954,
+     "min": 1.501276,
+     "max": 1.988384
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 2.775976,
+    "transfer_s": 0.749046,
+    "nreq": 923,
+    "req_gap_ms": 0.812357
+   }
+  },
+  "m213-H02-enc-disabled": {
+   "label": "m213-H02-enc-disabled",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 1.0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 4.948161,
+     "p95": 4.991542,
+     "min": 4.501507,
+     "max": 4.992858
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 4.948161,
+     "p95": 4.991542,
+     "min": 4.501507,
+     "max": 4.992858
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000157,
+     "p95": 0.001744,
+     "min": 0.00013,
+     "max": 0.003086
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000662,
+     "p95": 0.003681,
+     "min": 0.000486,
+     "max": 0.004445
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.041152,
+     "p95": 0.042958,
+     "min": 2.8e-05,
+     "max": 0.043735
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.006411,
+     "p95": 0.175553,
+     "min": 0.000109,
+     "max": 0.762971
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001327,
+     "p95": 0.113944,
+     "min": 0.000631,
+     "max": 0.266394
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.92396,
+     "p95": 1.86975,
+     "min": 0.57725,
+     "max": 3.5356
+    },
+    "total_s": {
+     "n": 30,
+     "median": 5.00141,
+     "p95": 5.156096,
+     "min": 4.544497,
+     "max": 5.75165
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.946425,
+     "p95": 0.989877,
+     "min": 0.500578,
+     "max": 0.991763
+    },
+    "lt_utp_attempt_s": {
+     "n": 30,
+     "median": 0.946425,
+     "p95": 0.989877,
+     "min": 0.500578,
+     "max": 0.991763
+    },
+    "lt_utp_fail_s": {
+     "n": 30,
+     "median": 3.946276,
+     "p95": 3.989842,
+     "min": 3.500017,
+     "max": 3.991672
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 4.947281,
+     "p95": 4.990513,
+     "min": 4.500903,
+     "max": 4.992217
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 5.75165,
+    "transfer_s": 0.762971,
+    "nreq": 923,
+    "req_gap_ms": 0.827466
+   }
+  },
+  "m213-H03-peer-flags-0": {
+   "label": "m213-H03-peer-flags-0",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 1.0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 4.948206,
+     "p95": 4.989146,
+     "min": 4.50238,
+     "max": 4.993206
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 4.948206,
+     "p95": 4.989146,
+     "min": 4.50238,
+     "max": 4.993206
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000153,
+     "p95": 0.002703,
+     "min": 0.000129,
+     "max": 0.003296
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000683,
+     "p95": 0.004892,
+     "min": 0.00046,
+     "max": 0.007542
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040778,
+     "p95": 0.042343,
+     "min": 0.000196,
+     "max": 0.042908
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.007519,
+     "p95": 0.135993,
+     "min": 0.000148,
+     "max": 0.591366
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001499,
+     "p95": 0.071243,
+     "min": 0.000487,
+     "max": 0.198036
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.855812,
+     "p95": 3.0658,
+     "min": 0.520634,
+     "max": 4.662667
+    },
+    "total_s": {
+     "n": 30,
+     "median": 5.001124,
+     "p95": 5.196171,
+     "min": 4.544652,
+     "max": 5.620981
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.94582,
+     "p95": 0.984366,
+     "min": 0.499866,
+     "max": 0.990631
+    },
+    "lt_utp_attempt_s": {
+     "n": 30,
+     "median": 0.94582,
+     "p95": 0.984366,
+     "min": 0.499866,
+     "max": 0.990631
+    },
+    "lt_utp_fail_s": {
+     "n": 30,
+     "median": 3.946124,
+     "p95": 3.984561,
+     "min": 3.499861,
+     "max": 3.991261
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 4.946771,
+     "p95": 4.985133,
+     "min": 4.500771,
+     "max": 4.992678
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 5.620981,
+    "transfer_s": 0.591366,
+    "nreq": 923,
+    "req_gap_ms": 0.641345
+   }
+  },
+  "m213-H04-utp-timeout-500ms": {
+   "label": "m213-H04-utp-timeout-500ms",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2.0,
+   "nonbt_first_total": 30,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 1.954379,
+     "p95": 2.957829,
+     "min": 1.616685,
+     "max": 2.958803
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 2.953587,
+     "p95": 3.958016,
+     "min": 2.618627,
+     "max": 3.958805
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000155,
+     "p95": 0.001121,
+     "min": 0.000129,
+     "max": 0.0017
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000667,
+     "p95": 0.003709,
+     "min": 0.000427,
+     "max": 0.004466
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040469,
+     "p95": 0.042508,
+     "min": 2.6e-05,
+     "max": 0.042854
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.006209,
+     "p95": 0.24898,
+     "min": 0.000166,
+     "max": 0.968915
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001233,
+     "p95": 0.09158,
+     "min": 0.000562,
+     "max": 0.279341
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.855444,
+     "p95": 2.10975,
+     "min": 0.514636,
+     "max": 2.391
+    },
+    "total_s": {
+     "n": 30,
+     "median": 3.025073,
+     "p95": 4.006541,
+     "min": 2.954694,
+     "max": 4.172765
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.949968,
+     "p95": 0.992818,
+     "min": 0.499976,
+     "max": 0.997224
+    },
+    "lt_utp_attempt_s": {
+     "n": 30,
+     "median": 0.949968,
+     "p95": 0.992818,
+     "min": 0.499976,
+     "max": 0.997224
+    },
+    "lt_utp_fail_s": {
+     "n": 30,
+     "median": 1.452689,
+     "p95": 1.955764,
+     "min": 1.11546,
+     "max": 1.957462
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 30,
+     "median": 1.956678,
+     "p95": 2.958721,
+     "min": 1.617013,
+     "max": 2.959149
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 2.952391,
+     "p95": 3.957328,
+     "min": 2.61644,
+     "max": 3.958113
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 3.908283,
+    "transfer_s": 0.968915,
+    "nreq": 924,
+    "req_gap_ms": 1.049648
+   }
+  },
+  "m213-H05-tick-100ms": {
+   "label": "m213-H05-tick-100ms",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2.0,
+   "nonbt_first_total": 30,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 4.954918,
+     "p95": 4.992816,
+     "min": 4.104573,
+     "max": 4.998632
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 5.95522,
+     "p95": 5.996684,
+     "min": 5.107646,
+     "max": 6.004313
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000169,
+     "p95": 0.002599,
+     "min": 0.000128,
+     "max": 0.003406
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000661,
+     "p95": 0.003671,
+     "min": 0.000446,
+     "max": 0.003861
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040621,
+     "p95": 0.043118,
+     "min": 2.6e-05,
+     "max": 0.044769
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.00555,
+     "p95": 0.16582,
+     "min": 0.000134,
+     "max": 0.747916
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001514,
+     "p95": 0.092154,
+     "min": 0.000786,
+     "max": 0.264948
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.795361,
+     "p95": 1.3288,
+     "min": 0.5016,
+     "max": 1.4205
+    },
+    "total_s": {
+     "n": 30,
+     "median": 6.005411,
+     "p95": 6.202945,
+     "min": 5.152436,
+     "max": 6.856535
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.950227,
+     "p95": 0.987598,
+     "min": 0.099967,
+     "max": 0.987772
+    },
+    "lt_utp_attempt_s": {
+     "n": 30,
+     "median": 0.950227,
+     "p95": 0.987598,
+     "min": 0.099967,
+     "max": 0.987772
+    },
+    "lt_utp_fail_s": {
+     "n": 30,
+     "median": 3.95221,
+     "p95": 3.989803,
+     "min": 3.101911,
+     "max": 3.996852
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 30,
+     "median": 4.955382,
+     "p95": 4.993244,
+     "min": 4.104997,
+     "max": 4.999033
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 5.954386,
+     "p95": 5.993266,
+     "min": 5.105182,
+     "max": 5.999099
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 6.856535,
+    "transfer_s": 0.747916,
+    "nreq": 923,
+    "req_gap_ms": 0.81114
+   }
+  },
+  "m213-H06-connection-speed-500": {
+   "label": "m213-H06-connection-speed-500",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2.0,
+   "nonbt_first_total": 30,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 4.952043,
+     "p95": 4.994889,
+     "min": 4.501529,
+     "max": 4.996718
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 5.95132,
+     "p95": 5.995005,
+     "min": 5.503539,
+     "max": 5.995238
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000139,
+     "p95": 0.001817,
+     "min": 0.000128,
+     "max": 0.001966
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000775,
+     "p95": 0.004151,
+     "min": 0.000463,
+     "max": 0.004504
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040538,
+     "p95": 0.042046,
+     "min": 0.000363,
+     "max": 0.042097
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.004185,
+     "p95": 0.142319,
+     "min": 0.000104,
+     "max": 0.628029
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001279,
+     "p95": 0.073044,
+     "min": 0.000818,
+     "max": 0.258538
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.629333,
+     "p95": 1.578,
+     "min": 0.5096,
+     "max": 1.7115
+    },
+    "total_s": {
+     "n": 30,
+     "median": 6.002561,
+     "p95": 6.10826,
+     "min": 5.549688,
+     "max": 6.680816
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.9491,
+     "p95": 0.992682,
+     "min": 0.500086,
+     "max": 0.993618
+    },
+    "lt_utp_attempt_s": {
+     "n": 30,
+     "median": 0.9491,
+     "p95": 0.992682,
+     "min": 0.500086,
+     "max": 0.993618
+    },
+    "lt_utp_fail_s": {
+     "n": 30,
+     "median": 3.949129,
+     "p95": 3.993343,
+     "min": 3.500062,
+     "max": 3.993592
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 30,
+     "median": 4.952411,
+     "p95": 4.995281,
+     "min": 4.501895,
+     "max": 4.997107
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 5.950362,
+     "p95": 5.994079,
+     "min": 5.500717,
+     "max": 5.994331
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 6.680816,
+    "transfer_s": 0.628029,
+    "nreq": 923,
+    "req_gap_ms": 0.681102
+   }
+  },
+  "m213-H07-peer-from-tracker": {
+   "label": "m213-H07-peer-from-tracker",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 1.0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "tracker_s": {
+     "n": 30,
+     "median": 0.003891,
+     "p95": 0.01246,
+     "min": 0.001521,
+     "max": 0.016053
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 3.951112,
+     "p95": 3.997437,
+     "min": 3.745974,
+     "max": 4.50479
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 3.951112,
+     "p95": 3.997437,
+     "min": 3.745974,
+     "max": 4.50479
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000148,
+     "p95": 0.00174,
+     "min": 0.000128,
+     "max": 0.002429
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.00067,
+     "p95": 0.004662,
+     "min": 0.000454,
+     "max": 0.00685
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040715,
+     "p95": 0.042241,
+     "min": 2.5e-05,
+     "max": 0.042726
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.005565,
+     "p95": 0.120246,
+     "min": 0.00017,
+     "max": 0.603209
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001359,
+     "p95": 0.105721,
+     "min": 0.000588,
+     "max": 0.188509
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.708098,
+     "p95": 1.537,
+     "min": 0.521429,
+     "max": 2.1394
+    },
+    "total_s": {
+     "n": 30,
+     "median": 4.002114,
+     "p95": 4.54714,
+     "min": 3.938734,
+     "max": 4.638716
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.004636,
+     "p95": 0.014399,
+     "min": 0.002382,
+     "max": 0.016668
+    },
+    "lt_utp_attempt_s": {
+     "n": 30,
+     "median": 0.004636,
+     "p95": 0.014399,
+     "min": 0.002382,
+     "max": 0.016668
+    },
+    "lt_utp_fail_s": {
+     "n": 30,
+     "median": 3.448981,
+     "p95": 3.491288,
+     "min": 3.24315,
+     "max": 3.501074
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 3.950426,
+     "p95": 3.996804,
+     "min": 3.743741,
+     "max": 4.501723
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 4.638716,
+    "transfer_s": 0.603209,
+    "nreq": 923,
+    "req_gap_ms": 0.654197
+   }
+  },
+  "m213-H08-tracker-announce-to-all": {
+   "label": "m213-H08-tracker-announce-to-all",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 1.0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "tracker_s": {
+     "n": 30,
+     "median": 0.002745,
+     "p95": 0.019813,
+     "min": 0.000795,
+     "max": 0.024924
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 3.952536,
+     "p95": 3.994597,
+     "min": 3.777111,
+     "max": 4.501324
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 3.952536,
+     "p95": 3.994597,
+     "min": 3.777111,
+     "max": 4.501324
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000146,
+     "p95": 0.000402,
+     "min": 0.000126,
+     "max": 0.002889
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000597,
+     "p95": 0.002973,
+     "min": 0.000415,
+     "max": 0.012073
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040638,
+     "p95": 0.042119,
+     "min": 2.6e-05,
+     "max": 0.042558
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.00484,
+     "p95": 0.114017,
+     "min": 0.000163,
+     "max": 0.577308
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001391,
+     "p95": 0.070958,
+     "min": 0.000502,
+     "max": 0.199641
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.648864,
+     "p95": 1.475,
+     "min": 0.52125,
+     "max": 2.28875
+    },
+    "total_s": {
+     "n": 30,
+     "median": 4.002284,
+     "p95": 4.545864,
+     "min": 3.956713,
+     "max": 4.597892
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.003998,
+     "p95": 0.023703,
+     "min": 0.001345,
+     "max": 0.025615
+    },
+    "lt_utp_attempt_s": {
+     "n": 30,
+     "median": 0.003998,
+     "p95": 0.023703,
+     "min": 0.001345,
+     "max": 0.025615
+    },
+    "lt_utp_fail_s": {
+     "n": 30,
+     "median": 3.450578,
+     "p95": 3.493282,
+     "min": 3.275591,
+     "max": 3.499913
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 3.95121,
+     "p95": 3.993885,
+     "min": 3.776303,
+     "max": 4.500581
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 4.597892,
+    "transfer_s": 0.577308,
+    "nreq": 923,
+    "req_gap_ms": 0.626079
+   }
+  },
+  "m213-H09-dht-on-no-bootstrap": {
+   "label": "m213-H09-dht-on-no-bootstrap",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2.0,
+   "nonbt_first_total": 30,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 4.95253,
+     "p95": 4.990815,
+     "min": 4.502344,
+     "max": 4.997843
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 5.951824,
+     "p95": 5.991288,
+     "min": 5.501147,
+     "max": 5.99508
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.00015,
+     "p95": 0.002295,
+     "min": 0.000129,
+     "max": 0.003799
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000793,
+     "p95": 0.003659,
+     "min": 0.000471,
+     "max": 0.003898
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.04075,
+     "p95": 0.041859,
+     "min": 2.4e-05,
+     "max": 0.042011
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.005979,
+     "p95": 0.128536,
+     "min": 0.000159,
+     "max": 0.880205
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001302,
+     "p95": 0.088021,
+     "min": 0.000519,
+     "max": 0.231051
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.830915,
+     "p95": 1.709833,
+     "min": 0.54,
+     "max": 3.865
+    },
+    "total_s": {
+     "n": 30,
+     "median": 6.002432,
+     "p95": 6.124888,
+     "min": 5.54274,
+     "max": 6.912579
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.949949,
+     "p95": 0.990844,
+     "min": 0.499885,
+     "max": 0.993196
+    },
+    "lt_utp_attempt_s": {
+     "n": 30,
+     "median": 0.949949,
+     "p95": 0.990844,
+     "min": 0.499885,
+     "max": 0.993196
+    },
+    "lt_utp_fail_s": {
+     "n": 30,
+     "median": 3.949085,
+     "p95": 3.989609,
+     "min": 3.499906,
+     "max": 3.993146
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 30,
+     "median": 4.953219,
+     "p95": 4.993412,
+     "min": 4.502814,
+     "max": 4.998185
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 5.950088,
+     "p95": 5.990222,
+     "min": 5.500461,
+     "max": 5.993773
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 6.912579,
+    "transfer_s": 0.880205,
+    "nreq": 923,
+    "req_gap_ms": 0.954614
+   }
+  },
+  "m213-H10-utp-off-enc-disabled": {
+   "label": "m213-H10-utp-off-enc-disabled",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 1.0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 0.949221,
+     "p95": 0.992577,
+     "min": 0.500953,
+     "max": 0.997715
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 0.949221,
+     "p95": 0.992577,
+     "min": 0.500953,
+     "max": 0.997715
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000153,
+     "p95": 0.002991,
+     "min": 0.000125,
+     "max": 0.003007
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000639,
+     "p95": 0.002431,
+     "min": 0.000414,
+     "max": 0.003369
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040889,
+     "p95": 0.042196,
+     "min": 0.000233,
+     "max": 0.043987
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.005215,
+     "p95": 0.118019,
+     "min": 0.000163,
+     "max": 0.701113
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001345,
+     "p95": 0.058351,
+     "min": 0.000639,
+     "max": 0.221886
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.725151,
+     "p95": 1.311444,
+     "min": 0.508667,
+     "max": 1.463
+    },
+    "total_s": {
+     "n": 30,
+     "median": 1.001234,
+     "p95": 1.120334,
+     "min": 0.50285,
+     "max": 1.754543
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.948526,
+     "p95": 0.991964,
+     "min": 0.500161,
+     "max": 0.996926
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 0.948526,
+     "p95": 0.991964,
+     "min": 0.500161,
+     "max": 0.996926
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 1.754543,
+    "transfer_s": 0.701113,
+    "nreq": 923,
+    "req_gap_ms": 0.760383
+   }
+  },
+  "m213-H11-utp-off-enc-disabled-tick-100ms": {
+   "label": "m213-H11-utp-off-enc-disabled-tick-100ms",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 1.0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 0.950494,
+     "p95": 0.995522,
+     "min": 0.101068,
+     "max": 0.998023
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 0.950494,
+     "p95": 0.995522,
+     "min": 0.101068,
+     "max": 0.998023
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000147,
+     "p95": 0.00258,
+     "min": 0.000123,
+     "max": 0.003183
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000645,
+     "p95": 0.004567,
+     "min": 0.000427,
+     "max": 0.005107
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040982,
+     "p95": 0.041963,
+     "min": 3e-05,
+     "max": 0.042527
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.005291,
+     "p95": 0.117677,
+     "min": 0.000103,
+     "max": 0.663222
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001227,
+     "p95": 0.069606,
+     "min": 0.0006,
+     "max": 0.239439
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.709506,
+     "p95": 1.372333,
+     "min": 0.522,
+     "max": 1.594308
+    },
+    "total_s": {
+     "n": 30,
+     "median": 1.001741,
+     "p95": 1.13526,
+     "min": 0.143713,
+     "max": 1.742903
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.949454,
+     "p95": 0.994567,
+     "min": 0.100192,
+     "max": 0.99507
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 0.949454,
+     "p95": 0.994567,
+     "min": 0.100192,
+     "max": 0.99507
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 1.742903,
+    "transfer_s": 0.663222,
+    "nreq": 923,
+    "req_gap_ms": 0.719262
+   }
+  },
+  "m213-H12-utp-off-enc-disabled-tick-25ms": {
+   "label": "m213-H12-utp-off-enc-disabled-tick-25ms",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 1.0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 0.955018,
+     "p95": 0.978156,
+     "min": 0.101472,
+     "max": 0.988296
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 0.955018,
+     "p95": 0.978156,
+     "min": 0.101472,
+     "max": 0.988296
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000155,
+     "p95": 0.00238,
+     "min": 0.000124,
+     "max": 0.002972
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000615,
+     "p95": 0.004174,
+     "min": 0.00046,
+     "max": 0.004225
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040984,
+     "p95": 0.042258,
+     "min": 0.000267,
+     "max": 0.042324
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.005102,
+     "p95": 0.109449,
+     "min": 9.5e-05,
+     "max": 0.586504
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001177,
+     "p95": 0.066432,
+     "min": 0.000551,
+     "max": 0.215728
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.656892,
+     "p95": 1.56275,
+     "min": 0.5216,
+     "max": 1.609
+    },
+    "total_s": {
+     "n": 30,
+     "median": 1.005153,
+     "p95": 1.115638,
+     "min": 0.143916,
+     "max": 1.646284
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.95411,
+     "p95": 0.97758,
+     "min": 0.100336,
+     "max": 0.987633
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 0.95411,
+     "p95": 0.97758,
+     "min": 0.100336,
+     "max": 0.987633
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 1.646284,
+    "transfer_s": 0.586504,
+    "nreq": 923,
+    "req_gap_ms": 0.636068
+   }
+  },
+  "m213-H13-tick-100ms-utp-timeout-500ms": {
+   "label": "m213-H13-tick-100ms-utp-timeout-500ms",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 2.0,
+   "nonbt_first_total": 30,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 1.953021,
+     "p95": 1.986988,
+     "min": 1.101879,
+     "max": 1.992683
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 2.953642,
+     "p95": 2.987116,
+     "min": 2.1043,
+     "max": 2.992998
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.000144,
+     "p95": 0.000716,
+     "min": 0.000126,
+     "max": 0.002065
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000617,
+     "p95": 0.004334,
+     "min": 0.000448,
+     "max": 0.00476
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040529,
+     "p95": 0.042253,
+     "min": 2.5e-05,
+     "max": 0.04346
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.005299,
+     "p95": 0.192597,
+     "min": 9.9e-05,
+     "max": 0.570606
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001319,
+     "p95": 0.096589,
+     "min": 0.000674,
+     "max": 0.193316
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.690857,
+     "p95": 1.45625,
+     "min": 0.541,
+     "max": 1.55575
+    },
+    "total_s": {
+     "n": 30,
+     "median": 3.000171,
+     "p95": 3.158563,
+     "min": 2.14825,
+     "max": 3.503437
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.950094,
+     "p95": 0.984963,
+     "min": 0.100032,
+     "max": 0.991557
+    },
+    "lt_utp_attempt_s": {
+     "n": 30,
+     "median": 0.950094,
+     "p95": 0.984963,
+     "min": 0.100032,
+     "max": 0.991557
+    },
+    "lt_utp_fail_s": {
+     "n": 30,
+     "median": 1.450136,
+     "p95": 1.484676,
+     "min": 0.599956,
+     "max": 1.491413
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 2.0,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "lt_enc_fail_s": {
+     "n": 30,
+     "median": 1.953513,
+     "p95": 1.988559,
+     "min": 1.102258,
+     "max": 1.993025
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 2.953053,
+     "p95": 2.985802,
+     "min": 2.100956,
+     "max": 2.992343
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 3.503437,
+    "transfer_s": 0.570606,
+    "nreq": 923,
+    "req_gap_ms": 0.618833
+   }
+  },
+  "m213-H14-utp-off-enc-disabled-tick-1000ms": {
+   "label": "m213-H14-utp-off-enc-disabled-tick-1000ms",
+   "kind": "lt",
+   "note": "",
+   "tested": 30,
+   "ok": 30,
+   "failure_reasons": {},
+   "conn_per_descriptor_median": 1.0,
+   "nonbt_first_total": 0,
+   "stages": {
+    "n_conn": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "first_attempt_s": {
+     "n": 30,
+     "median": 0.950242,
+     "p95": 0.993123,
+     "min": 0.709524,
+     "max": 1.000986
+    },
+    "connect_s": {
+     "n": 30,
+     "median": 0.950242,
+     "p95": 0.993123,
+     "min": 0.709524,
+     "max": 1.000986
+    },
+    "handshake_s": {
+     "n": 30,
+     "median": 0.00015,
+     "p95": 0.000193,
+     "min": 0.000124,
+     "max": 0.000212
+    },
+    "ext_s": {
+     "n": 30,
+     "median": 0.000607,
+     "p95": 0.005848,
+     "min": 0.000485,
+     "max": 0.00744
+    },
+    "firstreq_s": {
+     "n": 30,
+     "median": 0.040841,
+     "p95": 0.042065,
+     "min": 3.1e-05,
+     "max": 0.042139
+    },
+    "transfer_s": {
+     "n": 30,
+     "median": 0.005241,
+     "p95": 0.169384,
+     "min": 8.4e-05,
+     "max": 0.670023
+    },
+    "verify_s": {
+     "n": 30,
+     "median": 0.001306,
+     "p95": 0.077022,
+     "min": 0.000455,
+     "max": 0.238079
+    },
+    "req_gap_ms": {
+     "n": 28,
+     "median": 0.850936,
+     "p95": 1.25625,
+     "min": 0.44975,
+     "max": 1.656727
+    },
+    "total_s": {
+     "n": 30,
+     "median": 1.004772,
+     "p95": 1.117906,
+     "min": 0.957404,
+     "max": 1.660735
+    },
+    "lt_first_connect_s": {
+     "n": 30,
+     "median": 0.949052,
+     "p95": 0.99236,
+     "min": 0.708479,
+     "max": 1.000212
+    },
+    "lt_tcp_attempts": {
+     "n": 30,
+     "median": 1.0,
+     "p95": 1,
+     "min": 1,
+     "max": 1
+    },
+    "lt_success_tcp_attempt_s": {
+     "n": 30,
+     "median": 0.949052,
+     "p95": 0.99236,
+     "min": 0.708479,
+     "max": 1.000212
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": true,
+    "total_s": 1.660735,
+    "transfer_s": 0.670023,
+    "nreq": 923,
+    "req_gap_ms": 0.726644
+   }
+  },
+  "a2-require-crypto": {
+   "label": "a2-require-crypto",
+   "kind": "aria2",
+   "note": "",
+   "tested": 3,
+   "ok": 0,
+   "failure_reasons": {
+    "aria2: errorCode=1 Got EOF from peer.": 3
+   },
+   "conn_per_descriptor_median": null,
+   "nonbt_first_total": 3,
+   "stages": {},
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "a2-min-crypto-arc4": {
+   "label": "a2-min-crypto-arc4",
+   "kind": "aria2",
+   "note": "",
+   "tested": 30,
+   "ok": 29,
+   "failure_reasons": {
+    "aria2: errorCode=1 Peer didn't provide metadata_size. It seems that it doesn't have whole metadata.": 1
+   },
+   "conn_per_descriptor_median": 2,
+   "nonbt_first_total": 30,
+   "stages": {
+    "n_conn": {
+     "n": 29,
+     "median": 2,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "tracker_s": {
+     "n": 29,
+     "median": 0.037662,
+     "p95": 0.068333,
+     "min": 0.021974,
+     "max": 0.073953
+    },
+    "first_attempt_s": {
+     "n": 29,
+     "median": 1.043994,
+     "p95": 1.077918,
+     "min": 1.02863,
+     "max": 1.082367
+    },
+    "connect_s": {
+     "n": 29,
+     "median": 2.047459,
+     "p95": 2.081139,
+     "min": 2.03082,
+     "max": 2.084911
+    },
+    "handshake_s": {
+     "n": 29,
+     "median": 0.000165,
+     "p95": 0.000297,
+     "min": 0.000133,
+     "max": 0.000677
+    },
+    "ext_s": {
+     "n": 29,
+     "median": 0.000669,
+     "p95": 0.002497,
+     "min": 0.000399,
+     "max": 0.003488
+    },
+    "firstreq_s": {
+     "n": 29,
+     "median": 0.001913,
+     "p95": 0.043121,
+     "min": 0.000178,
+     "max": 0.043422
+    },
+    "transfer_s": {
+     "n": 29,
+     "median": 0.007387,
+     "p95": 0.202034,
+     "min": 0.000151,
+     "max": 0.308128
+    },
+    "verify_s": {
+     "n": 29,
+     "median": 0.000527,
+     "p95": 0.010123,
+     "min": 0.000249,
+     "max": 0.011513
+    },
+    "req_gap_ms": {
+     "n": 27,
+     "median": 1.12875,
+     "p95": 2.184,
+     "min": 0.675333,
+     "max": 3.528
+    },
+    "total_s": {
+     "n": 29,
+     "median": 2.085533,
+     "p95": 2.265887,
+     "min": 2.032115,
+     "max": 2.365081
+    },
+    "a_retry_logged_s": {
+     "n": 29,
+     "median": 1.044436,
+     "p95": 1.079136,
+     "min": 1.02907,
+     "max": 1.082833
+    },
+    "a_retry_to_plain_accept_s": {
+     "n": 29,
+     "median": 1.002248,
+     "p95": 1.005706,
+     "min": 1.001326,
+     "max": 1.005884
+    },
+    "a_announce_to_first_accept_s": {
+     "n": 29,
+     "median": 1.00702,
+     "p95": 1.015121,
+     "min": 1.004183,
+     "max": 1.022316
+    },
+    "a_got_to_saved_s": {
+     "n": 29,
+     "median": 1.004427,
+     "p95": 1.024797,
+     "min": 1.002204,
+     "max": 1.037156
+    },
+    "a_process_s": {
+     "n": 29,
+     "median": 4.098,
+     "p95": 4.294735,
+     "min": 4.043734,
+     "max": 4.404824
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "a2-force-encryption-false": {
+   "label": "a2-force-encryption-false",
+   "kind": "aria2",
+   "note": "",
+   "tested": 30,
+   "ok": 29,
+   "failure_reasons": {
+    "aria2: errorCode=1 Peer didn't provide metadata_size. It seems that it doesn't have whole metadata.": 1
+   },
+   "conn_per_descriptor_median": 2,
+   "nonbt_first_total": 30,
+   "stages": {
+    "n_conn": {
+     "n": 29,
+     "median": 2,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "tracker_s": {
+     "n": 29,
+     "median": 0.03449,
+     "p95": 0.062596,
+     "min": 0.024931,
+     "max": 0.078863
+    },
+    "first_attempt_s": {
+     "n": 29,
+     "median": 1.040423,
+     "p95": 1.070707,
+     "min": 1.02998,
+     "max": 1.086891
+    },
+    "connect_s": {
+     "n": 29,
+     "median": 2.047172,
+     "p95": 2.074273,
+     "min": 2.032545,
+     "max": 2.089929
+    },
+    "handshake_s": {
+     "n": 29,
+     "median": 0.000154,
+     "p95": 0.000611,
+     "min": 0.000134,
+     "max": 0.000782
+    },
+    "ext_s": {
+     "n": 29,
+     "median": 0.000715,
+     "p95": 0.002471,
+     "min": 0.00041,
+     "max": 0.003798
+    },
+    "firstreq_s": {
+     "n": 29,
+     "median": 0.000749,
+     "p95": 0.042369,
+     "min": 0.000136,
+     "max": 0.042447
+    },
+    "transfer_s": {
+     "n": 29,
+     "median": 0.006862,
+     "p95": 0.141766,
+     "min": 9.7e-05,
+     "max": 0.165084
+    },
+    "verify_s": {
+     "n": 29,
+     "median": 0.00054,
+     "p95": 0.007066,
+     "min": 0.000254,
+     "max": 0.008319
+    },
+    "req_gap_ms": {
+     "n": 27,
+     "median": 1.133333,
+     "p95": 2.354833,
+     "min": 0.679559,
+     "max": 2.4151
+    },
+    "total_s": {
+     "n": 29,
+     "median": 2.082267,
+     "p95": 2.225698,
+     "min": 2.040099,
+     "max": 2.254608
+    },
+    "a_retry_logged_s": {
+     "n": 29,
+     "median": 1.041232,
+     "p95": 1.071439,
+     "min": 1.030426,
+     "max": 1.087362
+    },
+    "a_retry_to_plain_accept_s": {
+     "n": 29,
+     "median": 1.002567,
+     "p95": 1.0103,
+     "min": 1.001488,
+     "max": 1.010602
+    },
+    "a_announce_to_first_accept_s": {
+     "n": 29,
+     "median": 1.007842,
+     "p95": 1.01053,
+     "min": 1.004272,
+     "max": 1.015278
+    },
+    "a_got_to_saved_s": {
+     "n": 29,
+     "median": 1.004844,
+     "p95": 1.013564,
+     "min": 1.003199,
+     "max": 1.016225
+    },
+    "a_process_s": {
+     "n": 29,
+     "median": 4.096506,
+     "p95": 4.249222,
+     "min": 4.050544,
+     "max": 4.277144
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "a2-min-crypto-plain": {
+   "label": "a2-min-crypto-plain",
+   "kind": "aria2",
+   "note": "",
+   "tested": 30,
+   "ok": 29,
+   "failure_reasons": {
+    "aria2: errorCode=1 Peer didn't provide metadata_size. It seems that it doesn't have whole metadata.": 1
+   },
+   "conn_per_descriptor_median": 2,
+   "nonbt_first_total": 30,
+   "stages": {
+    "n_conn": {
+     "n": 29,
+     "median": 2,
+     "p95": 2,
+     "min": 2,
+     "max": 2
+    },
+    "tracker_s": {
+     "n": 29,
+     "median": 0.036044,
+     "p95": 0.059559,
+     "min": 0.023386,
+     "max": 0.064644
+    },
+    "first_attempt_s": {
+     "n": 29,
+     "median": 1.043866,
+     "p95": 1.068537,
+     "min": 1.029537,
+     "max": 1.070807
+    },
+    "connect_s": {
+     "n": 29,
+     "median": 2.046876,
+     "p95": 2.073604,
+     "min": 2.031912,
+     "max": 2.07426
+    },
+    "handshake_s": {
+     "n": 29,
+     "median": 0.000157,
+     "p95": 0.000892,
+     "min": 0.000132,
+     "max": 0.000964
+    },
+    "ext_s": {
+     "n": 29,
+     "median": 0.000739,
+     "p95": 0.0045,
+     "min": 0.000438,
+     "max": 0.005551
+    },
+    "firstreq_s": {
+     "n": 29,
+     "median": 0.000911,
+     "p95": 0.042188,
+     "min": 0.000144,
+     "max": 0.042922
+    },
+    "transfer_s": {
+     "n": 29,
+     "median": 0.00653,
+     "p95": 0.213017,
+     "min": 0.000215,
+     "max": 0.213623
+    },
+    "verify_s": {
+     "n": 29,
+     "median": 0.000528,
+     "p95": 0.009769,
+     "min": 0.000306,
+     "max": 0.015279
+    },
+    "req_gap_ms": {
+     "n": 27,
+     "median": 0.906,
+     "p95": 2.2434,
+     "min": 0.62125,
+     "max": 3.427167
+    },
+    "total_s": {
+     "n": 29,
+     "median": 2.087061,
+     "p95": 2.276156,
+     "min": 2.035639,
+     "max": 2.276607
+    },
+    "a_retry_logged_s": {
+     "n": 29,
+     "median": 1.04431,
+     "p95": 1.070176,
+     "min": 1.030089,
+     "max": 1.071254
+    },
+    "a_retry_to_plain_accept_s": {
+     "n": 29,
+     "median": 1.002336,
+     "p95": 1.005541,
+     "min": 1.001384,
+     "max": 1.006371
+    },
+    "a_announce_to_first_accept_s": {
+     "n": 29,
+     "median": 1.006902,
+     "p95": 1.015886,
+     "min": 1.003886,
+     "max": 1.016656
+    },
+    "a_got_to_saved_s": {
+     "n": 29,
+     "median": 1.00438,
+     "p95": 1.02339,
+     "min": 1.002662,
+     "max": 1.02536
+    },
+    "a_process_s": {
+     "n": 29,
+     "median": 4.099757,
+     "p95": 4.307407,
+     "min": 4.04794,
+     "max": 4.3111
+    }
+   },
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "a2-force-encryption-true": {
+   "label": "a2-force-encryption-true",
+   "kind": "aria2",
+   "note": "",
+   "tested": 3,
+   "ok": 0,
+   "failure_reasons": {
+    "aria2: errorCode=1 Got EOF from peer.": 3
+   },
+   "conn_per_descriptor_median": null,
+   "nonbt_first_total": 3,
+   "stages": {},
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  },
+  "a2-over8MiB": {
+   "label": "a2-over8MiB",
+   "kind": "aria2",
+   "note": "",
+   "tested": 2,
+   "ok": 0,
+   "failure_reasons": {
+    "aria2: errorCode=1 Peer didn't provide metadata_size. It seems that it doesn't have whole metadata.": 2
+   },
+   "conn_per_descriptor_median": null,
+   "nonbt_first_total": 2,
+   "stages": {},
+   "largest": {
+    "size": 15118905,
+    "ok": false,
+    "total_s": null,
+    "transfer_s": null,
+    "nreq": null,
+    "req_gap_ms": null
+   }
+  }
+ },
+ "memcpu": [
+  {
+   "descriptors": 1000,
+   "index_bytes": 143204,
+   "descriptor_bytes": 393632556,
+   "load_to_listening_s": 0.101,
+   "rss_idle_after_load": 19591168,
+   "rss_peak_sampled": 19968000,
+   "vm_hwm_end": 19968000,
+   "rss_end": 19968000,
+   "rss_anon_end": 12648448,
+   "rss_file_end": 7319552,
+   "cpu_s_pass": 2.43,
+   "cpu_user_s": 1.34,
+   "cpu_sys_s": 1.09,
+   "pass_wall_s": 10.52,
+   "client": {
+    "client": "raw socket requester",
+    "tested": 1000,
+    "ok": 1000,
+    "have_none_seen": 1000,
+    "elapsed_s": 10.4,
+    "per_s": 95.8,
+    "MiB_per_s": 36.0,
+    "median_ms": 1.38,
+    "p95_ms": 44.42,
+    "max_ms": 70.5
+   },
+   "responder_stats": {
+    "conn": 1000,
+    "unknown_hash": 0,
+    "meta_blocks": 24537,
+    "meta_bytes": 393632556,
+    "rejects": 0,
+    "bad": 0,
+    "payload_requests_ignored": 0,
+    "active": 0,
+    "errs": {}
+   }
+  },
+  {
+   "descriptors": 5000,
+   "index_bytes": 716211,
+   "descriptor_bytes": 1969190392,
+   "load_to_listening_s": 0.101,
+   "rss_idle_after_load": 21803008,
+   "rss_peak_sampled": 22147072,
+   "vm_hwm_end": 22147072,
+   "rss_end": 22147072,
+   "rss_anon_end": 14970880,
+   "rss_file_end": 7176192,
+   "cpu_s_pass": 12.74,
+   "cpu_user_s": 6.98,
+   "cpu_sys_s": 5.76,
+   "pass_wall_s": 62.73,
+   "client": {
+    "client": "raw socket requester",
+    "tested": 5000,
+    "ok": 5000,
+    "have_none_seen": 5000,
+    "elapsed_s": 62.6,
+    "per_s": 79.8,
+    "MiB_per_s": 30.0,
+    "median_ms": 1.83,
+    "p95_ms": 46.07,
+    "max_ms": 145.8
+   },
+   "responder_stats": {
+    "conn": 5000,
+    "unknown_hash": 0,
+    "meta_blocks": 122767,
+    "meta_bytes": 1969190392,
+    "rejects": 0,
+    "bad": 0,
+    "payload_requests_ignored": 0,
+    "active": 0,
+    "errs": {}
+   }
+  },
+  {
+   "descriptors": 10000,
+   "index_bytes": 1432034,
+   "descriptor_bytes": 3850238248,
+   "load_to_listening_s": 0.102,
+   "rss_idle_after_load": 24727552,
+   "rss_peak_sampled": 24838144,
+   "vm_hwm_end": 24649728,
+   "rss_end": 23539712,
+   "rss_anon_end": 16801792,
+   "rss_file_end": 6737920,
+   "cpu_s_pass": 25.22,
+   "cpu_user_s": 13.8,
+   "cpu_sys_s": 11.42,
+   "pass_wall_s": 112.03,
+   "client": {
+    "client": "raw socket requester",
+    "tested": 10000,
+    "ok": 10000,
+    "have_none_seen": 10000,
+    "elapsed_s": 111.9,
+    "per_s": 89.4,
+    "MiB_per_s": 32.8,
+    "median_ms": 1.63,
+    "p95_ms": 45.27,
+    "max_ms": 147.7
+   },
+   "responder_stats": {
+    "conn": 10000,
+    "unknown_hash": 0,
+    "meta_blocks": 240163,
+    "meta_bytes": 3850238248,
+    "rejects": 0,
+    "bad": 0,
+    "payload_requests_ignored": 0,
+    "active": 0,
+    "errs": {}
+   }
+  },
+  {
+   "descriptors": 20385,
+   "index_bytes": 2919391,
+   "descriptor_bytes": 7946273648,
+   "load_to_listening_s": 0.101,
+   "rss_idle_after_load": 31129600,
+   "rss_peak_sampled": 31227904,
+   "vm_hwm_end": 31227904,
+   "rss_end": 31227904,
+   "rss_anon_end": 24322048,
+   "rss_file_end": 6905856,
+   "cpu_s_pass": 48.79,
+   "cpu_user_s": 26.83,
+   "cpu_sys_s": 21.96,
+   "pass_wall_s": 172.59,
+   "client": {
+    "client": "raw socket requester",
+    "tested": 20385,
+    "ok": 20385,
+    "have_none_seen": 20385,
+    "elapsed_s": 172.5,
+    "per_s": 118.2,
+    "MiB_per_s": 43.9,
+    "median_ms": 1.26,
+    "p95_ms": 43.22,
+    "max_ms": 159.2
+   },
+   "responder_stats": {
+    "conn": 20385,
+    "unknown_hash": 0,
+    "meta_blocks": 495529,
+    "meta_bytes": 7946273648,
+    "rejects": 0,
+    "bad": 0,
+    "payload_requests_ignored": 0,
+    "active": 0,
+    "errs": {}
+   }
+  }
+ ],
+ "robustness": [
+  {
+   "case": "truncated handshake (30 bytes, then close)",
+   "alive": true,
+   "observed": {
+    "reply": [],
+    "end": "eof"
+   },
+   "stats_delta": {
+    "conn": 2,
+    "meta_blocks": 7,
+    "meta_bytes": 104518
+   }
+  },
+  {
+   "case": "truncated handshake (30 bytes, held open 3 s) while a normal fetch runs",
+   "alive": true,
+   "observed": {
+    "reply": [],
+    "end": "timeout(open)",
+    "normal_fetch_meanwhile": true
+   },
+   "stats_delta": {
+    "conn": 3,
+    "meta_blocks": 14,
+    "meta_bytes": 209036
+   }
+  },
+  {
+   "case": "68 bytes that are not a BitTorrent handshake",
+   "alive": true,
+   "observed": {
+    "reply": [],
+    "end": "eof"
+   },
+   "stats_delta": {
+    "conn": 2,
+    "meta_blocks": 7,
+    "meta_bytes": 104518,
+    "bad": 1
+   }
+  },
+  {
+   "case": "wrong info-hash (20 random bytes)",
+   "alive": true,
+   "observed": {
+    "reply": [],
+    "end": "eof",
+    "closed_after_ms": 0.9
+   },
+   "stats_delta": {
+    "conn": 2,
+    "unknown_hash": 1,
+    "meta_blocks": 7,
+    "meta_bytes": 104518
+   }
+  },
+  {
+   "case": "handshake without the extension-protocol bit",
+   "alive": true,
+   "observed": {
+    "reply": [],
+    "end": "eof"
+   },
+   "stats_delta": {
+    "conn": 2,
+    "meta_blocks": 7,
+    "meta_bytes": 104518
+   }
+  },
+  {
+   "case": "length prefix 0xFFFFFFFF after a valid handshake",
+   "alive": true,
+   "observed": {
+    "reply": [
+     "handshake",
+     "id15",
+     "ext0:m=...,metadata_size=104518,v=..."
+    ],
+    "end": "eof"
+   },
+   "stats_delta": {
+    "conn": 2,
+    "meta_blocks": 7,
+    "meta_bytes": 104518,
+    "bad": 1
+   }
+  },
+  {
+   "case": "length prefix 1 MiB + 1 (one over the cap)",
+   "alive": true,
+   "observed": {
+    "reply": [
+     "handshake",
+     "id15",
+     "ext0:m=...,metadata_size=104518,v=..."
+    ],
+    "end": "eof"
+   },
+   "stats_delta": {
+    "conn": 2,
+    "meta_blocks": 7,
+    "meta_bytes": 104518,
+    "bad": 1
+   }
+  },
+  {
+   "case": "length prefix 1 MiB (at the cap), 1,000 bytes sent, then close",
+   "alive": true,
+   "observed": {
+    "reply": [
+     "handshake",
+     "id15",
+     "ext0:m=...,metadata_size=104518,v=..."
+    ],
+    "end": "eof"
+   },
+   "stats_delta": {
+    "conn": 2,
+    "meta_blocks": 7,
+    "meta_bytes": 104518
+   }
+  },
+  {
+   "case": "metadata request for out-of-range pieces (n, 10**9, -1) and a non-integer piece",
+   "alive": true,
+   "observed": {
+    "reply": [
+     "handshake",
+     "id15",
+     "ext0:m=...,metadata_size=104518,v=...",
+     "ext9:msg_type=2,piece=7",
+     "ext9:msg_type=2,piece=1000000000",
+     "ext9:msg_type=2,piece=-1",
+     "ext9:msg_type=2,piece=0",
+     "ext9:msg_type=1,piece=0,total_size=104518"
+    ],
+    "end": "timeout(open)",
+    "pieces_in_descriptor": 7
+   },
+   "stats_delta": {
+    "conn": 2,
+    "meta_blocks": 8,
+    "meta_bytes": 120902,
+    "rejects": 4
+   }
+  },
+  {
+   "case": "metadata request sent before the peer's extension handshake",
+   "alive": true,
+   "observed": {
+    "reply_before_ext_hs": [
+     "handshake",
+     "id15",
+     "ext0:m=...,metadata_size=104518,v=..."
+    ],
+    "reply_after_ext_hs_without_new_request": [],
+    "end": "timeout(open)"
+   },
+   "stats_delta": {
+    "conn": 2,
+    "meta_blocks": 7,
+    "meta_bytes": 104518
+   }
+  },
+  {
+   "case": "peer sends reject and data messages to the responder, then a valid request",
+   "alive": true,
+   "observed": {
+    "reply": [
+     "handshake",
+     "id15",
+     "ext0:m=...,metadata_size=104518,v=...",
+     "ext9:msg_type=1,piece=0,total_size=104518"
+    ],
+    "end": "timeout(open)"
+   },
+   "stats_delta": {
+    "conn": 2,
+    "meta_blocks": 8,
+    "meta_bytes": 120902
+   }
+  },
+  {
+   "case": "malformed bencode in an extension message",
+   "alive": true,
+   "observed": {
+    "reply": [
+     "handshake",
+     "id15",
+     "ext0:m=...,metadata_size=104518,v=..."
+    ],
+    "end": "eof"
+   },
+   "stats_delta": {
+    "conn": 2,
+    "meta_blocks": 7,
+    "meta_bytes": 104518,
+    "bad": 1
+   }
+  },
+  {
+   "case": "extension handshake whose payload is not a dictionary (i5e)",
+   "alive": true,
+   "observed": {
+    "reply": [
+     "handshake",
+     "id15",
+     "ext0:m=...,metadata_size=104518,v=..."
+    ],
+    "end": "eof"
+   },
+   "stats_delta": {
+    "conn": 2,
+    "meta_blocks": 7,
+    "meta_bytes": 104518,
+    "bad": 1
+   }
+  },
+  {
+   "case": "piece request (id 6) and other BitTorrent messages",
+   "alive": true,
+   "observed": {
+    "reply": [
+     "handshake",
+     "id15",
+     "ext0:m=...,metadata_size=104518,v=...",
+     "ext9:msg_type=1,piece=0,total_size=104518"
+    ],
+    "end": "timeout(open)"
+   },
+   "stats_delta": {
+    "conn": 2,
+    "meta_blocks": 8,
+    "meta_bytes": 120902,
+    "payload_requests_ignored": 1
+   }
+  },
+  {
+   "case": "10,000 keep-alives, then a valid request",
+   "alive": true,
+   "observed": {
+    "reply_count_by_kind": {
+     "ext9:msg_type=1,piece=0,total_size=104518": 1,
+     "ext0:m=...,metadata_size=104518,v=...": 1,
+     "handshake": 1,
+     "id15": 1
+    },
+    "end": "timeout(open)"
+   },
+   "stats_delta": {
+    "conn": 2,
+    "meta_blocks": 8,
+    "meta_bytes": 120902
+   }
+  },
+  {
+   "case": "many idle connections that never send (2,100), then a normal fetch",
+   "alive": true,
+   "observed": {
+    "opened": 2100,
+    "open_error": null,
+    "fetch_while_held": {
+     "ok": false,
+     "error": "TimeoutError('timed out')",
+     "s": 30.03
+    },
+    "responder_open_file_limit": [
+     "1048576",
+     "1048576"
+    ],
+    "responder_fds_while_held": 2108,
+    "open_s": 0.88
+   },
+   "stats_delta": {
+    "conn": 2102,
+    "meta_blocks": 7,
+    "meta_bytes": 104518
+   }
+  },
+  {
+   "case": "restart mid-transfer (SIGTERM)",
+   "alive": true,
+   "observed": {
+    "blocks_in_descriptor": 923,
+    "blocks_received_before_end": 100,
+    "client_saw": "eof",
+    "client_saw_end_after_signal_ms": 4.1,
+    "responder_exit_code": -15,
+    "restart_listening": true,
+    "restart_to_listening_s": 0.102,
+    "refetch_after_restart": {
+     "ok": true,
+     "s": 0.288
+    },
+    "restart_total_s": 0.109,
+    "signal": "SIGTERM"
+   },
+   "stats_delta": null
+  },
+  {
+   "case": "restart mid-transfer (SIGKILL)",
+   "alive": true,
+   "observed": {
+    "blocks_in_descriptor": 923,
+    "blocks_received_before_end": 100,
+    "client_saw": "eof",
+    "client_saw_end_after_signal_ms": 5.3,
+    "responder_exit_code": -9,
+    "restart_listening": true,
+    "restart_to_listening_s": 0.103,
+    "refetch_after_restart": {
+     "ok": true,
+     "s": 0.312
+    },
+    "restart_total_s": 0.108,
+    "signal": "SIGKILL"
+   },
+   "stats_delta": null
+  }
+ ],
+ "responder_sigint_exit_code": -2
+}

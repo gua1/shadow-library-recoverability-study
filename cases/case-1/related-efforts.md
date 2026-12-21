@@ -1,0 +1,10 @@
+# Case 1: related efforts
+
+Public efforts around case 1's torrents that the study knows of, read from public pages only. Times are UTC.
+
+| Effort | What it is | Source, and when |
+|---|---|---|
+| ATor, "Torrent Swarm Triage" | A per-torrent seeder-health dashboard (dead, critical, endangered, healthy) built from a baseline catalog dated 2026-12-10. It asks people to seed dead or critical torrents and takes data updates by pull request. The study's catalog is ATor's file | [dashboard](https://project-elyx.github.io/ATor/), [source](https://github.com/Project-ELYX/ATor); discussed on [Hacker News](https://news.ycombinator.com/item?id=50955002), posted 2026-12-18 18:06 |
+| ArchiveTeam | No ArchiveTeam project for the library was found: no tracker or Warrior project, no grab repository, no entry on Current Projects. Its [wiki page for the library](https://wiki.archiveteam.org/index.php/Anna%27s_Archive) is a stub, created 2026-12-17 01:58, quoting the shutdown notice. ArchiveBot captured the shutdown pages and the source-code archive offered on them. Asked in ArchiveTeam's IRC channels whether to download the torrents and ask the Internet Archive to keep them dark, the ArchiveBot maintainer answered "Doubtful", citing among other reasons a size of over a petabyte | ArchiveTeam's wiki, tracker, GitHub organization, ArchiveBot viewer and [public IRC logs](https://irclogs.archivete.am/), read 2026-12-19 21:00 to 22:10 |
+| r/DataHoarder | Threads after the shutdown include [one announcing it](https://www.reddit.com/r/DataHoarder/comments/1ymirv4/annas_archive_is_dead/), which points to Wayback Machine copies of the library's torrent list, and [one asking how to help preserve it](https://www.reddit.com/r/DataHoarder/comments/1ymk9rd/annas_dead_how_can_we_help_preserve_that/). No organized seeding sign-up was seen | Read through the Arctic Shift archive, whose copy ended 2026-12-17 18:03; later posts were not seen |
+| Wayback Machine | Holds the library's torrent list (`torrents.json`) as captured 2026-12-10 01:38, and its torrents page as last captured successfully 2026-12-15 01:09 | Wayback Machine capture index, read 2026-12-19 |

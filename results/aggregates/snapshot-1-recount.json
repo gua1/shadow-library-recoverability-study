@@ -1,0 +1,285 @@
+{
+ "snapshot_id": "R1-20261219T2040Z",
+ "catalog": {
+  "name": "ATor torrentlist_combined.json",
+  "git_commit": "3faffa67b0065dae1a1e1590b9de281b321b9730",
+  "sha256": "e296851bc1d5cb9bbe8d103909768fdd76075747caa48d3e6fd4b6e6ca70e2fa",
+  "rows": 25505,
+  "active": 25386,
+  "obsolete": 119,
+  "active_bytes": 1531007005831099
+ },
+ "manifest": {
+  "rows": 19542,
+  "distinct_infohashes": 19542,
+  "duplicates": 0,
+  "catalog_active": 19532,
+  "catalog_obsolete": 10,
+  "outside_catalog": 0,
+  "active_by_source_type": {
+   "fetched-raw": 181,
+   "fetched-wrapper": 1712,
+   "original": 17639
+  },
+  "info_bytes_total": 6753752458
+ },
+ "totals": {
+  "active_held": 19532,
+  "active_held_bytes": 1185548463935144,
+  "active_missing": 5854,
+  "active_missing_bytes": 345458541895955
+ },
+ "by_collection": {
+  "aa_derived_mirror_metadata": {
+   "active": 1,
+   "active_bytes": 1518802364904,
+   "held": 1,
+   "held_bytes": 1518802364904,
+   "missing": 0,
+   "missing_bytes": 0,
+   "obsolete_in_catalog": 27,
+   "obsolete_in_pack": 1
+  },
+  "aa_magazines": {
+   "active": 185,
+   "active_bytes": 52908147507363,
+   "held": 68,
+   "held_bytes": 19209957842381,
+   "missing": 117,
+   "missing_bytes": 33698189664982,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "aa_misc_data": {
+   "active": 11,
+   "active_bytes": 27130836245856,
+   "held": 7,
+   "held_bytes": 10094937768492,
+   "missing": 4,
+   "missing_bytes": 17035898477364,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "academia_edu": {
+   "active": 1889,
+   "active_bytes": 67950316243460,
+   "held": 157,
+   "held_bytes": 5639852894666,
+   "missing": 1732,
+   "missing_bytes": 62310463348794,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "duxiu": {
+   "active": 1018,
+   "active_bytes": 294380593716414,
+   "held": 1003,
+   "held_bytes": 290176050553331,
+   "missing": 15,
+   "missing_bytes": 4204543163083,
+   "obsolete_in_catalog": 9,
+   "obsolete_in_pack": 1
+  },
+  "gbooks": {
+   "active": 1,
+   "active_bytes": 10207449824,
+   "held": 1,
+   "held_bytes": 10207449824,
+   "missing": 0,
+   "missing_bytes": 0,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "hathitrust": {
+   "active": 291,
+   "active_bytes": 4833575819021,
+   "held": 291,
+   "held_bytes": 4833575819021,
+   "missing": 0,
+   "missing_bytes": 0,
+   "obsolete_in_catalog": 1,
+   "obsolete_in_pack": 0
+  },
+  "ia": {
+   "active": 743,
+   "active_bytes": 303521772559437,
+   "held": 742,
+   "held_bytes": 303517717879390,
+   "missing": 1,
+   "missing_bytes": 4054680047,
+   "obsolete_in_catalog": 17,
+   "obsolete_in_pack": 1
+  },
+  "libgen_li_comics": {
+   "active": 2784,
+   "active_bytes": 141589153640529,
+   "held": 2773,
+   "held_bytes": 140763738342078,
+   "missing": 11,
+   "missing_bytes": 825415298451,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "libgen_li_fic": {
+   "active": 1399,
+   "active_bytes": 2082851646161,
+   "held": 1329,
+   "held_bytes": 2001089001801,
+   "missing": 70,
+   "missing_bytes": 81762644360,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "libgen_li_fiction_rus": {
+   "active": 2,
+   "active_bytes": 2850530626747,
+   "held": 2,
+   "held_bytes": 2850530626747,
+   "missing": 0,
+   "missing_bytes": 0,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "libgen_li_magazines": {
+   "active": 1963,
+   "active_bytes": 63206989402966,
+   "held": 1793,
+   "held_bytes": 57912216537854,
+   "missing": 170,
+   "missing_bytes": 5294772865112,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "libgen_li_non_fic": {
+   "active": 1048,
+   "active_bytes": 4173971053920,
+   "held": 928,
+   "held_bytes": 3954198182497,
+   "missing": 120,
+   "missing_bytes": 219772871423,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "libgen_li_standarts": {
+   "active": 999,
+   "active_bytes": 2095517849208,
+   "held": 999,
+   "held_bytes": 2095517849208,
+   "missing": 0,
+   "missing_bytes": 0,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "libgen_rs_fic": {
+   "active": 3146,
+   "active_bytes": 5324273253455,
+   "held": 3070,
+   "held_bytes": 5074927661197,
+   "missing": 76,
+   "missing_bytes": 249345592258,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "libgen_rs_non_fic": {
+   "active": 4533,
+   "active_bytes": 82403673436257,
+   "held": 4387,
+   "held_bytes": 78027443284775,
+   "missing": 146,
+   "missing_bytes": 4376230151482,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "magzdb": {
+   "active": 24,
+   "active_bytes": 6898023268260,
+   "held": 24,
+   "held_bytes": 6898023268260,
+   "missing": 0,
+   "missing_bytes": 0,
+   "obsolete_in_catalog": 1,
+   "obsolete_in_pack": 0
+  },
+  "nexusstc": {
+   "active": 77,
+   "active_bytes": 7159124086426,
+   "held": 30,
+   "held_bytes": 2717510513109,
+   "missing": 47,
+   "missing_bytes": 4441613573317,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "other_metadata": {
+   "active": 29,
+   "active_bytes": 551228646179,
+   "held": 29,
+   "held_bytes": 551228646179,
+   "missing": 0,
+   "missing_bytes": 0,
+   "obsolete_in_catalog": 1,
+   "obsolete_in_pack": 1
+  },
+  "r_collection": {
+   "active": 2948,
+   "active_bytes": 72640195258212,
+   "held": 165,
+   "held_bytes": 4509343793889,
+   "missing": 2783,
+   "missing_bytes": 68130851464323,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "scihub": {
+   "active": 909,
+   "active_bytes": 94145107863908,
+   "held": 906,
+   "held_bytes": 93658109265319,
+   "missing": 3,
+   "missing_bytes": 486998598589,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "upload": {
+   "active": 512,
+   "active_bytes": 86680026067737,
+   "held": 376,
+   "held_bytes": 60548275252318,
+   "missing": 136,
+   "missing_bytes": 26131750815419,
+   "obsolete_in_catalog": 20,
+   "obsolete_in_pack": 3
+  },
+  "wikilib": {
+   "active": 371,
+   "active_bytes": 109526165219054,
+   "held": 11,
+   "held_bytes": 2961210271799,
+   "missing": 360,
+   "missing_bytes": 106564954947255,
+   "obsolete_in_catalog": 0,
+   "obsolete_in_pack": 0
+  },
+  "worldcat": {
+   "active": 1,
+   "active_bytes": 281575216478,
+   "held": 1,
+   "held_bytes": 281575216478,
+   "missing": 0,
+   "missing_bytes": 0,
+   "obsolete_in_catalog": 2,
+   "obsolete_in_pack": 1
+  },
+  "zlib": {
+   "active": 502,
+   "active_bytes": 97144347389323,
+   "held": 439,
+   "held_bytes": 85742423649627,
+   "missing": 63,
+   "missing_bytes": 11401923739696,
+   "obsolete_in_catalog": 41,
+   "obsolete_in_pack": 2
+  }
+ },
+ "note": "Aggregate counts and catalog data_size byte totals only. Independent recomputation, 2026-12-19."
+}

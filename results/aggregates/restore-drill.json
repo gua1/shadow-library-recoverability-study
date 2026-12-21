@@ -1,0 +1,393 @@
+{
+ "drill": "restore drill from a copy held on a second machine; the original machine was not contacted",
+ "hashes": {
+  "catalog_matches_pin": true,
+  "catalog_sha256": "e296851bc1d5cb9bbe8d103909768fdd76075747caa48d3e6fd4b6e6ca70e2fa",
+  "checked_on": [
+   "second machine, after staging",
+   "guest at start",
+   "guest at end (unchanged)"
+  ],
+  "manifest_matches_SHA256SUMS_and_recorded": true,
+  "manifest_sha256": "d7d2cf1557ad7fb23337d20ae81eaf806509009649c6e3b35a94364d90e76585",
+  "pack_matches_SHA256SUMS": true,
+  "pack_matches_recorded_prefix_suffix_295cc70b_958571f1": true,
+  "pack_rebuilt_from_slices_matches": true,
+  "pack_sha256": "295cc70bcb70c2e1a8cb3934c37d73a0471d5642da61fa87b423748a958571f1",
+  "summary_json_matches_SHA256SUMS": true
+ },
+ "not_run": {
+  "LocalCheck_py": "needs libtorrent (and aria2 for LocalCheck.py), not installed in the offline test environment; no package download was allowed",
+  "Timing_py": "needs libtorrent (and aria2 for LocalCheck.py), not installed in the offline test environment; no package download was allowed",
+  "test_loopback_py": "needs libtorrent (and aria2 for LocalCheck.py), not installed in the offline test environment; no package download was allowed"
+ },
+ "own_verification": {
+  "bytes_after_last_slice": 0,
+  "catalog_crosscheck": {
+   "catalog_active": 19532,
+   "catalog_obsolete": 10,
+   "data_size_matches": 19542,
+   "group_column_matches": 19542,
+   "status_column_matches": 19542
+  },
+  "files_described": {
+   "max": 192396,
+   "median": 1000.0,
+   "min": 1,
+   "total": 64572754
+  },
+  "gaps": 0,
+  "largest": {
+   "bytes": 15118905,
+   "collection": "zlib",
+   "files": 192396,
+   "private": "absent",
+   "source_type": "original",
+   "version": "v1"
+  },
+  "negative_controls": {
+   "behaved_as_expected": 8,
+   "total": 8
+  },
+  "noncanonical_bencode_forms": {},
+  "one_bencoded_dict_nothing_trailing": 19542,
+  "overlaps": 0,
+  "passed_all": 19542,
+  "private_flag": {
+   "absent": 19542
+  },
+  "rows": 19542,
+  "sha1_equals_btih": 19542,
+  "sha256_equals_info_sha256": 19542,
+  "sizes": {
+   "buckets": {
+    "100KiB_to_under_1MiB": 8233,
+    "10KiB_to_under_100KiB": 9127,
+    "1KiB_to_under_10KiB": 292,
+    "1MiB_to_under_8MiB": 1614,
+    "exactly_8MiB": 0,
+    "over_8MiB": 2,
+    "under_1KiB": 274
+   },
+   "count": 19542,
+   "max": 15118905,
+   "mean": 345601.9,
+   "median": 102984.5,
+   "min": 138,
+   "p05": 59820,
+   "p25": 74749,
+   "p75": 171493,
+   "p95": 2819633,
+   "p99": 3105731,
+   "total_bytes": 6753752458
+  },
+  "smallest": {
+   "bytes": 138,
+   "collection": "aa_misc_data",
+   "files": 1,
+   "private": "absent",
+   "source_type": "original",
+   "version": "v1"
+  },
+  "source_type": {
+   "fetched-raw": 181,
+   "fetched-wrapper": 1713,
+   "original": 17648
+  },
+  "v1_piece_count_vs_length": {
+   "ok": 19542
+  },
+  "versions": {
+   "v1": 19542
+  }
+ },
+ "per_collection_comparison": {
+  "collections": 25,
+  "differences": 0,
+  "gaps_by_collection": {
+   "aa_derived_mirror_metadata": 0,
+   "aa_magazines": 117,
+   "aa_misc_data": 4,
+   "academia_edu": 1732,
+   "duxiu": 15,
+   "gbooks": 0,
+   "hathitrust": 0,
+   "ia": 1,
+   "libgen_li_comics": 11,
+   "libgen_li_fic": 70,
+   "libgen_li_fiction_rus": 0,
+   "libgen_li_magazines": 170,
+   "libgen_li_non_fic": 120,
+   "libgen_li_standarts": 0,
+   "libgen_rs_fic": 76,
+   "libgen_rs_non_fic": 146,
+   "magzdb": 0,
+   "nexusstc": 47,
+   "other_metadata": 0,
+   "r_collection": 2783,
+   "scihub": 3,
+   "upload": 136,
+   "wikilib": 360,
+   "worldcat": 0,
+   "zlib": 63
+  },
+  "held_by_collection": {
+   "aa_derived_mirror_metadata": 1,
+   "aa_magazines": 68,
+   "aa_misc_data": 7,
+   "academia_edu": 157,
+   "duxiu": 1003,
+   "gbooks": 1,
+   "hathitrust": 291,
+   "ia": 742,
+   "libgen_li_comics": 2773,
+   "libgen_li_fic": 1329,
+   "libgen_li_fiction_rus": 2,
+   "libgen_li_magazines": 1793,
+   "libgen_li_non_fic": 928,
+   "libgen_li_standarts": 999,
+   "libgen_rs_fic": 3070,
+   "libgen_rs_non_fic": 4387,
+   "magzdb": 24,
+   "nexusstc": 30,
+   "other_metadata": 29,
+   "r_collection": 165,
+   "scihub": 906,
+   "upload": 376,
+   "wikilib": 11,
+   "worldcat": 1,
+   "zlib": 439
+  },
+  "sources": [
+   "R1Audit remaining_by_group (measured)",
+   "Coverage.py (hard-coded gaps)",
+   "membership reconciliation summary-counts.json",
+   "snapshot summary.json",
+   "drill_verify (measured)"
+  ]
+ },
+ "r1audit": {
+  "active": 19532,
+  "errors": {},
+  "info_over_8_MiB": 2,
+  "manifest_rows": 19542,
+  "missing_active": 5854,
+  "missing_bytes": 345458541895955,
+  "obsolete_in_pack": 10,
+  "ok": true,
+  "pack_bytes": 6753752458,
+  "rc": 0,
+  "represented_bytes": 1185548463935144,
+  "self_test_cases_passed": 13,
+  "unique_verified": 19542
+ },
+ "responder": {
+  "code_changed": false,
+  "how_pointed": "index passed by argument to the responder; the raw client pointed at the same index",
+  "index": {
+   "built_from": "manifest.tsv, pointing at the staged pack.bin",
+   "entries": 19542,
+   "original_index_paths_present_on_copy": 0
+  },
+  "network": {
+   "non_loopback_addresses": 0,
+   "tracer_positive_control_flagged": true
+  },
+  "runs": {
+   "all": {
+    "client": {
+     "MiB_per_s": 50.4,
+     "client": "raw socket requester",
+     "elapsed_s": 127.8,
+     "have_none_seen": 19542,
+     "max_ms": 71.3,
+     "median_ms": 1.04,
+     "ok": 19542,
+     "p95_ms": 42.17,
+     "per_s": 152.9,
+     "tested": 19542
+    },
+    "responder_stats": {
+     "active": 0,
+     "bad": 0,
+     "conn": 19542,
+     "errs": {},
+     "meta_blocks": 422304,
+     "meta_bytes": 6753752458,
+     "payload_requests_ignored": 0,
+     "rejects": 0,
+     "unknown_hash": 0
+    }
+   },
+   "alltraced": {
+    "client": {
+     "MiB_per_s": 39.6,
+     "client": "raw socket requester",
+     "elapsed_s": 162.6,
+     "have_none_seen": 19542,
+     "max_ms": 263.3,
+     "median_ms": 3.26,
+     "ok": 19542,
+     "p95_ms": 45.44,
+     "per_s": 120.2,
+     "tested": 19542
+    },
+    "responder_stats": {
+     "active": 0,
+     "bad": 0,
+     "conn": 19542,
+     "errs": {},
+     "meta_blocks": 422304,
+     "meta_bytes": 6753752458,
+     "payload_requests_ignored": 0,
+     "rejects": 0,
+     "unknown_hash": 0
+    }
+   },
+   "sample1000": {
+    "client": {
+     "MiB_per_s": 39.4,
+     "client": "raw socket requester",
+     "elapsed_s": 8.8,
+     "have_none_seen": 1000,
+     "max_ms": 82.0,
+     "median_ms": 3.45,
+     "ok": 1000,
+     "p95_ms": 47.65,
+     "per_s": 113.2,
+     "tested": 1000
+    },
+    "responder_stats": {
+     "active": 0,
+     "bad": 0,
+     "conn": 1000,
+     "errs": {},
+     "meta_blocks": 22775,
+     "meta_bytes": 364530225,
+     "payload_requests_ignored": 0,
+     "rejects": 0,
+     "unknown_hash": 0
+    }
+   }
+  }
+ },
+ "seconds": {
+  "guest_build_pack_index": 0.201,
+  "guest_clone_and_boot": 10,
+  "guest_compare": 0.041,
+  "guest_coverage": 0.174,
+  "guest_data_unchanged": 0.005,
+  "guest_hash_data_at_end": 4.594,
+  "guest_hash_data_in_guest": 5.611,
+  "guest_hashes_vs_receipts": 0.018,
+  "guest_hashes_vs_receipts_negative_control": 0.022,
+  "guest_make_data_readonly": 0.163,
+  "guest_mdr_copy_unchanged": 0.008,
+  "guest_r1audit_audit": 11.652,
+  "guest_r1audit_selftest": 0.066,
+  "guest_raw_client_all": 127.942,
+  "guest_raw_client_alltraced": 162.692,
+  "guest_raw_client_sample1000": 8.949,
+  "guest_responder_start_all": 0.229,
+  "guest_responder_start_alltraced": 0.226,
+  "guest_responder_start_sample1000": 0.219,
+  "guest_responder_stop_all": 6.028,
+  "guest_responder_stop_alltraced": 6.021,
+  "guest_responder_stop_sample1000": 6.031,
+  "guest_script_hashes": 0.011,
+  "guest_ship_data_in": 19,
+  "guest_trace_control": 0.025,
+  "guest_trace_control_summary": 0.026,
+  "guest_trace_summary_all": 6.087,
+  "guest_verify_pack": 182.187,
+  "guest_verify_store": 73.806,
+  "guest_whole_run": 640.7,
+  "host_sha256_pack_manifest_summary": 5.352,
+  "stage_chown": 0.311,
+  "stage_copy_out_as_root_block_clone": 2.859
+ },
+ "snapshot_id": "R1-20261219T2040Z",
+ "when": "2026-12-20T02:24:41Z to 2026-12-20T02:35:18Z",
+ "wrappers": {
+  "active_held_if_added": 20375,
+  "active_missing_if_added": 5011,
+  "already_in_R1": 1961,
+  "already_in_R1_by_source_type": {
+   "fetched-raw": 181,
+   "original": 1780
+  },
+  "claim_compared": {
+   "claimed_distinct_fetched": 2574,
+   "claimed_duplicating_held_about": 1585,
+   "measured_already_in_R1": 1961,
+   "measured_distinct": 2804
+  },
+  "held_by_collection_if_added": {
+   "aa_derived_mirror_metadata": 1,
+   "aa_magazines": 116,
+   "aa_misc_data": 9,
+   "academia_edu": 369,
+   "duxiu": 1003,
+   "gbooks": 1,
+   "hathitrust": 291,
+   "ia": 743,
+   "libgen_li_comics": 2774,
+   "libgen_li_fic": 1389,
+   "libgen_li_fiction_rus": 2,
+   "libgen_li_magazines": 1859,
+   "libgen_li_non_fic": 1019,
+   "libgen_li_standarts": 999,
+   "libgen_rs_fic": 3108,
+   "libgen_rs_non_fic": 4499,
+   "magzdb": 24,
+   "nexusstc": 52,
+   "other_metadata": 29,
+   "r_collection": 246,
+   "scihub": 909,
+   "upload": 433,
+   "wikilib": 11,
+   "worldcat": 1,
+   "zlib": 488
+  },
+  "info_sha1_matches_name": 2804,
+  "mtime_vs_freeze": {
+   "freeze_utc": "2026-12-19T20:43:58Z",
+   "info_at_or_after_freeze": 929,
+   "info_before_freeze": 1875,
+   "torrent_at_or_after_freeze": 929,
+   "torrent_before_freeze": 1875
+  },
+  "new_active_by_collection": {
+   "aa_magazines": 48,
+   "aa_misc_data": 2,
+   "academia_edu": 212,
+   "ia": 1,
+   "libgen_li_comics": 1,
+   "libgen_li_fic": 60,
+   "libgen_li_magazines": 66,
+   "libgen_li_non_fic": 91,
+   "libgen_rs_fic": 38,
+   "libgen_rs_non_fic": 112,
+   "nexusstc": 22,
+   "r_collection": 81,
+   "scihub": 3,
+   "upload": 57,
+   "zlib": 49
+  },
+  "new_all_catalog_active": 843,
+  "new_since_freeze": 843,
+  "pairs": 2804,
+  "private_flag": {
+   "absent": 2804
+  },
+  "torrent_info_byte_identical_to_info_file": 2804,
+  "torrent_parses_as_one_dict": 2804,
+  "torrent_top_level_keys": {
+   "creation date": 2804,
+   "info": 2804
+  },
+  "versions": {
+   "v1": 2804
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+  "label": "SYNTHETIC FIXTURE, NOT THE REAL PACK",
+  "what": "Self-tests of the four check scripts on synthetic data only, in a container with no network interface. Two identical runs. No real torrent, descriptor or peer is involved.",
+  "scripts_sha256": {
+    "R1Audit.py": "abf391acd11efbda7528d702d0cc3297e18f7e7a39ca1719e5d28907651354a2",
+    "Coverage.py": "526616ed4486dd6f25211cdeb4e2e782b55a6ddfc6fd64b45125c84f083ea7a1",
+    "LocalCheck.py": "42ecae5cfaaef915c995ae89a5e1db28ab4c25248fe8cd290d3f73fc5c35f936",
+    "Timing.py": "f3ec5c5ca6af43e3f02eebe15c28fe118ef3a3bb4f1c26646032c1f3393c83b5"
+  },
+  "environment": {
+    "os": "Ubuntu 24.04.5",
+    "python": "3.12.3",
+    "aria2": "1.37.0",
+    "libtorrent": [
+      "2.0.10 (distribution package)",
+      "2.1.3 (PyPI)"
+    ],
+    "network": "no network interface; loopback only"
+  },
+  "runs": [
+    {
+      "run": "run1",
+      "run_utc": "2026-12-19T22:04Z",
+      "R1Audit.py --self-test": {
+        "ok": true,
+        "cases_passed": 13,
+        "exit": 0
+      },
+      "R1Audit.py on a 5-object fixture and deliberately broken variants": {
+        "cases": 12,
+        "cases_not_as_expected": 0
+      },
+      "R1Audit.py misuse, exit": 2,
+      "Coverage.py on a synthetic catalog and deliberately broken variants": {
+        "cases": 5,
+        "cases_not_as_expected": 0
+      },
+      "LocalCheck.py and Timing.py with wrong expected bytes (negative controls)": {
+        "cases": 2,
+        "cases_not_as_expected": 0
+      },
+      "v2 fixture": [
+        {
+          "libtorrent": "2.0.10",
+          "valid_v2_fixture": "accepted",
+          "one_bit_flipped_in_piece_layer": "rejected (a piece layer is invalid)"
+        },
+        {
+          "libtorrent": "2.1.3",
+          "valid_v2_fixture": "accepted",
+          "one_bit_flipped_in_piece_layer": "rejected (a piece layer is invalid)"
+        }
+      ],
+      "LocalCheck.py rows": "localcheck-synthetic.csv",
+      "Timing.py medians": "timing-synthetic.csv"
+    },
+    {
+      "run": "run2",
+      "run_utc": "2026-12-19T22:08Z",
+      "R1Audit.py --self-test": {
+        "ok": true,
+        "cases_passed": 13,
+        "exit": 0
+      },
+      "R1Audit.py on a 5-object fixture and deliberately broken variants": {
+        "cases": 12,
+        "cases_not_as_expected": 0
+      },
+      "R1Audit.py misuse, exit": 2,
+      "Coverage.py on a synthetic catalog and deliberately broken variants": {
+        "cases": 5,
+        "cases_not_as_expected": 0
+      },
+      "LocalCheck.py and Timing.py with wrong expected bytes (negative controls)": {
+        "cases": 2,
+        "cases_not_as_expected": 0
+      },
+      "v2 fixture": [
+        {
+          "libtorrent": "2.0.10",
+          "valid_v2_fixture": "accepted",
+          "one_bit_flipped_in_piece_layer": "rejected (a piece layer is invalid)"
+        },
+        {
+          "libtorrent": "2.1.3",
+          "valid_v2_fixture": "accepted",
+          "one_bit_flipped_in_piece_layer": "rejected (a piece layer is invalid)"
+        }
+      ],
+      "LocalCheck.py rows": "localcheck-synthetic.csv",
+      "Timing.py medians": "timing-synthetic.csv"
+    }
+  ]
+}

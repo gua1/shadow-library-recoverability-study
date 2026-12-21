@@ -1,0 +1,98 @@
+{
+  "active": 19532,
+  "active_info_over_8_MiB": 2,
+  "errors": {},
+  "expected": {
+    "active": 19532,
+    "missing_active": 5854,
+    "missing_bytes": 345458541895955,
+    "pack_bytes": 6753752458,
+    "represented_bytes": 1185548463935144
+  },
+  "info_over_8_MiB": 2,
+  "manifest_rows": 19542,
+  "missing_active": 5854,
+  "missing_bytes": 345458541895955,
+  "obsolete_in_pack": 10,
+  "ok": true,
+  "pack_bytes": 6753752458,
+  "receipt_note": "Compare both full hashes to the independent source receipt before signing off.",
+  "remaining_by_group": {
+    "aa_magazines": {
+      "ids": 117,
+      "payload_bytes": 33698189664982
+    },
+    "aa_misc_data": {
+      "ids": 4,
+      "payload_bytes": 17035898477364
+    },
+    "academia_edu": {
+      "ids": 1732,
+      "payload_bytes": 62310463348794
+    },
+    "duxiu": {
+      "ids": 15,
+      "payload_bytes": 4204543163083
+    },
+    "ia": {
+      "ids": 1,
+      "payload_bytes": 4054680047
+    },
+    "libgen_li_comics": {
+      "ids": 11,
+      "payload_bytes": 825415298451
+    },
+    "libgen_li_fic": {
+      "ids": 70,
+      "payload_bytes": 81762644360
+    },
+    "libgen_li_magazines": {
+      "ids": 170,
+      "payload_bytes": 5294772865112
+    },
+    "libgen_li_non_fic": {
+      "ids": 120,
+      "payload_bytes": 219772871423
+    },
+    "libgen_rs_fic": {
+      "ids": 76,
+      "payload_bytes": 249345592258
+    },
+    "libgen_rs_non_fic": {
+      "ids": 146,
+      "payload_bytes": 4376230151482
+    },
+    "nexusstc": {
+      "ids": 47,
+      "payload_bytes": 4441613573317
+    },
+    "r_collection": {
+      "ids": 2783,
+      "payload_bytes": 68130851464323
+    },
+    "scihub": {
+      "ids": 3,
+      "payload_bytes": 486998598589
+    },
+    "upload": {
+      "ids": 136,
+      "payload_bytes": 26131750815419
+    },
+    "wikilib": {
+      "ids": 360,
+      "payload_bytes": 106564954947255
+    },
+    "zlib": {
+      "ids": 63,
+      "payload_bytes": 11401923739696
+    }
+  },
+  "represented_bytes": 1185548463935144,
+  "sha256": {
+    "SHA256SUMS": "4a4c1864b752de2730f563495aff82717a8ef13f4a87b2ec47667f7b7a7cc5a2",
+    "catalog": "e296851bc1d5cb9bbe8d103909768fdd76075747caa48d3e6fd4b6e6ca70e2fa",
+    "manifest.tsv": "d7d2cf1557ad7fb23337d20ae81eaf806509009649c6e3b35a94364d90e76585",
+    "pack.bin": "295cc70bcb70c2e1a8cb3934c37d73a0471d5642da61fa87b423748a958571f1"
+  },
+  "unique_verified": 19542
+}
