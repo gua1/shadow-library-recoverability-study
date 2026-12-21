@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="832" viewBox="0 0 800 832">
+<title>Case 1: progress through the procedure</title>
+<desc>Checklist of case 1's progress through the procedure: 21 items in 6 steps: 12 done, 1 partly done, 8 not done yet. Step 1. Pick the layers and pin a catalog. Done: Pin the catalog for the BitTorrent descriptor layer. Step 2. Gather what can be verified, without content. Partly done: Gather a verified descriptor for each active torrent. Done: Run six rounds of piece-map probes on the 1,940 marked-dead torrents with file lists. Not done yet: Find original .torrent files for the collections with gaps. Step 3. Freeze a snapshot. Done: Freeze snapshots R1 and R2. Step 4. Restore drill. Done: Restore R1 from a copy on a second machine, with no network. Not done yet: Restore onto separate hardware over a real transfer, with times. Step 5. Test that ordinary clients can use a snapshot. Done: Test libtorrent, aria2 and Transmission against R2, in a closed test. Done: Simulate a cache of recently seen peers. Not done yet: Test that cache on real rounds. Not done yet: Find why Transmission's plaintext retry never asks for metadata. Step 6. Cross-checks. Done: R1's counts and gaps: audit script, recount and drill verifier. Done: R1's held and missing torrents against the catalog. Done: The four check scripts, on synthetic data. Done: The aria2 8 MiB limit and the fallback timing. Done: Whether the piece-map probe could see peers with complete copies. Done: Two indexes of hash prefixes compared (differences not resolved). Not done yet: The checking system's own check of the restore drill's audit output. Not done yet: An audit of R2 with the checking system's audit script. Not done yet: Whether the source rule, applied now, would relabel any of R2's 843 additions. Not done yet: The client tests on the real snapshot, repeated independently.</desc>
+<rect x="0.5" y="0.5" width="799" height="831" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<g font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#1f2328">
+<text x="24" y="40" font-size="17" font-weight="bold">Case 1: progress through the procedure</text>
+<text x="24" y="62" font-size="13" fill="#59636e">Each item is a step of the procedure or a check, in the state the published pages report.</text>
+<text x="24" y="80" font-size="13" fill="#59636e">Items differ in size, so a count of items is not a share of the work.</text>
+<rect x="24" y="96" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="44" y="108" font-size="13">done (12)</text>
+<rect x="134.736" y="96.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+<rect x="133.986" y="96" width="7" height="14" rx="2" fill="#0969da"/>
+<text x="153.986" y="108" font-size="13">partly done (1)</text>
+<rect x="277.119" y="96.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="296.369" y="108" font-size="13">not done yet (8)</text>
+<text x="24" y="148" font-size="14" font-weight="bold">1. Pick the layers and pin a catalog</text>
+<rect x="40" y="162" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="64" y="174" font-size="13">Pin the catalog for the BitTorrent descriptor layer</text>
+<text x="776" y="174" font-size="13" text-anchor="end" fill="#59636e">done</text>
+<text x="24" y="202" font-size="14" font-weight="bold">2. Gather what can be verified, without content</text>
+<rect x="40.75" y="216.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+<rect x="40" y="216" width="7" height="14" rx="2" fill="#0969da"/>
+<text x="64" y="228" font-size="13">Gather a verified descriptor for each active torrent</text>
+<text x="776" y="228" font-size="13" text-anchor="end" fill="#59636e">partly done</text>
+<rect x="40" y="240" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="64" y="252" font-size="13">Run six rounds of piece-map probes on the 1,940 marked-dead torrents with file lists</text>
+<text x="776" y="252" font-size="13" text-anchor="end" fill="#59636e">done</text>
+<rect x="40.75" y="264.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="64" y="276" font-size="13">Find original .torrent files for the collections with gaps</text>
+<text x="776" y="276" font-size="13" text-anchor="end" fill="#59636e">not done yet</text>
+<text x="24" y="304" font-size="14" font-weight="bold">3. Freeze a snapshot</text>
+<rect x="40" y="318" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="64" y="330" font-size="13">Freeze snapshots R1 and R2</text>
+<text x="776" y="330" font-size="13" text-anchor="end" fill="#59636e">done</text>
+<text x="24" y="358" font-size="14" font-weight="bold">4. Restore drill</text>
+<rect x="40" y="372" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="64" y="384" font-size="13">Restore R1 from a copy on a second machine, with no network</text>
+<text x="776" y="384" font-size="13" text-anchor="end" fill="#59636e">done</text>
+<rect x="40.75" y="396.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="64" y="408" font-size="13">Restore onto separate hardware over a real transfer, with times</text>
+<text x="776" y="408" font-size="13" text-anchor="end" fill="#59636e">not done yet</text>
+<text x="24" y="436" font-size="14" font-weight="bold">5. Test that ordinary clients can use a snapshot</text>
+<rect x="40" y="450" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="64" y="462" font-size="13">Test libtorrent, aria2 and Transmission against R2, in a closed test</text>
+<text x="776" y="462" font-size="13" text-anchor="end" fill="#59636e">done</text>
+<rect x="40" y="474" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="64" y="486" font-size="13">Simulate a cache of recently seen peers</text>
+<text x="776" y="486" font-size="13" text-anchor="end" fill="#59636e">done</text>
+<rect x="40.75" y="498.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="64" y="510" font-size="13">Test that cache on real rounds</text>
+<text x="776" y="510" font-size="13" text-anchor="end" fill="#59636e">not done yet</text>
+<rect x="40.75" y="522.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="64" y="534" font-size="13">Find why Transmission's plaintext retry never asks for metadata</text>
+<text x="776" y="534" font-size="13" text-anchor="end" fill="#59636e">not done yet</text>
+<text x="24" y="562" font-size="14" font-weight="bold">6. Cross-checks</text>
+<rect x="40" y="576" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="64" y="588" font-size="13">R1's counts and gaps: audit script, recount and drill verifier</text>
+<text x="776" y="588" font-size="13" text-anchor="end" fill="#59636e">done</text>
+<rect x="40" y="600" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="64" y="612" font-size="13">R1's held and missing torrents against the catalog</text>
+<text x="776" y="612" font-size="13" text-anchor="end" fill="#59636e">done</text>
+<rect x="40" y="624" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="64" y="636" font-size="13">The four check scripts, on synthetic data</text>
+<text x="776" y="636" font-size="13" text-anchor="end" fill="#59636e">done</text>
+<rect x="40" y="648" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="64" y="660" font-size="13">The aria2 8 MiB limit and the fallback timing</text>
+<text x="776" y="660" font-size="13" text-anchor="end" fill="#59636e">done</text>
+<rect x="40" y="672" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="64" y="684" font-size="13">Whether the piece-map probe could see peers with complete copies</text>
+<text x="776" y="684" font-size="13" text-anchor="end" fill="#59636e">done</text>
+<rect x="40" y="696" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="64" y="708" font-size="13">Two indexes of hash prefixes compared (differences not resolved)</text>
+<text x="776" y="708" font-size="13" text-anchor="end" fill="#59636e">done</text>
+<rect x="40.75" y="720.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="64" y="732" font-size="13">The checking system's own check of the restore drill's audit output</text>
+<text x="776" y="732" font-size="13" text-anchor="end" fill="#59636e">not done yet</text>
+<rect x="40.75" y="744.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="64" y="756" font-size="13">An audit of R2 with the checking system's audit script</text>
+<text x="776" y="756" font-size="13" text-anchor="end" fill="#59636e">not done yet</text>
+<rect x="40.75" y="768.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="64" y="780" font-size="13">Whether the source rule, applied now, would relabel any of R2's 843 additions</text>
+<text x="776" y="780" font-size="13" text-anchor="end" fill="#59636e">not done yet</text>
+<rect x="40.75" y="792.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="64" y="804" font-size="13">The client tests on the real snapshot, repeated independently</text>
+<text x="776" y="804" font-size="13" text-anchor="end" fill="#59636e">not done yet</text>
+</g>
+</svg>

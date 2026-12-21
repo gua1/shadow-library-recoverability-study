@@ -2,7 +2,7 @@
 
 Files for independent checking, in JSON and CSV. Every file here so far belongs to case 1. **Start at [index.json](index.json).** It lists every result file with its SHA-256, when it was produced, its basis (measured, inferred or synthetic), the snapshot and catalog it was computed from, and the files planned but not produced yet. Someone fetching files needs only that one address to find the rest.
 
-No file here holds a peer address, a .torrent file, a magnet link, a list of info-hashes or any snapshot manifest. Files from real data carry aggregate measurements, test conditions, outcomes and checksums. A snapshot's own files are identified here by their SHA-256 and row counts, not published.
+No file here holds a peer address, a .torrent file, a magnet link, a list of info-hashes or any snapshot manifest; the info-hashes are in case 1's [per-torrent table](../cases/case-1/torrents.md), outside this folder. Files from real data carry aggregate measurements, test conditions, outcomes and checksums. A snapshot's own files are identified here by their SHA-256 and row counts; every manifest field except the pack offset is in that table, with R2's 843 added descriptors relabelled `fetched-raw-unchecked`; the descriptors themselves are not.
 
 ## Reference inputs
 
@@ -35,6 +35,8 @@ The check scripts, which are not published here:
 | [aggregates/](aggregates/) | One JSON file per piece of work: the recount of R1 (`snapshot-1-recount.json`), the restore drill (`restore-drill.json`), the build and checks of R2 with R1 and R2 side by side per collection (`snapshot-2-build.json`), and the client timing, server memory and robustness tests (`client-timing.json`) | measured |
 | [restore-drill/](restore-drill/) | The audit script's output (`r1audit.json`) and the coverage script's output (`coverage.csv`), unchanged, from the restore drill of R1 | measured (the audit); inferred (the coverage table, whose gap counts are built into its script) |
 | [synthetic/](synthetic/) | **Synthetic test data, not the real snapshot.** The four check scripts run twice on made-up data with no network connection: per-run case counts (`check-script-self-tests.json`), one row per client check (`localcheck-synthetic.csv`), and median timings per requester setting (`timing-synthetic.csv`) | synthetic |
+
+The charts in [assets/](../assets/) are drawn by a script, not published here, from the result files and from `progress.json`. That file is kept by hand: it names the result file and key behind each charted figure, and gives the state of each item of case 1's procedure with the page, heading and words that report it. It is not a result file, so `index.json` does not list it.
 
 In `localcheck-synthetic.csv`, `passed` means the row behaved as the script expects: the 8,388,609-byte aria2 row passes because aria2 refused it.
 

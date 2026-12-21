@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="454" viewBox="0 0 800 454">
+<title>Case 1 progress</title>
+<desc>Case 1 progress. Active torrents with a verified descriptor: snapshot R1-20261219T2040Z, inputs fixed 2026-12-19 20:40 UTC: 19,532 of 25,386 (76.94%); snapshot R2-20261220T0253Z, inputs fixed 2026-12-20 02:53 UTC: 20,375 of 25,386 (80.26%). In R2-20261220T0253Z, wikilib, r_collection and academia_edu: 626 of 5,208 (12.0%); the other 22 collections: 19,749 of 20,178 (97.9%). Availability layers. BitTorrent descriptors: in use in case 1. Provider records for IPFS copies: being researched; no results published yet. Other layers: none measured yet. Procedure items: 12 done, 1 partly done, 8 not done yet. A descriptor is torrent metadata. These bars do not show whether the books or papers themselves are still available.</desc>
+<rect x="0.5" y="0.5" width="799" height="453" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<g font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#1f2328">
+<text x="24" y="36" font-size="18" font-weight="bold">Case 1 progress</text>
+<text x="24" y="78" font-size="14" font-weight="bold">Active torrents with a verified descriptor</text>
+<text x="24" y="102" font-size="13" fill="#59636e">R1, inputs fixed 2026-12-19 20:40 UTC</text>
+<rect x="24.5" y="109.5" width="149" height="13" rx="3" fill="#ffffff" stroke="#818b98" stroke-width="1"/>
+<rect x="24" y="109" width="115.4" height="14" rx="3" fill="#0969da"/>
+<text x="184" y="121" font-size="13" font-weight="bold">19,532 of 25,386 (76.94%)</text>
+<text x="24" y="148" font-size="13" fill="#59636e">R2, inputs fixed 2026-12-20 02:53 UTC</text>
+<rect x="24.5" y="155.5" width="149" height="13" rx="3" fill="#ffffff" stroke="#818b98" stroke-width="1"/>
+<rect x="24" y="155" width="120.4" height="14" rx="3" fill="#0969da"/>
+<text x="184" y="167" font-size="13" font-weight="bold">20,375 of 25,386 (80.26%)</text>
+<text x="24" y="212" font-size="14" font-weight="bold">Snapshot R2, by collection</text>
+<text x="24" y="236" font-size="13" fill="#59636e">wikilib, r_collection and academia_edu</text>
+<rect x="24.5" y="243.5" width="149" height="13" rx="3" fill="#ffffff" stroke="#818b98" stroke-width="1"/>
+<rect x="24" y="243" width="18" height="14" rx="3" fill="#0969da"/>
+<text x="184" y="255" font-size="13" font-weight="bold">626 of 5,208 (12.0%)</text>
+<text x="24" y="282" font-size="13" fill="#59636e">The other 22 collections</text>
+<rect x="24.5" y="289.5" width="149" height="13" rx="3" fill="#ffffff" stroke="#818b98" stroke-width="1"/>
+<rect x="24" y="289" width="146.8" height="14" rx="3" fill="#0969da"/>
+<text x="184" y="301" font-size="13" font-weight="bold">19,749 of 20,178 (97.9%)</text>
+<text x="412" y="78" font-size="14" font-weight="bold">Availability layers</text>
+<rect x="412" y="91" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="434" y="102" font-size="13">BitTorrent descriptors</text>
+<text x="434" y="119" font-size="13" fill="#59636e">in use in case 1</text>
+<rect x="412.75" y="129.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#0969da" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="434" y="140" font-size="13">Provider records for IPFS copies</text>
+<text x="434" y="157" font-size="13" fill="#59636e">being researched; no results published yet</text>
+<rect x="412.75" y="167.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="434" y="178" font-size="13">Other layers</text>
+<text x="434" y="195" font-size="13" fill="#59636e">none measured yet</text>
+<text x="412" y="234" font-size="14" font-weight="bold">Procedure, one square per item</text>
+<rect x="412" y="246" width="12" height="12" rx="2" fill="#0969da"/>
+<text x="429" y="257" font-size="12" fill="#59636e">done (12)</text>
+<rect x="508.814" y="246.75" width="10.5" height="10.5" rx="2" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+<rect x="508.064" y="246" width="6" height="12" rx="2" fill="#0969da"/>
+<text x="525.064" y="257" font-size="12" fill="#59636e">partly done (1)</text>
+<rect x="634.783" y="246.75" width="10.5" height="10.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="651.033" y="257" font-size="12" fill="#59636e">not done yet (8)</text>
+<text x="412" y="282" font-size="13">1  Pin a catalog</text>
+<rect x="596" y="271" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="412" y="304" font-size="13">2  Gather, without content</text>
+<rect x="596.75" y="293.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+<rect x="596" y="293" width="7" height="14" rx="2" fill="#0969da"/>
+<rect x="614" y="293" width="14" height="14" rx="2" fill="#0969da"/>
+<rect x="632.75" y="293.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="412" y="326" font-size="13">3  Freeze a snapshot</text>
+<rect x="596" y="315" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="412" y="348" font-size="13">4  Restore drill</text>
+<rect x="596" y="337" width="14" height="14" rx="2" fill="#0969da"/>
+<rect x="614.75" y="337.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="412" y="370" font-size="13">5  Test clients</text>
+<rect x="596" y="359" width="14" height="14" rx="2" fill="#0969da"/>
+<rect x="614" y="359" width="14" height="14" rx="2" fill="#0969da"/>
+<rect x="632.75" y="359.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<rect x="650.75" y="359.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="412" y="392" font-size="13">6  Cross-checks</text>
+<rect x="596" y="381" width="14" height="14" rx="2" fill="#0969da"/>
+<rect x="614" y="381" width="14" height="14" rx="2" fill="#0969da"/>
+<rect x="632" y="381" width="14" height="14" rx="2" fill="#0969da"/>
+<rect x="650" y="381" width="14" height="14" rx="2" fill="#0969da"/>
+<rect x="668" y="381" width="14" height="14" rx="2" fill="#0969da"/>
+<rect x="686" y="381" width="14" height="14" rx="2" fill="#0969da"/>
+<rect x="704.75" y="381.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<rect x="722.75" y="381.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<rect x="740.75" y="381.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<rect x="758.75" y="381.75" width="12.5" height="12.5" rx="2" fill="#ffffff" stroke="#818b98" stroke-width="1.5"/>
+<text x="24" y="418" font-size="13" fill="#59636e">A descriptor is torrent metadata.</text>
+<text x="24" y="435" font-size="13" fill="#59636e">These bars do not show whether the books or papers themselves are still available.</text>
+</g>
+</svg>

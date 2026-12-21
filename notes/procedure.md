@@ -11,7 +11,7 @@ A large shadow library can publish its holdings through more than one layer: bul
 | Layer | Status |
 |---|---|
 | BitTorrent descriptors (the info dictionary of each torrent) | in use; case 1 |
-| Provider records for content-addressed copies (for example, on IPFS) | being researched; nothing measured yet |
+| Provider records for content-addressed copies (for example, on IPFS) | being researched; no results published yet |
 | Other layers | none measured yet |
 
 In case 1 the catalog is `torrentlist_combined.json` from ATor, a public seeder-health dashboard for the library's torrents, pinned to one commit and checked by its SHA-256 in the recount, the restore drill and the build of the second snapshot. It lists each torrent's info-hash, collection, size, status and the size of its .torrent file.

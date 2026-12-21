@@ -27,7 +27,11 @@ The ATor catalog file `torrentlist_combined.json`, pinned to commit `3faffa67` a
 
 ## Descriptors on hand
 
-A descriptor counts as held only if its SHA-1 equals the torrent's info-hash. The descriptors held at one moment are frozen into a snapshot (see [step 3 of the procedure](../../notes/procedure.md#3-freeze-a-snapshot)).
+A descriptor counts as held only if its SHA-1 equals the torrent's info-hash. [The per-torrent table](torrents.md) lists every catalog torrent, with the size and SHA-256 of each held descriptor (not the descriptor itself), and the torrents still missing one. The descriptors held at one moment are frozen into a snapshot (see [step 3 of the procedure](../../notes/procedure.md#3-freeze-a-snapshot)).
+
+![Active torrents with a verified descriptor, by snapshot. R1-20261219T2040Z: 19,532 of 25,386 (76.94%), torrents that represent 1,185,548,463,935,144 of 1,531,007,005,831,099 bytes of content as the catalog lists them (77.44%). R2-20261220T0253Z: 20,375 of 25,386 (80.26%), representing 1,232,710,600,014,855 bytes (80.52%).](../../assets/case-1-coverage-by-snapshot.svg)
+
+There are two bars per snapshot, one for torrent count and one for catalog content bytes. The count bars count torrents with a verified descriptor, which is torrent metadata, and the byte bars give the content those torrents represent as the catalog lists it, not bytes downloaded; neither shows whether the books or papers themselves are available.
 
 | Figure | Snapshot R1-20261219T2040Z | Snapshot R2-20261220T0253Z |
 |---|---|---|
@@ -42,7 +46,7 @@ A descriptor counts as held only if its SHA-1 equals the torrent's info-hash. Th
 | Descriptors failing SHA-1 verification | 0 of 19,542 | 0 of 20,385 |
 | Collections with at least one gap | 17 | 15 |
 
-The 843 descriptors R2 added are all counted as raw fetched info dictionaries. That label was assigned without a check for a rebuilt .torrent file that may have arrived after the descriptor index used for both snapshots was written, so the counts by source could change; the descriptor bytes and the coverage would not.
+The 843 descriptors R2 added are all counted as raw fetched info dictionaries. Source labels are assigned by a rule applied to an index of descriptor files, the descriptor index: a fetched info dictionary counts as raw when no .torrent file the index read gave its info-hash, and none of the 843 is in that index. The restore drill and the build of R2 found, for each of the 843, a paired .torrent file whose info dictionary is byte-identical, in a folder the index does not read; R1's 181 raw descriptors have such files too. Whether the rule, applied to the folders the index reads as they stand now rather than as indexed, would label any of the 843 rebuilt has not been checked, so the counts by source could change; the descriptor bytes and the coverage would not.
 
 R2 holds all 19,542 of R1's descriptors with identical bytes, plus 843 swarm-fetched descriptors that R1 did not have. All 843 matched their info-hashes, and all belong to active torrents in the pinned catalog. The byte figures above are the content the descriptors describe, as the catalog lists it, not bytes downloaded: the 843 descriptors themselves add 1,192,521,190 bytes to the pack.
 
@@ -58,6 +62,8 @@ R2 holds all 19,542 of R1's descriptors with identical bytes, plus 843 swarm-fet
 Descriptor sizes in R1 run from 138 bytes to 15,118,905 bytes (about 14.42 MiB), with a median of about 103 KB. Two are over 8 MiB; both are in the zlib collection.
 
 The gaps are concentrated. Across r_collection, academia_edu and wikilib, 626 of 5,208 active torrents have a descriptor in R2 (12.0%; 333 in R1). Across all other collections, 19,749 of 20,178 do (97.9%; 95.1% in R1).
+
+![Active torrents with a verified descriptor in each of the 25 collections in snapshot R2-20261220T0253Z, lowest share first: wikilib 11 of 371; r_collection 246 of 2,948; academia_edu 369 of 1,889; aa_magazines 116 of 185; nexusstc 52 of 77; aa_misc_data 9 of 11; upload 433 of 512; libgen_li_magazines 1,859 of 1,963; zlib 488 of 502; libgen_li_non_fic 1,019 of 1,048; duxiu 1,003 of 1,018; libgen_rs_fic 3,108 of 3,146; libgen_rs_non_fic 4,499 of 4,533; libgen_li_fic 1,389 of 1,399; libgen_li_comics 2,774 of 2,784; aa_derived_mirror_metadata 1 of 1; gbooks 1 of 1; hathitrust 291 of 291; ia 743 of 743; libgen_li_fiction_rus 2 of 2; libgen_li_standarts 999 of 999; magzdb 24 of 24; other_metadata 29 of 29; scihub 909 of 909; worldcat 1 of 1. Descriptors are torrent metadata only.](../../assets/case-1-coverage-by-collection.svg)
 
 <details>
 <summary>Gaps by collection</summary>
@@ -260,11 +266,17 @@ The checking system's offline simulation, on synthetic swarms only. Each row is 
 
 The conditional arm uses the cache only when fewer than 12 of the previous 24 fresh candidates connected. That threshold is a hypothesis to test on real rounds.
 
+## Progress through the procedure
+
+Each item in the chart is a step of [the procedure](../../notes/procedure.md) or a check from [cross-checking](../../notes/cross-checking.md), and the square beside it shows its state as these pages report it. The items differ in size, so their count is not a share of the work.
+
+![Case 1's progress through the procedure: 21 items in 6 steps, 12 done, 1 partly done and 8 not done yet. Step 1. Done: Pin the catalog for the BitTorrent descriptor layer. Step 2. Partly done: Gather a verified descriptor for each active torrent. Done: Run six rounds of piece-map probes on the 1,940 marked-dead torrents with file lists. Not done yet: Find original .torrent files for the collections with gaps. Step 3. Done: Freeze snapshots R1 and R2. Step 4. Done: Restore R1 from a copy on a second machine, with no network. Not done yet: Restore onto separate hardware over a real transfer, with times. Step 5. Done: Test libtorrent, aria2 and Transmission against R2, in a closed test. Done: Simulate a cache of recently seen peers. Not done yet: Test that cache on real rounds. Not done yet: Find why Transmission's plaintext retry never asks for metadata. Step 6. Done: R1's counts and gaps, by the audit script, the recount and the drill verifier. Done: R1's held and missing torrents against the catalog. Done: The four check scripts, on synthetic data. Done: The aria2 8 MiB limit and the fallback timing. Done: Whether the piece-map probe could see peers with complete copies. Done: Two indexes of hash prefixes compared, differences not resolved. Not done yet: The checking system's own check of the restore drill's audit output. Not done yet: An audit of R2 with the checking system's audit script. Not done yet: Whether the source rule, applied now, would relabel any of R2's 843 additions. Not done yet: The client tests on the real snapshot, repeated independently.](../../assets/case-1-procedure-steps.svg)
+
 ## Open questions
 
 - An audit of R2 with the checking system's audit script, which needs seven of its built-in expected values updated first.
 - Restoring a snapshot onto separate hardware over a real transfer, with times.
-- Whether any of R2's 843 added descriptors has a rebuilt .torrent file that would change its source label.
+- Whether the source rule, applied to the folders the descriptor index reads as they stand now, would label any of R2's 843 added descriptors as rebuilt rather than raw.
 - Finding original .torrent files for the collections with gaps, counted separately from rebuilt ones.
 - Whether a cache of past peers improves discovery on real rounds.
 - Why Transmission's plaintext retry never asks for metadata, and why 5 of 241 fetches needed a second connection.
