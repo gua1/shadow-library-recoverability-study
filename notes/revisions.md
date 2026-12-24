@@ -7,6 +7,7 @@
 | 2026-12-22 | Case 1 moved to snapshot R3, with the corrections below. Added the first IPFS results, the swarm counts by round, the catalog's definition and totals, the snapshot format, offline tools that check the snapshots and recount the table, and a register of the numbers on the main pages. |
 | 2026-12-23 | Added a repeat of the IPFS lookups, two days after the first. The pages lead with its result and keep the first run and the separate run with another client apart from it. |
 | 2026-12-24 | The code, schemas and examples are under the MIT License. |
+| 2026-12-24 | Added [case 1's background](../cases/case-1/background.md) from public sources: the shutdown, the library's stated size and the copies of its source code. Added ArchiveBot's jobs and the Wayback Machine's capture lists to related efforts. |
 
 ## Corrections made with snapshot R3
 

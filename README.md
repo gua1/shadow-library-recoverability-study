@@ -28,6 +28,7 @@ A large library of this kind can publish through several layers. So far the meth
 
 - [The method, step by step](notes/procedure.md)
 - [How the results are checked, and by whom](notes/cross-checking.md)
+- [Case 1: background](cases/case-1/background.md): the shutdown, the library's stated size, and where its source code is kept
 - [Case 1: measurements](cases/case-1/measurements.md), [catalog](cases/case-1/catalog/README.md), [per-torrent table](cases/case-1/torrents.md) and [related efforts](cases/case-1/related-efforts.md)
 - [Result files](results/README.md), indexed with their SHA-256 in [results/index.json](results/index.json)
 - [The snapshot format](notes/snapshot-format.md) and [offline tools](tools/README.md) to check a snapshot and recount the results

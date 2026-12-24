@@ -27,7 +27,7 @@ import sys
 import snapshot_lib as lib
 
 DOCUMENTS = ("README.md", "cases/case-1/measurements.md", "cases/case-1/torrents.md", "cases/case-1/catalog/README.md",
-             "cases/case-1/related-efforts.md", "notes/procedure.md", "notes/cross-checking.md", "results/README.md")
+             "cases/case-1/background.md", "cases/case-1/related-efforts.md", "notes/procedure.md", "notes/cross-checking.md", "results/README.md")
 STATUSES = ("checked", "mismatch", "no-file", "documented", "setting")
 COLUMNS = ["claim_id", "document", "section", "quote", "position", "published", "status", "inputs", "calculation", "rounding", "note"]
 MARK = "\u2020"  # follows a number that no result file here supports

@@ -1,6 +1,6 @@
 # Case 1: measurements
 
-Case 1 is Anna's Archive, a large shadow library that went offline in mid-December 2026. Its torrents are listed in the public [ATor catalog](https://github.com/Project-ELYX/ATor). This page holds the main figures measured for it so far, and the result files hold more detail; the method is in [the procedure](../../notes/procedure.md). All times are UTC.
+Case 1 is Anna's Archive, a large shadow library that went offline in mid-December 2026. Its torrents are listed in the public [ATor catalog](https://github.com/Project-ELYX/ATor). This page holds the main figures measured for it so far, and the result files hold more detail; the method is in [the procedure](../../notes/procedure.md), and the shutdown itself is in [the background](background.md). All times are UTC.
 
 Types of evidence on this page:
 

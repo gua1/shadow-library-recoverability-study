@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "description": "Every result file in this folder with its SHA-256. Paths are relative to this file. An entry with status \"not yet produced\" has a fixed name and no file yet.",
-  "updated_utc": "2026-12-23T13:07Z",
+  "updated_utc": "2026-12-24T22:10Z",
   "files": [
     {
       "path": "synthetic/check-script-self-tests.json",
@@ -334,8 +334,8 @@
       "snapshot": null,
       "catalog_commit": "3faffa67b0065dae1a1e1590b9de281b321b9730",
       "catalog_sha256": "e296851bc1d5cb9bbe8d103909768fdd76075747caa48d3e6fd4b6e6ca70e2fa",
-      "produced_utc": "2026-12-23T13:07Z",
-      "sha256": "ad3f52a84ab2cdb9b529b6ca51c1304013de229959abe0830169b7175f1caa9d",
+      "produced_utc": "2026-12-24T22:10Z",
+      "sha256": "63c72ba824c090fcf1468d1f0315f261deb04970f0a6b65cfebf44f795c01520",
       "case": "case-1"
     },
     {
