@@ -1,0 +1,58 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Snapshot manifest, version 1: one row",
+ "description": "One data row of manifest.tsv, with its numeric columns read as integers. Rules that span rows (order, back-to-back slices) are in notes/snapshot-format.md.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "btih",
+  "pack_offset",
+  "info_len",
+  "info_sha256",
+  "source_type",
+  "catalog",
+  "group",
+  "data_size"
+ ],
+ "properties": {
+  "btih": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{40}$"
+  },
+  "pack_offset": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "info_len": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "info_sha256": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  },
+  "source_type": {
+   "enum": [
+    "original",
+    "fetched-wrapper",
+    "fetched-raw"
+   ]
+  },
+  "catalog": {
+   "enum": [
+    "active",
+    "obsolete",
+    "out_of_catalog"
+   ]
+  },
+  "group": {
+   "type": "string",
+   "description": "Empty for out_of_catalog."
+  },
+  "data_size": {
+   "type": "integer",
+   "minimum": 0,
+   "description": "0 for out_of_catalog."
+  }
+ }
+}

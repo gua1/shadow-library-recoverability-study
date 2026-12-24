@@ -1,0 +1,10 @@
+{
+ "about": "Two indexes of the files listed in the library's own metadata records, one built by each system, compared as (torrent, hash prefix) pairs over the torrents both cover. Counts only.",
+ "torrents_in_both": 54,
+ "pairs_checking_system": 3818006,
+ "pairs_main_system": 3817992,
+ "pairs_in_both": 3817070,
+ "pairs_only_checking_system": 936,
+ "pairs_only_main_system": 922,
+ "note": "Duplicate pairs counted once. Recounted from both indexes on 2026-12-22; the differences are not resolved."
+}

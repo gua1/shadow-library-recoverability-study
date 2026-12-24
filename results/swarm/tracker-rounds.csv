@@ -1,0 +1,15 @@
+series,round,cohort,round_started_utc,eligible,probed,answered_by_any_tracker,answered_by_all_six_trackers,tracker_reported_seeder,tracker_reported_seeder_tib,dht_any_peer
+preliminary,1,marked-dead,2026-12-19T12:06Z,4481,4481,4481,3201,269,18.266,
+preliminary,1,comparison-sample,2026-12-19T12:06Z,300,300,300,220,300,32.247,
+main,1,marked-dead,2026-12-19T12:23Z,4481,4481,4481,3201,215,15.088,4461
+main,1,comparison-sample,2026-12-19T12:23Z,300,300,300,220,300,32.247,>295
+main,2,marked-dead,2026-12-19T13:16Z,4481,4481,4481,3201,328,27.231,4460
+main,2,comparison-sample,2026-12-19T13:16Z,300,300,300,220,300,32.247,300
+main,3,marked-dead,2026-12-19T14:10Z,4481,4481,4481,3151,830,84.838,4467
+main,3,comparison-sample,2026-12-19T14:10Z,300,300,300,220,300,32.247,300
+main,4,marked-dead,2026-12-19T15:03Z,4481,4481,4481,3201,872,78.288,4458
+main,4,comparison-sample,2026-12-19T15:03Z,300,300,300,220,300,32.247,300
+main,5,marked-dead,2026-12-19T15:56Z,4481,4481,4481,3201,848,129.02,4460
+main,5,comparison-sample,2026-12-19T15:56Z,300,300,300,0,300,32.247,300
+main,6,marked-dead,2026-12-19T16:49Z,4481,4481,4481,3201,1029,17.603,4450
+main,6,comparison-sample,2026-12-19T16:49Z,300,300,300,220,>295,,300

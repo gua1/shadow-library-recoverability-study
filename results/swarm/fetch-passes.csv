@@ -1,0 +1,4 @@
+pass,first_batch_ended_utc,last_batch_ended_utc,targets,obtained,not_obtained,obtained_tib
+"marked-dead, first pass",2026-12-19T12:59Z,2026-12-19T14:41Z,4109,1563,2546,86.475
+"marked-dead, second pass",2026-12-19T20:12Z,2026-12-19T21:33Z,2546,241,2305,12.855
+"not marked dead, listed as missing",2026-12-19T20:22Z,2026-12-19T21:21Z,6559,2574,3985,92.981

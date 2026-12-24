@@ -11,20 +11,21 @@ A large shadow library can publish its holdings through more than one layer: bul
 | Layer | Status |
 |---|---|
 | BitTorrent descriptors (the info dictionary of each torrent) | in use; case 1 |
-| Provider records for content-addressed copies (for example, on IPFS) | being researched; no results published yet |
+| Folders published on IPFS, by their identifiers | looked up twice in case 1, two days apart |
 | Other layers | none measured yet |
 
-In case 1 the catalog is `torrentlist_combined.json` from ATor, a public seeder-health dashboard for the library's torrents, pinned to one commit and checked by its SHA-256 in the recount, the restore drill and the build of the second snapshot. It lists each torrent's info-hash, collection, size, status and the size of its .torrent file.
+In case 1 the catalog is `torrentlist_combined.json` from ATor, a public seeder-health dashboard for the library's torrents, pinned to one commit and checked by its SHA-256 in the recount, the restore drill and the builds of the second and third snapshots. It lists each torrent's info-hash, collection, size, status and the size of its .torrent file.
 
 ## 2. Gather what can be verified, without content
 
 - **Descriptors** come from the original .torrent files of an earlier bulk release, and from swarms in metadata-only mode. A descriptor counts only if its SHA-1 equals the torrent's info-hash (for BitTorrent v1 torrents, which is all of case 1; a v2 info-hash is a SHA-256).
 - **Contact with swarms.** Apart from the library's own metadata torrents (in case 1, its bundle of .torrent files and its file-list records, downloaded in full or in part), all swarm contact is metadata only. The fetcher puts each torrent in libtorrent's upload-only mode, so it never requests a content piece. It saves the info dictionary when one arrives, records which pieces each connected peer advertises, and drops the torrent. Probes also query trackers and the DHT in repeated rounds, because seeders come and go.
-- **Peers stay private.** Observations of individual peers are not published. Only counts and other totals are.
+- **Copies on IPFS.** For each published folder identifier, a probe looks up which peers announce the folder, tries to ask each of them whether it has the folder, and fetches the top block of the folder's listing from one that says yes. It requests no file, and it serves and announces nothing.
+- **Peers stay private.** Nothing that identifies a peer is published. Observations are published as counts and other totals; the one exception, on IPFS in case 1, is how many folders two unnamed peers announced or said they have, whether they could be reached, and what they answered.
 
 ## 3. Freeze a snapshot
 
-A snapshot freezes the descriptors held at one moment into a directory that, with the pinned catalog, is enough to restore them and check their coverage: one pack file holding the info dictionaries back to back; a manifest giving each one's info-hash, offset, length, SHA-256, source type, catalog status and collection; a summary of the counts; and a checksum file. Serving them again also needs an index, which is rebuilt from the manifest. A later snapshot carries every earlier descriptor unchanged. In case 1 a snapshot's name records, in UTC, the minute its inputs were fixed: R1-20261219T2040Z, then R2-20261220T0253Z.
+A snapshot freezes the descriptors held at one moment into a directory that, with the pinned catalog, is enough to restore them and check their coverage: one pack file holding the info dictionaries back to back; a manifest giving each one's info-hash, offset, length, SHA-256, source type, catalog status and collection; a summary of the counts; and a checksum file. Serving them again also needs an index, which is rebuilt from the manifest. A later snapshot carries every earlier descriptor unchanged. The builder starts from a listing of every folder that holds descriptors, and stops if one is not accounted for; case 1's second snapshot was built from one named folder, and left out 94 descriptors that were in another. In case 1 a snapshot's name records, in UTC, the minute its inputs were fixed: R1-20261219T2040Z, then R2-20261220T0253Z, then R3-20261222T1002Z. The exact layout is in [the snapshot format](snapshot-format.md).
 
 ## 4. Restore drill
 

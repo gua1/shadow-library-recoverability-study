@@ -1,0 +1,51 @@
+{
+ "snapshot_id": "S2-20000102T0000Z",
+ "frozen_utc": "2000-01-02T00:00:30Z",
+ "catalog": {
+  "file": "catalog.json (synthetic)",
+  "sha256": "398a020d5cb8c45fc9ae27e44ba604fec0a3d7a4261c0407096e4b55b0fa5123",
+  "git_commit": "none: synthetic",
+  "active_ids": 7,
+  "active_bytes": 1352769,
+  "obsolete_ids": 2
+ },
+ "verified_info": {
+  "active": 5,
+  "obsolete": 1,
+  "out_of_catalog": 1
+ },
+ "sha1_failures": 0,
+ "active_by_source_type": {
+  "original": 2,
+  "fetched-raw": 2,
+  "fetched-wrapper": 1
+ },
+ "pack_bytes": 1021,
+ "active_held": 5,
+ "active_held_bytes": 242769,
+ "active_missing": 2,
+ "active_missing_bytes": 1110000,
+ "by_group": {
+  "example_alpha": {
+   "active": 4,
+   "bytes": 320000,
+   "held": 3,
+   "held_bytes": 210000
+  },
+  "example_beta": {
+   "active": 2,
+   "bytes": 1032768,
+   "held": 1,
+   "held_bytes": 32768
+  },
+  "example_gamma": {
+   "active": 1,
+   "bytes": 1,
+   "held": 1,
+   "held_bytes": 1
+  }
+ },
+ "parent_snapshot": "S1-20000101T0000Z",
+ "parent_pack_sha256": "1e73f1accc640657a3cc8d317c33ba95423dcedd07b3903739b3947f696aaeab",
+ "parent_manifest_sha256": "cb5f1da0e5c2ffa2774e88effe8870f6f51a1e29bee013d03a091f2b8ae6df2f"
+}

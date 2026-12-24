@@ -2,19 +2,20 @@
   "description": "Kept by hand. Where the coverage charts read their figures (file and key, under this folder), and the state of each item of case 1's procedure and of each availability layer, with the page, heading and words that report it. A state is changed only when a page changes. This is not a result file and is not listed in index.json.",
   "case": "case-1",
   "item_states": ["done", "partly done", "not done yet"],
-  "layer_states": ["in use", "being researched", "none measured"],
+  "layer_states": ["in use", "partly measured", "none measured"],
   "coverage": {
     "snapshots": [
       {"snapshot": "R1-20261219T2040Z", "file": "aggregates/snapshot-2-build.json", "name_key": ["parent_snapshot"], "counts_key": ["verify_iii_counts", "R1"]},
-      {"snapshot": "R2-20261220T0253Z", "file": "aggregates/snapshot-2-build.json", "name_key": ["snapshot_id"], "counts_key": ["verify_iii_counts", "R2"]}
+      {"snapshot": "R2-20261220T0253Z", "file": "aggregates/snapshot-2-build.json", "name_key": ["snapshot_id"], "counts_key": ["verify_iii_counts", "R2"]},
+      {"snapshot": "R3-20261222T1002Z", "file": "aggregates/snapshot-3-build.json", "name_key": ["snapshot_id"], "counts_key": ["verify_iii_counts", "R3"]}
     ],
-    "by_collection": {"snapshot": "R2-20261220T0253Z", "file": "aggregates/snapshot-2-build.json", "collections_key": ["by_collection"], "snapshot_field": "R2", "weakest": 3}
+    "by_collection": {"snapshot": "R3-20261222T1002Z", "file": "aggregates/snapshot-3-build.json", "collections_key": ["by_collection"], "snapshot_field": "R3", "weakest": 3}
   },
   "layers": [
     {"id": "bittorrent-descriptors", "label": "BitTorrent descriptors", "state": "in use", "status_text": "in use in case 1",
      "support": [{"page": "notes/procedure.md", "heading": "1. Pick the layers and pin a catalog", "quote": "in use; case 1"}]},
-    {"id": "content-addressed", "label": "Provider records for IPFS copies", "state": "being researched", "status_text": "being researched; no results published yet",
-     "support": [{"page": "notes/procedure.md", "heading": "1. Pick the layers and pin a catalog", "quote": "being researched; no results published yet"}]},
+    {"id": "content-addressed", "label": "Folders published on IPFS", "state": "partly measured", "status_text": "looked up twice, two days apart",
+     "support": [{"page": "notes/procedure.md", "heading": "1. Pick the layers and pin a catalog", "quote": "looked up twice in case 1, two days apart"}]},
     {"id": "other-layers", "label": "Other layers", "state": "none measured", "status_text": "none measured yet",
      "support": [{"page": "notes/procedure.md", "heading": "1. Pick the layers and pin a catalog", "quote": "none measured yet"}]}
   ],
@@ -25,17 +26,19 @@
     ]},
     {"step": 2, "heading": "2. Gather what can be verified, without content", "short": "Gather, without content", "items": [
       {"id": "2a", "label": "Gather a verified descriptor for each active torrent", "state": "partly done",
-       "support": [{"page": "README.md", "heading": "Case 1 in short", "quote": "The 5,011 still missing"},
+       "support": [{"page": "README.md", "heading": "Case 1 in short", "quote": "The 4,917 still missing"},
                    {"page": "cases/case-1/measurements.md", "heading": "Descriptors on hand", "quote": "Active torrents with no descriptor"}]},
-      {"id": "2b", "label": "Run six rounds of piece-map probes on the 1,940 marked-dead torrents with file lists", "state": "done",
+      {"id": "2b", "label": "Run six rounds of piece-map probes on marked-dead torrents with file lists", "state": "done",
        "support": [{"page": "cases/case-1/measurements.md", "heading": "Torrents marked dead", "quote": "Six rounds of a piece-map probe then asked peers which pieces they hold"},
                    {"page": "cases/case-1/measurements.md", "heading": "Torrents marked dead", "quote": "It could only probe torrents whose file list it had: 1,940 torrents"}]},
       {"id": "2c", "label": "Find original .torrent files for the collections with gaps", "state": "not done yet",
-       "support": [{"page": "cases/case-1/measurements.md", "heading": "Open questions", "quote": "Finding original .torrent files for the collections with gaps"}]}
+       "support": [{"page": "cases/case-1/measurements.md", "heading": "Open questions", "quote": "Finding original .torrent files for the collections with gaps"}]},
+      {"id": "2d", "label": "Probe the folders published on IPFS, twice", "state": "done",
+       "support": [{"page": "cases/case-1/measurements.md", "heading": "Copies on IPFS", "quote": "The first run and the repeat, about 49 hours later, did this with the same client"}]}
     ]},
     {"step": 3, "heading": "3. Freeze a snapshot", "short": "Freeze a snapshot", "items": [
-      {"id": "3a", "label": "Freeze snapshots R1 and R2", "state": "done",
-       "support": [{"page": "notes/procedure.md", "heading": "3. Freeze a snapshot", "quote": "then R2-20261220T0253Z"}]}
+      {"id": "3a", "label": "Freeze snapshots R1, R2 and R3", "state": "done",
+       "support": [{"page": "notes/procedure.md", "heading": "3. Freeze a snapshot", "quote": "then R3-20261222T1002Z"}]}
     ]},
     {"step": 4, "heading": "4. Restore drill", "short": "Restore drill", "items": [
       {"id": "4a", "label": "Restore R1 from a copy on a second machine, with no network", "state": "done",
@@ -73,9 +76,9 @@
       {"id": "6h", "label": "An audit of R2 with the checking system's audit script", "state": "not done yet",
        "support": [{"page": "notes/cross-checking.md", "heading": "Case 1: checks waiting", "quote": "An audit of R2 with the checking system's audit script"},
                    {"page": "cases/case-1/measurements.md", "heading": "Open questions", "quote": "An audit of R2 with the checking system's audit script"}]},
-      {"id": "6i", "label": "Whether the source rule, applied now, would relabel any of R2's 843 additions", "state": "not done yet",
-       "support": [{"page": "cases/case-1/measurements.md", "heading": "Open questions", "quote": "would label any of R2's 843 added descriptors as rebuilt rather than raw"},
-                   {"page": "cases/case-1/torrents.md", "heading": "Columns", "quote": "would label any of them `fetched-wrapper` has not been checked"}]},
+      {"id": "6i", "label": "R2's source labels, against the folders the labeling rule covers", "state": "done",
+       "support": [{"page": "cases/case-1/measurements.md", "heading": "Descriptors on hand", "quote": "all 20,385 held"},
+                   {"page": "cases/case-1/torrents.md", "heading": "Columns", "quote": "It has now been checked, and did not change"}]},
       {"id": "6j", "label": "The client tests on the real snapshot, repeated independently", "state": "not done yet",
        "support": [{"page": "notes/cross-checking.md", "heading": "Cross-checking", "quote": "the client tests on the real snapshot have not been repeated"}]}
     ]}

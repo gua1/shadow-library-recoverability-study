@@ -1,0 +1,6 @@
+# These files are checked by hash, so git must never convert their line endings.
+*.bin binary
+*.tsv -text
+*.csv -text
+*.json -text
+SHA256SUMS -text

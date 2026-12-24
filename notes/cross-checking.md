@@ -1,6 +1,6 @@
 # Cross-checking
 
-The work is done by one person using two different AI systems. The main system produces the snapshot measurements and other results. The checking system, a separate system, checks parts of that work, writes check scripts, and produces some results of its own, including the offline simulations. Other results are checked by code written separately from the code that produced the result, or by a separate session of the main system. Not every result has been checked independently yet: snapshot R2's checks were written separately from its builder but run by the same session, and the client tests on the real snapshot have not been repeated by the checking system or in a separate session.
+The work is done by one person using two different AI systems. The main system produces the snapshot measurements and other results. The checking system, a separate system, checks parts of that work, writes check scripts, and produces some results of its own, including the offline simulations. Other results are checked by code written separately from the code that produced the result, or by a separate session of the main system. Not every result has been checked independently yet: the checks of snapshots R2 and R3 share no code with their builders but were run by the sessions that built them, the client tests on the real snapshot have not been repeated by the checking system or in a separate session, and all three runs of the IPFS probe reported here, and the comparison between them, were made by the main system alone.
 
 ## Case 1: checks done
 
@@ -11,7 +11,7 @@ The work is done by one person using two different AI systems. The main system p
 | The four check scripts, on synthetic data | The checking system wrote them; each was matched against its stated SHA-256 and run twice with no network connection | every check behaved as documented, and every deliberately broken input was caught ([result files](../results/README.md)) |
 | The aria2 8 MiB limit and the fallback timing | found by the checking system on loopback; rerun with the same scripts; then tested on the real snapshot | reproduced on loopback each time; on the real snapshot, consistent (the exact 8 MiB edge was measured on synthetic data only) ([measurements](../cases/case-1/measurements.md#the-test-server-and-bittorrent-clients)) |
 | Whether the piece-map probe could see peers with complete copies | The checking system asked | it could not: the probe was disconnecting them. It was fixed and its earlier figures were withdrawn |
-| Two indexes of hash prefixes for the files listed in the library's own metadata records, one built by the checking system and one by the main system | compared with each other | 3,817,070 records in both, of about 3.818 million in each (99.976%), across the 54 torrents both covered; the remaining differences are not resolved |
+| Two indexes of hash prefixes for the files listed in the library's own metadata records, one built by the checking system and one by the main system | compared with each other | 3,817,070 records in both, which is 99.975% of the checking system's and 99.976% of the main system's (about 3.818 million each), across the 54 torrents both covered; the remaining differences are not resolved |
 
 ## Case 1: checks waiting
 

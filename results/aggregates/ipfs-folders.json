@@ -1,0 +1,139 @@
+{
+ "case": "case-1",
+ "about": "Folders of Library Genesis and Z-Library books published on IPFS, in three runs: a first run, a separate run a day later with a client that can also reach peers behind home routers, and a repeat of the first run about 49 hours after it. Counts of folder identifiers, or of peers, lookups or pairs of a folder and a peer where the key says so. No identifier, peer ID or address is given.",
+ "folder_identifiers": {
+  "all": 3024,
+  "library_genesis": 2898,
+  "z_library": 126,
+  "source": "Library Genesis: a public index of its folders. Z-Library: a page of the case 1 library's own site, from a web archive."
+ },
+ "first_run": {
+  "from_utc": "2026-12-21T05:07Z",
+  "to_utc": "2026-12-21T10:55Z",
+  "folders_with_an_announcement_found": 2986,
+  "distinct_announcing_peers": 24,
+  "lookups_that_reached_their_time_limit": {
+   "all": 1904,
+   "found_an_announcement": 1883
+  },
+  "lookups_that_finished": {
+   "all": 1120,
+   "found_an_announcement": 1103
+  },
+  "folders_announced_by_the_most_listed_peer": 2985,
+  "asking_the_most_listed_peer": "no connection",
+  "distinct_peers_that_have_at_least_one": 5,
+  "folders_the_largest_supplier_said_it_has": 152,
+  "folder_listings_fetched": {
+   "all": 242,
+   "library_genesis": 241,
+   "z_library": 1
+  }
+ },
+ "relay_capable_run": {
+  "from_utc": "2026-12-22T07:57Z",
+  "to_utc": "2026-12-22T09:18Z",
+  "looked_up_announcements": false,
+  "asked": "the peers the first run had found",
+  "first_run_lookups_were_hours_old": [
+   21,
+   28
+  ],
+  "pairs_of_a_folder_and_a_peer_announcing_it": 3290,
+  "outcome_by_pair": {
+   "has it": 268,
+   "does not have it": 2985,
+   "not asked (no connection, or no public address), or no answer": 37
+  },
+  "the_most_listed_peer": {
+   "asked": 2985,
+   "has it": 0,
+   "does not have it": 2985
+  },
+  "distinct_peers_that_have_at_least_one": 13,
+  "folder_listings_fetched": {
+   "all": 249,
+   "library_genesis": 248,
+   "z_library": 1
+  }
+ },
+ "repeat": {
+  "from_utc": "2026-12-23T06:07Z",
+  "to_utc": "2026-12-23T11:45Z",
+  "folders_with_an_announcement_found": 1227,
+  "distinct_announcing_peers": 28,
+  "lookups_that_reached_their_time_limit": {
+   "all": 1798,
+   "found_an_announcement": 722
+  },
+  "lookups_that_finished": {
+   "all": 1226,
+   "found_an_announcement": 505
+  },
+  "folders_announced_by_the_most_listed_peer": 703,
+  "asking_the_most_listed_peer": "no connection",
+  "distinct_peers_that_have_at_least_one": 7,
+  "folders_the_largest_supplier_said_it_has": 301,
+  "folder_listings_fetched": {
+   "all": 388,
+   "library_genesis": 387,
+   "z_library": 1
+  }
+ },
+ "first_run_against_repeat": {
+  "hours_between_the_two_lookups_of_a_folder": {
+   "least": 48.82,
+   "median": 49.04,
+   "most": 49.28
+  },
+  "announcement_found": {
+   "both": 1222,
+   "first_run_only": 1764,
+   "repeat_only": 5,
+   "neither": 33
+  },
+  "found_in_the_first_run_only": {
+   "repeat_lookup_reached_its_time_limit": 1061,
+   "repeat_lookup_finished": 703
+  },
+  "the_most_listed_peer": {
+   "both": 703,
+   "first_run_only": 2282,
+   "repeat_only": 0
+  },
+  "listing_fetched": {
+   "both": 195,
+   "first_run_only": 47,
+   "repeat_only": 193
+  },
+  "settings_that_differed": {
+   "library_genesis": "none",
+   "z_library": {
+    "lookups_at_once": {
+     "first_run": 4,
+     "repeat": 6
+    },
+    "new_lookups_per_second": {
+     "first_run": 1,
+     "repeat": 2
+    },
+    "lookup_time_limit_seconds": {
+     "first_run": 60,
+     "repeat": 45
+    }
+   }
+  }
+ },
+ "an_announcement_lasts_hours": 48,
+ "check": "every listing hashes to its identifier, and those fetched in both the first run and the repeat are byte for byte the same",
+ "method": "One vantage point. The first run and the repeat look up who announces each folder, try to ask each of those peers whether it has the top block of the folder's listing, and fetch that block from one that says yes. The relay-capable run does the asking and fetching only, and reaches peers behind home routers through public relays. All three dial public addresses only, listen on nothing, serve nothing and announce nothing.",
+ "limits": [
+  "A folder's listing is not its files: no file under any folder was asked for or fetched.",
+  "A listing counts as fetched when its top block was. For a Library Genesis folder that block is the whole listing; the one Z-Library folder's listing is split over several blocks, and the others were not fetched.",
+  "Two readings do not show a trend.",
+  "The relay-capable run used another client and did not look up announcements again, so its count is not a reading between the other two.",
+  "A lookup that reaches its time limit can miss an announcement, so a folder without one was not necessarily no longer announced.",
+  "\"Does not have it\" is what a peer answers when the block is absent and also when it is set to refuse; the two cannot be told apart.",
+  "an_announcement_lasts_hours is the default of a common IPFS lookup library; a peer that wants to stay listed announces again within it. The relay-capable run asked about lookups that were about a day old, so some announcements may have expired by then."
+ ]
+}

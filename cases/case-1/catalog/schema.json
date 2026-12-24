@@ -1,0 +1,128 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Case 1 catalog (ATor torrentlist_combined.json)",
+ "description": "Written by this study from the pinned file, not by the upstream project. Meanings are read from field names and values.",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "required": [
+   "url",
+   "top_level_group_name",
+   "group_name",
+   "display_name",
+   "added_to_torrents_list_at",
+   "is_metadata",
+   "btih",
+   "magnet_link",
+   "torrent_size",
+   "num_files",
+   "data_size",
+   "aa_currently_seeding",
+   "obsolete",
+   "embargo",
+   "seeders",
+   "leechers",
+   "completed",
+   "stats_scraped_at",
+   "partially_broken",
+   "random"
+  ],
+  "additionalProperties": false,
+  "properties": {
+   "url": {
+    "type": "string",
+    "description": "Address of the .torrent file on the library's site. Not used by the study."
+   },
+   "top_level_group_name": {
+    "type": "string",
+    "description": "One of the three groups the collections fall into.",
+    "enum": [
+     "external",
+     "managed_by_aa",
+     "other_aa"
+    ]
+   },
+   "group_name": {
+    "type": "string",
+    "description": "The collection.",
+    "pattern": "^[a-z0-9_]+$"
+   },
+   "display_name": {
+    "type": "string",
+    "description": "Name shown for the torrent. Not unique."
+   },
+   "added_to_torrents_list_at": {
+    "type": "string",
+    "description": "Date the torrent was listed, YYYY-MM-DD.",
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+   },
+   "is_metadata": {
+    "type": "boolean",
+    "description": "True for torrents of the library's own records rather than files."
+   },
+   "btih": {
+    "type": "string",
+    "description": "Info-hash (BitTorrent v1), the key of an entry.",
+    "pattern": "^[0-9a-f]{40}$"
+   },
+   "magnet_link": {
+    "type": "string",
+    "description": "Magnet link carrying the same info-hash."
+   },
+   "torrent_size": {
+    "type": "integer",
+    "description": "Size of the .torrent file, in bytes.",
+    "minimum": 0
+   },
+   "num_files": {
+    "type": "integer",
+    "description": "Number of files the torrent describes.",
+    "minimum": 0
+   },
+   "data_size": {
+    "type": "integer",
+    "description": "Size of the content the torrent describes, in bytes.",
+    "minimum": 0
+   },
+   "aa_currently_seeding": {
+    "type": "boolean",
+    "description": "Whether the library said it was seeding the torrent."
+   },
+   "obsolete": {
+    "type": "boolean",
+    "description": "False: active. True: obsolete."
+   },
+   "embargo": {
+    "type": "boolean",
+    "description": "Meaning unknown."
+   },
+   "seeders": {
+    "type": "integer",
+    "description": "Seeder count at stats_scraped_at. Not used by the study.",
+    "minimum": 0
+   },
+   "leechers": {
+    "type": "integer",
+    "description": "Leecher count at stats_scraped_at. Not used by the study.",
+    "minimum": 0
+   },
+   "completed": {
+    "type": "integer",
+    "description": "Completed-download count at stats_scraped_at. Not used by the study.",
+    "minimum": 0
+   },
+   "stats_scraped_at": {
+    "type": "string",
+    "description": "Time of the counts above, YYYY-MM-DDTHH:MM:SS. The file gives no time zone: unknown."
+   },
+   "partially_broken": {
+    "type": "boolean",
+    "description": "Meaning unknown."
+   },
+   "random": {
+    "type": "string",
+    "description": "Meaning unknown. Distinct in every entry."
+   }
+  }
+ }
+}

@@ -1,0 +1,4 @@
+torrent,pieces,pieces_held,pieces_no_peer_seen_to_hold,readings,changes_in_pieces_held,last_reading_utc
+"upload_files, snapshot of 2026-08-06",89,69,1,2878,0,2026-12-21T13:41Z
+"upload_files, snapshot of 2026-08-27",163,85,3,2878,0,2026-12-21T13:41Z
+"zlib3_files, snapshot of 2026-11-18",9,7,1,2878,0,2026-12-21T13:41Z

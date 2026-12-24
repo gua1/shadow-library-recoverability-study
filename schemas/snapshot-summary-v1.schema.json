@@ -1,0 +1,177 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Snapshot summary, version 1",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "snapshot_id",
+  "frozen_utc",
+  "catalog",
+  "verified_info",
+  "sha1_failures",
+  "active_by_source_type",
+  "pack_bytes",
+  "active_held",
+  "active_held_bytes",
+  "active_missing",
+  "active_missing_bytes",
+  "by_group"
+ ],
+ "dependentRequired": {
+  "parent_snapshot": [
+   "parent_pack_sha256",
+   "parent_manifest_sha256"
+  ]
+ },
+ "properties": {
+  "snapshot_id": {
+   "type": "string",
+   "pattern": "^[A-Z][0-9]+-\\d{8}T\\d{4}Z$"
+  },
+  "frozen_utc": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+  },
+  "catalog": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "active_ids",
+    "active_bytes",
+    "obsolete_ids",
+    "file",
+    "sha256",
+    "git_commit"
+   ],
+   "properties": {
+    "active_ids": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "active_bytes": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "obsolete_ids": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "file": {
+     "type": "string"
+    },
+    "sha256": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "git_commit": {
+     "type": "string"
+    }
+   }
+  },
+  "verified_info": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "active",
+    "obsolete",
+    "out_of_catalog"
+   ],
+   "properties": {
+    "active": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "obsolete": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "out_of_catalog": {
+     "type": "integer",
+     "minimum": 0
+    }
+   }
+  },
+  "sha1_failures": {
+   "type": "integer",
+   "minimum": 0,
+   "description": "Inputs left out by the snapshot builder because their SHA-1 was not the info-hash they were filed under. For R1 this does not cover its earlier indexing step: see notes/snapshot-format.md."
+  },
+  "active_by_source_type": {
+   "type": "object",
+   "propertyNames": {
+    "enum": [
+     "original",
+     "fetched-wrapper",
+     "fetched-raw"
+    ]
+   },
+   "additionalProperties": {
+    "type": "integer",
+    "minimum": 0
+   }
+  },
+  "pack_bytes": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "active_held": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "active_held_bytes": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "active_missing": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "active_missing_bytes": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "by_group": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "active",
+     "bytes",
+     "held",
+     "held_bytes"
+    ],
+    "properties": {
+     "active": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "bytes": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "held": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "held_bytes": {
+      "type": "integer",
+      "minimum": 0
+     }
+    }
+   }
+  },
+  "parent_snapshot": {
+   "type": "string",
+   "pattern": "^[A-Z][0-9]+-\\d{8}T\\d{4}Z$"
+  },
+  "parent_pack_sha256": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  },
+  "parent_manifest_sha256": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  }
+ }
+}

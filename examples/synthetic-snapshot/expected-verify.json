@@ -1,0 +1,10 @@
+{
+ "snapshot": "S2-20000102T0000Z",
+ "checked_against_catalog": true,
+ "checked_against_parent": true,
+ "descriptors": 7,
+ "not_canonical": 0,
+ "added_since_parent": 1,
+ "ok": true,
+ "problems": []
+}

@@ -1,0 +1,8 @@
+cohort,drawn_from,selection_rule,torrents,catalog_bytes,catalog_tib
+active,-,catalog rows not marked obsolete,25386,1531007005831099,1392.443
+marked-dead,active,0 seeders in the dashboard's scrape of 2026-12-19 10:05:13 UTC,4481,270454341669600,245.977
+marked-dead-in-bulk-release,marked-dead,original .torrent file in the library's July 2025 bulk release,372,14746834006487,13.412
+marked-dead-after-bulk-release,marked-dead,no .torrent file in that release,4109,255707507663113,232.565
+piece-map-probed,marked-dead,"file list on hand by the fourth piece-map round: all of marked-dead-in-bulk-release, and the others whose file list a peer had sent by then",1940,,99.945
+piece-map-not-probed,marked-dead,"excluded from the piece-map rounds: no file list on hand, and without one a piece map cannot be read",2541,,146.031
+comparison-sample,active,300 drawn at random (seeded) from torrents with 6 or more seeders in the same dashboard scrape; excluded: all others,300,,32.247

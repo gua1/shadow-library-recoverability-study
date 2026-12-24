@@ -1,0 +1,303 @@
+{
+ "case": "case-1",
+ "description": "Counts and byte totals of the pinned catalog by status and collection. Definitions: cases/case-1/catalog/README.md.",
+ "source": {
+  "project": "ATor",
+  "file": "torrentlist_combined.json",
+  "git_commit": "3faffa67b0065dae1a1e1590b9de281b321b9730",
+  "sha256": "e296851bc1d5cb9bbe8d103909768fdd76075747caa48d3e6fd4b6e6ca70e2fa",
+  "bytes": 21520817,
+  "commit_utc": "2026-12-19T05:52Z",
+  "added_to_torrents_list_at": [
+   "2022-07-07",
+   "2026-11-18"
+  ],
+  "stats_scraped_at": [
+   "2026-12-09T20:26:52",
+   "2026-12-09T20:27:20"
+  ]
+ },
+ "checks": {
+  "rows": 25505,
+  "distinct_btih": 25505,
+  "duplicate_btih": 0,
+  "rows_with_a_missing_or_null_field": 0,
+  "fields_per_row": 20,
+  "rows_with_data_size_0": 0
+ },
+ "totals": {
+  "all": {
+   "torrents": 25505,
+   "data_size_bytes": 1559986873455789,
+   "torrent_size_bytes": 21570416465,
+   "num_files": 207883694
+  },
+  "active": {
+   "torrents": 25386,
+   "data_size_bytes": 1531007005831099,
+   "torrent_size_bytes": 21559001811,
+   "num_files": 207850113
+  },
+  "obsolete": {
+   "torrents": 119,
+   "data_size_bytes": 28979867624690,
+   "torrent_size_bytes": 11414654,
+   "num_files": 33581
+  }
+ },
+ "collection_to_top_level_group": {
+  "aa_derived_mirror_metadata": "other_aa",
+  "aa_magazines": "managed_by_aa",
+  "aa_misc_data": "other_aa",
+  "academia_edu": "managed_by_aa",
+  "duxiu": "managed_by_aa",
+  "gbooks": "managed_by_aa",
+  "hathitrust": "managed_by_aa",
+  "ia": "managed_by_aa",
+  "libgen_li_comics": "external",
+  "libgen_li_fic": "external",
+  "libgen_li_fiction_rus": "external",
+  "libgen_li_magazines": "external",
+  "libgen_li_non_fic": "external",
+  "libgen_li_standarts": "external",
+  "libgen_rs_fic": "external",
+  "libgen_rs_non_fic": "external",
+  "magzdb": "managed_by_aa",
+  "nexusstc": "managed_by_aa",
+  "other_metadata": "managed_by_aa",
+  "r_collection": "managed_by_aa",
+  "scihub": "external",
+  "upload": "managed_by_aa",
+  "wikilib": "managed_by_aa",
+  "worldcat": "managed_by_aa",
+  "zlib": "managed_by_aa"
+ },
+ "flags": {
+  "is_metadata": {
+   "active": 50,
+   "obsolete": 91
+  },
+  "embargo": {
+   "active": 7705,
+   "obsolete": 24
+  },
+  "partially_broken": {
+   "active": 13,
+   "obsolete": 0
+  },
+  "aa_currently_seeding": {
+   "active": 24492,
+   "obsolete": 116
+  }
+ },
+ "by_status_and_collection": {
+  "active": {
+   "aa_derived_mirror_metadata": {
+    "torrents": 1,
+    "data_size_bytes": 1518802364904,
+    "torrent_size_bytes": 547693,
+    "num_files": 935
+   },
+   "aa_magazines": {
+    "torrents": 185,
+    "data_size_bytes": 52908147507363,
+    "torrent_size_bytes": 249547021,
+    "num_files": 2300457
+   },
+   "aa_misc_data": {
+    "torrents": 11,
+    "data_size_bytes": 27130836245856,
+    "torrent_size_bytes": 8182298,
+    "num_files": 135
+   },
+   "academia_edu": {
+    "torrents": 1889,
+    "data_size_bytes": 67950316243460,
+    "torrent_size_bytes": 5868776980,
+    "num_files": 56642232
+   },
+   "duxiu": {
+    "torrents": 1018,
+    "data_size_bytes": 294380593716414,
+    "torrent_size_bytes": 789355907,
+    "num_files": 7754163
+   },
+   "gbooks": {
+    "torrents": 1,
+    "data_size_bytes": 10207449824,
+    "torrent_size_bytes": 3542,
+    "num_files": 1
+   },
+   "hathitrust": {
+    "torrents": 291,
+    "data_size_bytes": 4833575819021,
+    "torrent_size_bytes": 808059583,
+    "num_files": 8586317
+   },
+   "ia": {
+    "torrents": 743,
+    "data_size_bytes": 303521772559437,
+    "torrent_size_bytes": 552366463,
+    "num_files": 5402355
+   },
+   "libgen_li_comics": {
+    "torrents": 2784,
+    "data_size_bytes": 141589153640529,
+    "torrent_size_bytes": 345264699,
+    "num_files": 2545344
+   },
+   "libgen_li_fic": {
+    "torrents": 1399,
+    "data_size_bytes": 2082851646161,
+    "torrent_size_bytes": 110391976,
+    "num_files": 1328724
+   },
+   "libgen_li_fiction_rus": {
+    "torrents": 2,
+    "data_size_bytes": 2850530626747,
+    "torrent_size_bytes": 2631796,
+    "num_files": 809
+   },
+   "libgen_li_magazines": {
+    "torrents": 1963,
+    "data_size_bytes": 63206989402966,
+    "torrent_size_bytes": 208848712,
+    "num_files": 1933621
+   },
+   "libgen_li_non_fic": {
+    "torrents": 1048,
+    "data_size_bytes": 4173971053920,
+    "torrent_size_bytes": 30431742,
+    "num_files": 371525
+   },
+   "libgen_li_standarts": {
+    "torrents": 999,
+    "data_size_bytes": 2095517849208,
+    "torrent_size_bytes": 65902642,
+    "num_files": 998563
+   },
+   "libgen_rs_fic": {
+    "torrents": 3146,
+    "data_size_bytes": 5324273253455,
+    "torrent_size_bytes": 240773635,
+    "num_files": 3145042
+   },
+   "libgen_rs_non_fic": {
+    "torrents": 4533,
+    "data_size_bytes": 82403673436257,
+    "torrent_size_bytes": 683228977,
+    "num_files": 4522189
+   },
+   "magzdb": {
+    "torrents": 24,
+    "data_size_bytes": 6898023268260,
+    "torrent_size_bytes": 24410032,
+    "num_files": 241438
+   },
+   "nexusstc": {
+    "torrents": 77,
+    "data_size_bytes": 7159124086426,
+    "torrent_size_bytes": 248034653,
+    "num_files": 2263056
+   },
+   "other_metadata": {
+    "torrents": 29,
+    "data_size_bytes": 551228646179,
+    "torrent_size_bytes": 405759,
+    "num_files": 35
+   },
+   "r_collection": {
+    "torrents": 2948,
+    "data_size_bytes": 72640195258212,
+    "torrent_size_bytes": 8710658445,
+    "num_files": 85657148
+   },
+   "scihub": {
+    "torrents": 909,
+    "data_size_bytes": 94145107863908,
+    "torrent_size_bytes": 120961933,
+    "num_files": 90900
+   },
+   "upload": {
+    "torrents": 512,
+    "data_size_bytes": 86680026067737,
+    "torrent_size_bytes": 940819556,
+    "num_files": 9220964
+   },
+   "wikilib": {
+    "torrents": 371,
+    "data_size_bytes": 109526165219054,
+    "torrent_size_bytes": 263583845,
+    "num_files": 2132970
+   },
+   "worldcat": {
+    "torrents": 1,
+    "data_size_bytes": 281575216478,
+    "torrent_size_bytes": 86670,
+    "num_files": 1
+   },
+   "zlib": {
+    "torrents": 502,
+    "data_size_bytes": 97144347389323,
+    "torrent_size_bytes": 1285727252,
+    "num_files": 12711189
+   }
+  },
+  "obsolete": {
+   "aa_derived_mirror_metadata": {
+    "torrents": 27,
+    "data_size_bytes": 27351150250743,
+    "torrent_size_bytes": 8756496,
+    "num_files": 14632
+   },
+   "duxiu": {
+    "torrents": 9,
+    "data_size_bytes": 375029888888,
+    "torrent_size_bytes": 1986657,
+    "num_files": 18866
+   },
+   "hathitrust": {
+    "torrents": 1,
+    "data_size_bytes": 546125431,
+    "torrent_size_bytes": 2937,
+    "num_files": 1
+   },
+   "ia": {
+    "torrents": 17,
+    "data_size_bytes": 27192505698,
+    "torrent_size_bytes": 54156,
+    "num_files": 17
+   },
+   "magzdb": {
+    "torrents": 1,
+    "data_size_bytes": 67550390,
+    "torrent_size_bytes": 2763,
+    "num_files": 1
+   },
+   "other_metadata": {
+    "torrents": 1,
+    "data_size_bytes": 28557410,
+    "torrent_size_bytes": 2762,
+    "num_files": 1
+   },
+   "upload": {
+    "torrents": 20,
+    "data_size_bytes": 404804902034,
+    "torrent_size_bytes": 174440,
+    "num_files": 20
+   },
+   "worldcat": {
+    "torrents": 2,
+    "data_size_bytes": 511748629542,
+    "torrent_size_bytes": 105448,
+    "num_files": 2
+   },
+   "zlib": {
+    "torrents": 41,
+    "data_size_bytes": 309299214554,
+    "torrent_size_bytes": 328995,
+    "num_files": 41
+   }
+  }
+ }
+}

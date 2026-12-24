@@ -1,0 +1,1013 @@
+{
+ "about": "R3 descriptor snapshot build and verification, offline; aggregates only",
+ "build": {
+  "R2_rows_carried": 20385,
+  "R2_summary_reproduced_byte_for_byte": true,
+  "added": 94,
+  "added_by_catalog_status": {
+   "active": 94
+  },
+  "added_by_source_type": {
+   "fetched-wrapper": 94
+  },
+  "catalog_keying": {
+   "keyed": 25505,
+   "rows": 25505
+  },
+  "pack_bytes": 8123437787,
+  "rejected_by_reason": {
+   "ValueError bad byte": 1,
+   "does not start as a dictionary": 1
+  },
+  "rows": 20479,
+  "seconds": {
+   "build_write": 47.83,
+   "catalog_and_replay": 0.27,
+   "hash": 16.3,
+   "parent_hash_and_parse": 15.25,
+   "survey_and_additions": 14.13
+  }
+ },
+ "by_collection": {
+  "aa_derived_mirror_metadata": {
+   "R2": {
+    "held": 1,
+    "held_bytes": 1518802364904,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 1
+   },
+   "R3": {
+    "held": 1,
+    "held_bytes": 1518802364904,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 1
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 1,
+   "catalog_active_bytes": 1518802364904
+  },
+  "aa_magazines": {
+   "R2": {
+    "held": 116,
+    "held_bytes": 33170055936113,
+    "missing": 69,
+    "missing_bytes": 19738091571250,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 116,
+    "held_bytes": 33170055936113,
+    "missing": 69,
+    "missing_bytes": 19738091571250,
+    "obsolete_in_pack": 0
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 185,
+   "catalog_active_bytes": 52908147507363
+  },
+  "aa_misc_data": {
+   "R2": {
+    "held": 9,
+    "held_bytes": 10096663046792,
+    "missing": 2,
+    "missing_bytes": 17034173199064,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 9,
+    "held_bytes": 10096663046792,
+    "missing": 2,
+    "missing_bytes": 17034173199064,
+    "obsolete_in_pack": 0
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 11,
+   "catalog_active_bytes": 27130836245856
+  },
+  "academia_edu": {
+   "R2": {
+    "held": 369,
+    "held_bytes": 13238755026754,
+    "missing": 1520,
+    "missing_bytes": 54711561216706,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 369,
+    "held_bytes": 13238755026754,
+    "missing": 1520,
+    "missing_bytes": 54711561216706,
+    "obsolete_in_pack": 0
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 1889,
+   "catalog_active_bytes": 67950316243460
+  },
+  "duxiu": {
+   "R2": {
+    "held": 1003,
+    "held_bytes": 290176050553331,
+    "missing": 15,
+    "missing_bytes": 4204543163083,
+    "obsolete_in_pack": 1
+   },
+   "R3": {
+    "held": 1003,
+    "held_bytes": 290176050553331,
+    "missing": 15,
+    "missing_bytes": 4204543163083,
+    "obsolete_in_pack": 1
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 1018,
+   "catalog_active_bytes": 294380593716414
+  },
+  "gbooks": {
+   "R2": {
+    "held": 1,
+    "held_bytes": 10207449824,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 1,
+    "held_bytes": 10207449824,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 0
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 1,
+   "catalog_active_bytes": 10207449824
+  },
+  "hathitrust": {
+   "R2": {
+    "held": 291,
+    "held_bytes": 4833575819021,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 291,
+    "held_bytes": 4833575819021,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 0
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 291,
+   "catalog_active_bytes": 4833575819021
+  },
+  "ia": {
+   "R2": {
+    "held": 743,
+    "held_bytes": 303521772559437,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 1
+   },
+   "R3": {
+    "held": 743,
+    "held_bytes": 303521772559437,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 1
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 743,
+   "catalog_active_bytes": 303521772559437
+  },
+  "libgen_li_comics": {
+   "R2": {
+    "held": 2774,
+    "held_bytes": 140894841798953,
+    "missing": 10,
+    "missing_bytes": 694311841576,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 2777,
+    "held_bytes": 141046146148148,
+    "missing": 7,
+    "missing_bytes": 543007492381,
+    "obsolete_in_pack": 0
+   },
+   "added": 3,
+   "added_bytes": 151304349195,
+   "catalog_active": 2784,
+   "catalog_active_bytes": 141589153640529
+  },
+  "libgen_li_fic": {
+   "R2": {
+    "held": 1389,
+    "held_bytes": 2061620173755,
+    "missing": 10,
+    "missing_bytes": 21231472406,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 1389,
+    "held_bytes": 2061620173755,
+    "missing": 10,
+    "missing_bytes": 21231472406,
+    "obsolete_in_pack": 0
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 1399,
+   "catalog_active_bytes": 2082851646161
+  },
+  "libgen_li_fiction_rus": {
+   "R2": {
+    "held": 2,
+    "held_bytes": 2850530626747,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 2,
+    "held_bytes": 2850530626747,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 0
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 2,
+   "catalog_active_bytes": 2850530626747
+  },
+  "libgen_li_magazines": {
+   "R2": {
+    "held": 1859,
+    "held_bytes": 59695637936238,
+    "missing": 104,
+    "missing_bytes": 3511351466728,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 1876,
+    "held_bytes": 60299525145565,
+    "missing": 87,
+    "missing_bytes": 2907464257401,
+    "obsolete_in_pack": 0
+   },
+   "added": 17,
+   "added_bytes": 603887209327,
+   "catalog_active": 1963,
+   "catalog_active_bytes": 63206989402966
+  },
+  "libgen_li_non_fic": {
+   "R2": {
+    "held": 1019,
+    "held_bytes": 4074758247451,
+    "missing": 29,
+    "missing_bytes": 99212806469,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 1020,
+    "held_bytes": 4079848669022,
+    "missing": 28,
+    "missing_bytes": 94122384898,
+    "obsolete_in_pack": 0
+   },
+   "added": 1,
+   "added_bytes": 5090421571,
+   "catalog_active": 1048,
+   "catalog_active_bytes": 4173971053920
+  },
+  "libgen_li_standarts": {
+   "R2": {
+    "held": 999,
+    "held_bytes": 2095517849208,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 999,
+    "held_bytes": 2095517849208,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 0
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 999,
+   "catalog_active_bytes": 2095517849208
+  },
+  "libgen_rs_fic": {
+   "R2": {
+    "held": 3108,
+    "held_bytes": 5195409905187,
+    "missing": 38,
+    "missing_bytes": 128863348268,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 3108,
+    "held_bytes": 5195409905187,
+    "missing": 38,
+    "missing_bytes": 128863348268,
+    "obsolete_in_pack": 0
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 3146,
+   "catalog_active_bytes": 5324273253455
+  },
+  "libgen_rs_non_fic": {
+   "R2": {
+    "held": 4499,
+    "held_bytes": 81363091906782,
+    "missing": 34,
+    "missing_bytes": 1040581529475,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 4499,
+    "held_bytes": 81363091906782,
+    "missing": 34,
+    "missing_bytes": 1040581529475,
+    "obsolete_in_pack": 0
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 4533,
+   "catalog_active_bytes": 82403673436257
+  },
+  "magzdb": {
+   "R2": {
+    "held": 24,
+    "held_bytes": 6898023268260,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 24,
+    "held_bytes": 6898023268260,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 0
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 24,
+   "catalog_active_bytes": 6898023268260
+  },
+  "nexusstc": {
+   "R2": {
+    "held": 52,
+    "held_bytes": 4795100290097,
+    "missing": 25,
+    "missing_bytes": 2364023796329,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 52,
+    "held_bytes": 4795100290097,
+    "missing": 25,
+    "missing_bytes": 2364023796329,
+    "obsolete_in_pack": 0
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 77,
+   "catalog_active_bytes": 7159124086426
+  },
+  "other_metadata": {
+   "R2": {
+    "held": 29,
+    "held_bytes": 551228646179,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 1
+   },
+   "R3": {
+    "held": 29,
+    "held_bytes": 551228646179,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 1
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 29,
+   "catalog_active_bytes": 551228646179
+  },
+  "r_collection": {
+   "R2": {
+    "held": 246,
+    "held_bytes": 5370111128834,
+    "missing": 2702,
+    "missing_bytes": 67270084129378,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 295,
+    "held_bytes": 7647607612314,
+    "missing": 2653,
+    "missing_bytes": 64992587645898,
+    "obsolete_in_pack": 0
+   },
+   "added": 49,
+   "added_bytes": 2277496483480,
+   "catalog_active": 2948,
+   "catalog_active_bytes": 72640195258212
+  },
+  "scihub": {
+   "R2": {
+    "held": 909,
+    "held_bytes": 94145107863908,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 909,
+    "held_bytes": 94145107863908,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 0
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 909,
+   "catalog_active_bytes": 94145107863908
+  },
+  "upload": {
+   "R2": {
+    "held": 433,
+    "held_bytes": 68932717871817,
+    "missing": 79,
+    "missing_bytes": 17747308195920,
+    "obsolete_in_pack": 3
+   },
+   "R3": {
+    "held": 450,
+    "held_bytes": 72981133951937,
+    "missing": 62,
+    "missing_bytes": 13698892115800,
+    "obsolete_in_pack": 3
+   },
+   "added": 17,
+   "added_bytes": 4048416080120,
+   "catalog_active": 512,
+   "catalog_active_bytes": 86680026067737
+  },
+  "wikilib": {
+   "R2": {
+    "held": 11,
+    "held_bytes": 2961210271799,
+    "missing": 360,
+    "missing_bytes": 106564954947255,
+    "obsolete_in_pack": 0
+   },
+   "R3": {
+    "held": 18,
+    "held_bytes": 5061958269401,
+    "missing": 353,
+    "missing_bytes": 104464206949653,
+    "obsolete_in_pack": 0
+   },
+   "added": 7,
+   "added_bytes": 2100747997602,
+   "catalog_active": 371,
+   "catalog_active_bytes": 109526165219054
+  },
+  "worldcat": {
+   "R2": {
+    "held": 1,
+    "held_bytes": 281575216478,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 1
+   },
+   "R3": {
+    "held": 1,
+    "held_bytes": 281575216478,
+    "missing": 0,
+    "missing_bytes": 0,
+    "obsolete_in_pack": 1
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 1,
+   "catalog_active_bytes": 281575216478
+  },
+  "zlib": {
+   "R2": {
+    "held": 488,
+    "held_bytes": 93978234256986,
+    "missing": 14,
+    "missing_bytes": 3166113132337,
+    "obsolete_in_pack": 2
+   },
+   "R3": {
+    "held": 488,
+    "held_bytes": 93978234256986,
+    "missing": 14,
+    "missing_bytes": 3166113132337,
+    "obsolete_in_pack": 2
+   },
+   "added": 0,
+   "added_bytes": 0,
+   "catalog_active": 502,
+   "catalog_active_bytes": 97144347389323
+  }
+ },
+ "freeze": {
+  "frozen_utc": "2026-12-22T10:02:56Z",
+  "inputs_fixed_utc": "2026-12-22T10:02:08Z"
+ },
+ "negative_control_whole_run": {
+  "contain": {
+   "all_rows_in_memory": {
+    "bytes_differ": 1,
+    "bytes_equal": 20384,
+    "child_slice_sha256_eq_parent_record": 20384,
+    "child_slice_sha256_ne_parent_record": 1,
+    "parent_slice_sha256_ok": 20385
+   },
+   "ok": false,
+   "sample": {
+    "cmp_differ": 1,
+    "cmp_identical": 599,
+    "label:first": 1,
+    "label:largest": 1,
+    "label:last": 1,
+    "label:random": 596,
+    "label:smallest": 1,
+    "largest": {
+     "bytes": 15118905,
+     "cmp_rc": 1,
+     "collection": "zlib"
+    },
+    "requested": 600,
+    "seed": 20261219,
+    "taken": 600
+   }
+  },
+  "drill_verify_pack": {
+   "catalog_crosscheck": {
+    "catalog_active": 20469,
+    "catalog_obsolete": 10,
+    "data_size_matches": 20479,
+    "group_column_differs": 1,
+    "group_column_matches": 20478,
+    "status_column_matches": 20479
+   },
+   "ok": false,
+   "pack_sha256_rebuilt_from_slices": "d13d2191c6be0dfc13ec2c95c17a1a1bdf43f5fabb478069e78e8ef73d398660",
+   "results": {
+    "failed": 1,
+    "parse_ok": 20479,
+    "passed": 20478,
+    "sha1_fail": 1,
+    "sha1_ok": 20478,
+    "sha256_fail": 1,
+    "sha256_ok": 20478
+   }
+  },
+  "planted": {
+   "flipped_byte_in_largest_parent_slice_bytes": 15118905,
+   "manifest_group_changed_on_added_row": 1
+  },
+  "steps": [
+   {
+    "rc": "1",
+    "seconds": "385.33",
+    "step": "neg-drill-pack"
+   },
+   {
+    "rc": "1",
+    "seconds": "43.66",
+    "step": "neg-contain"
+   },
+   {
+    "rc": "1",
+    "seconds": "-",
+    "step": "neg-sums"
+   }
+  ]
+ },
+ "parent_snapshot": "R2-20261220T0253Z",
+ "sha256": {
+  "R2": {
+   "manifest.tsv": "93c625269fab4eb1f8e937e5ce24f019b53136d59c5a866c857b70cc4885ece4",
+   "pack.bin": "eea745a22a1ddbe4992eff1a2cdf493066aa8385ba50cf395475efc6e026909a",
+   "summary.json": "b2b38c121e29b72415cecec405b840b90d0a0492e3fc68cb495f06b23c50fb1e"
+  },
+  "R3": {
+   "manifest.tsv": "cfb4a0f90c1ab25160c616e3538e2ca095b5a01fd372204d79d98b63a744059f",
+   "pack.bin": "1fa7f8ba7f8a7de149965ab4d5140c5134d79a27e2fd4e1efca4db06db119214",
+   "summary.json": "b8b38d329bcfe98dfee405d4b04e5a6fcde8e292492691c336289d0bcfe69138"
+  },
+  "catalog": "e296851bc1d5cb9bbe8d103909768fdd76075747caa48d3e6fd4b6e6ca70e2fa"
+ },
+ "snapshot_id": "R3-20261222T1002Z",
+ "sources_surveyed": {
+  "by_place": {
+   "original-torrent-files": {
+    "files": 17651,
+    "in the catalog": 17650,
+    "not a descriptor": 1,
+    "not in the parent": 0
+   },
+   "original-torrent-files-as-downloaded-archive": {
+    "files": 17651,
+    "in the catalog": 17650,
+    "not a descriptor": 1,
+    "not in the parent": 0
+   },
+   "raw-fetched-info": {
+    "files": 2804,
+    "in the catalog": 2804,
+    "not in the parent": 0
+   },
+   "rebuilt-torrent-files": {
+    "files": 1806,
+    "in the catalog": 1806,
+    "not in the parent": 94
+   },
+   "rebuilt-torrent-files-of-raw-fetched-info": {
+    "files": 2804,
+    "in the catalog": 2804,
+    "not in the parent": 0
+   },
+   "rebuilt-torrent-files-other": {
+    "files": 3,
+    "in the catalog": 3,
+    "not in the parent": 0
+   }
+  },
+  "distinct_catalog_descriptors": 20479,
+  "not_in_R2": 94
+ },
+ "steps": [
+  {
+   "rc": "0",
+   "seconds": "19.99",
+   "step": "sums-r3"
+  },
+  {
+   "rc": "0",
+   "seconds": "27.05",
+   "step": "sums-r2"
+  },
+  {
+   "rc": "0",
+   "seconds": "421.81",
+   "step": "drill-pack"
+  },
+  {
+   "rc": "0",
+   "seconds": "124.29",
+   "step": "drill-store"
+  },
+  {
+   "rc": "0",
+   "seconds": "19.1",
+   "step": "contain"
+  },
+  {
+   "rc": "0",
+   "seconds": "0.46",
+   "step": "counts"
+  }
+ ],
+ "verify_i_every_slice": {
+  "bytes_after_last_slice": 0,
+  "catalog_crosscheck": {
+   "catalog_active": 20469,
+   "catalog_obsolete": 10,
+   "data_size_matches": 20479,
+   "group_column_matches": 20479,
+   "status_column_matches": 20479
+  },
+  "distinct_btih": 20479,
+  "files_per_descriptor": {
+   "max": 192396,
+   "median": 1000,
+   "min": 1,
+   "total": 77707010
+  },
+  "gaps": 0,
+  "largest": {
+   "bytes": 15118905,
+   "collection": "zlib",
+   "files": 192396,
+   "private": "absent",
+   "source_type": "original",
+   "version": "v1"
+  },
+  "manifest_rows": 20479,
+  "negative_controls": [
+   {
+    "bytes": 138,
+    "change": "unchanged_copy",
+    "control_passed": true,
+    "parse": "ok",
+    "reported_as_passed": true,
+    "sha1_ok": true,
+    "sha256_ok": true,
+    "slice": "smallest"
+   },
+   {
+    "bytes": 138,
+    "change": "one_byte_flipped",
+    "control_passed": true,
+    "parse": "ok",
+    "reported_as_passed": false,
+    "sha1_ok": false,
+    "sha256_ok": false,
+    "slice": "smallest"
+   },
+   {
+    "bytes": 139,
+    "change": "one_byte_appended",
+    "control_passed": true,
+    "parse": "error: trailing bytes",
+    "reported_as_passed": false,
+    "sha1_ok": false,
+    "sha256_ok": false,
+    "slice": "smallest"
+   },
+   {
+    "bytes": 137,
+    "change": "last_byte_cut",
+    "control_passed": true,
+    "parse": "error: unterminated dict",
+    "reported_as_passed": false,
+    "sha1_ok": false,
+    "sha256_ok": false,
+    "slice": "smallest"
+   },
+   {
+    "bytes": 104468,
+    "change": "unchanged_copy",
+    "control_passed": true,
+    "parse": "ok",
+    "reported_as_passed": true,
+    "sha1_ok": true,
+    "sha256_ok": true,
+    "slice": "median"
+   },
+   {
+    "bytes": 104468,
+    "change": "one_byte_flipped",
+    "control_passed": true,
+    "parse": "ok",
+    "reported_as_passed": false,
+    "sha1_ok": false,
+    "sha256_ok": false,
+    "slice": "median"
+   },
+   {
+    "bytes": 104469,
+    "change": "one_byte_appended",
+    "control_passed": true,
+    "parse": "error: trailing bytes",
+    "reported_as_passed": false,
+    "sha1_ok": false,
+    "sha256_ok": false,
+    "slice": "median"
+   },
+   {
+    "bytes": 104467,
+    "change": "last_byte_cut",
+    "control_passed": true,
+    "parse": "error: unterminated dict",
+    "reported_as_passed": false,
+    "sha1_ok": false,
+    "sha256_ok": false,
+    "slice": "median"
+   }
+  ],
+  "noncanonical_forms": {},
+  "ok": true,
+  "overlaps": 0,
+  "pack_bytes": 8123437787,
+  "pack_sha256_rebuilt_from_slices": "1fa7f8ba7f8a7de149965ab4d5140c5134d79a27e2fd4e1efca4db06db119214",
+  "parse_failures": {},
+  "private_flag": {
+   "absent": 20479
+  },
+  "results": {
+   "parse_ok": 20479,
+   "passed": 20479,
+   "sha1_ok": 20479,
+   "sha256_ok": 20479
+  },
+  "seconds": 421.7,
+  "sizes": {
+   "buckets": {
+    "100KiB_to_under_1MiB": 8475,
+    "10KiB_to_under_100KiB": 9302,
+    "1KiB_to_under_10KiB": 314,
+    "1MiB_to_under_8MiB": 2054,
+    "exactly_8MiB": 0,
+    "over_8MiB": 2,
+    "under_1KiB": 332
+   },
+   "count": 20479,
+   "max": 15118905,
+   "mean": 396671.6,
+   "median": 104468,
+   "min": 138,
+   "p05": 54492,
+   "p25": 74971,
+   "p75": 181252,
+   "p95": 2989435,
+   "p99": 3106051,
+   "total_bytes": 8123437787
+  },
+  "slices_cover_bytes": 8123437787,
+  "smallest": {
+   "bytes": 138,
+   "collection": "aa_misc_data",
+   "files": 1,
+   "private": "absent",
+   "source_type": "original",
+   "version": "v1"
+  },
+  "source_type": {
+   "fetched-raw": 1024,
+   "fetched-wrapper": 1807,
+   "original": 17648
+  },
+  "v1_piece_count_vs_length": {
+   "ok": 20479
+  },
+  "versions": {
+   "v1": 20479
+  }
+ },
+ "verify_ii_R2_contained": {
+  "all_rows_in_memory": {
+   "bytes_equal": 20385,
+   "child_slice_sha256_eq_parent_record": 20385,
+   "parent_slice_sha256_ok": 20385
+  },
+  "child_rows": 20479,
+  "child_rows_not_in_parent": 94,
+  "columns": {
+   "pack_offset_moved": 20289,
+   "parent_row_present_7_columns_identical": 20385
+  },
+  "negative_controls": [
+   {
+    "change": "one_byte_flipped",
+    "cmp_rc": 1,
+    "reported_different": true
+   },
+   {
+    "change": "last_byte_cut",
+    "cmp_rc": 1,
+    "reported_different": true
+   },
+   {
+    "change": "one_byte_appended",
+    "cmp_rc": 1,
+    "reported_different": true
+   }
+  ],
+  "ok": true,
+  "parent_rows": 20385,
+  "sample": {
+   "cmp_identical": 600,
+   "label:first": 1,
+   "label:largest": 1,
+   "label:last": 1,
+   "label:random": 596,
+   "label:smallest": 1,
+   "largest": {
+    "bytes": 15118905,
+    "cmp_rc": 0,
+    "collection": "zlib"
+   },
+   "requested": 600,
+   "seed": 20261219,
+   "taken": 600
+  },
+  "sample_files_removed": 1203
+ },
+ "verify_iii_counts": {
+  "R2": {
+   "active": 25386,
+   "active_bytes": 1531007005831099,
+   "held": 20375,
+   "held_bytes": 1232710600014855,
+   "held_pct_of_active_bytes": 80.52,
+   "held_pct_of_active_ids": 80.26,
+   "manifest_rows": 20385,
+   "missing": 5011,
+   "missing_bytes": 298296405816244,
+   "obsolete_in_pack": 10,
+   "outside_catalog": 0
+  },
+  "R3": {
+   "active": 25386,
+   "active_bytes": 1531007005831099,
+   "held": 20469,
+   "held_bytes": 1241897542556150,
+   "held_pct_of_active_bytes": 81.12,
+   "held_pct_of_active_ids": 80.63,
+   "manifest_rows": 20479,
+   "missing": 4917,
+   "missing_bytes": 289109463274949,
+   "obsolete_in_pack": 10,
+   "outside_catalog": 0
+  },
+  "additions": {
+   "active_bytes_by_collection": {
+    "libgen_li_comics": 151304349195,
+    "libgen_li_magazines": 603887209327,
+    "libgen_li_non_fic": 5090421571,
+    "r_collection": 2277496483480,
+    "upload": 4048416080120,
+    "wikilib": 2100747997602
+   },
+   "active_bytes_total": 9186942541295,
+   "by_catalog_status": {
+    "active": 94
+   },
+   "by_collection": {
+    "libgen_li_comics": 3,
+    "libgen_li_magazines": 17,
+    "libgen_li_non_fic": 1,
+    "r_collection": 49,
+    "upload": 17,
+    "wikilib": 7
+   },
+   "count": 94,
+   "info_bytes_total": 177164139,
+   "source_type": {
+    "fetched-wrapper": 94
+   }
+  },
+  "change": {
+   "held": 94,
+   "held_bytes": 9186942541295,
+   "missing": -94,
+   "missing_bytes": -9186942541295
+  },
+  "differences": {
+   "R2_vs_its_summary_json": [],
+   "R3_vs_drill_verify_pack": [],
+   "R3_vs_its_summary_json": []
+  },
+  "ok": true
+ },
+ "verify_iv_against_survey": {
+  "added_rows": {
+   "collection, status and size as in the catalog": 94,
+   "in the catalog": 94,
+   "length as surveyed": 94,
+   "sha1sum of the pack slice is the info-hash": 94
+  },
+  "checks": {
+   "child is exactly the parent plus every catalog descriptor surveyed": true,
+   "every added row passes every test": true,
+   "every parent info-hash is in the child": true,
+   "every parent row was seen again in the survey": true,
+   "no catalog descriptor lay in an unknown folder": true
+  },
+  "ok": true,
+  "source_type_against_survey": {
+   "added agrees": 94,
+   "parent agrees": 20385
+  }
+ },
+ "verify_store_against_R3": {
+  "absent_from_R3": 0,
+  "already_in_R3": 2804,
+  "checks": {
+   "in_R3_manifest": 2804,
+   "in_manifest_and_bytes_equal_pack_slice": 2804,
+   "info_parses_as_one_dict": 2804,
+   "info_sha1_matches_name": 2804,
+   "torrent_info_byte_identical_to_info_file": 2804,
+   "torrent_info_sha1_matches_name": 2804,
+   "torrent_parses_as_one_dict": 2804
+  },
+  "info_files": 2804,
+  "ok": true,
+  "pairs": 2804,
+  "torrent_files": 2804
+ }
+}

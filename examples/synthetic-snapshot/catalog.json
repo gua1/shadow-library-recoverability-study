@@ -1,0 +1,56 @@
+[
+ {
+  "btih": "ab46e377b60589a65eb4b08b097ddc0e7ce3d0c7",
+  "group_name": "example_alpha",
+  "data_size": 50000,
+  "obsolete": false
+ },
+ {
+  "btih": "5fb99c7b3b3b67cee6a792ad2b2436f1af5a840a",
+  "group_name": "example_alpha",
+  "data_size": 70000,
+  "obsolete": false
+ },
+ {
+  "btih": "ebb0766423fc72873205465dbdc4da90f75ab1ee",
+  "group_name": "example_alpha",
+  "data_size": 90000,
+  "obsolete": false
+ },
+ {
+  "btih": "0fe996480f4452409fa634d9e47f0e6a886f55c7",
+  "group_name": "example_alpha",
+  "data_size": 110000,
+  "obsolete": false
+ },
+ {
+  "btih": "a918f2d143978a4bb343fd95f4c951059531ad55",
+  "group_name": "example_beta",
+  "data_size": 32768,
+  "obsolete": false
+ },
+ {
+  "btih": "eb55eeb5ab48ce5593d28f38c24da783858ed442",
+  "group_name": "example_beta",
+  "data_size": 1000000,
+  "obsolete": false
+ },
+ {
+  "btih": "99031ec36dd81f0efca32a15e3068c027860dd17",
+  "group_name": "example_gamma",
+  "data_size": 1,
+  "obsolete": false
+ },
+ {
+  "btih": "9774f9ab83485748fb4c44da8fbc678a8fa1af1c",
+  "group_name": "example_gamma",
+  "data_size": 20000,
+  "obsolete": true
+ },
+ {
+  "btih": "6994fae4b05fcac9a9449cfc83d941b977616fce",
+  "group_name": "example_gamma",
+  "data_size": 30000,
+  "obsolete": true
+ }
+]
