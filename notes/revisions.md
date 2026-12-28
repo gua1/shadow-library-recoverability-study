@@ -8,6 +8,7 @@
 | 2026-12-23 | Added a repeat of the IPFS lookups, two days after the first. The pages lead with its result and keep the first run and the separate run with another client apart from it. |
 | 2026-12-24 | The code, schemas and examples are under the MIT License. |
 | 2026-12-24 | Added [case 1's background](../cases/case-1/background.md) from public sources: the shutdown, the library's stated size and the copies of its source code. Added ArchiveBot's jobs and the Wayback Machine's capture lists to related efforts. |
+| 2026-12-28 | Snapshot R3 is published, with an add-on that restores original .torrent files the library released, in [a separate repository](https://github.com/gua1/shadow-library-descriptor-snapshots). Added links to it on the study's pages. |
 
 ## Corrections made with snapshot R3
 

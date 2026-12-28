@@ -31,12 +31,13 @@ A large library of this kind can publish through several layers. So far the meth
 - [Case 1: background](cases/case-1/background.md): the shutdown, the library's stated size, and where its source code is kept
 - [Case 1: measurements](cases/case-1/measurements.md), [catalog](cases/case-1/catalog/README.md), [per-torrent table](cases/case-1/torrents.md) and [related efforts](cases/case-1/related-efforts.md)
 - [Result files](results/README.md), indexed with their SHA-256 in [results/index.json](results/index.json)
+- Snapshot R3, to download: [GitHub](https://github.com/gua1/shadow-library-descriptor-snapshots)
 - [The snapshot format](notes/snapshot-format.md) and [offline tools](tools/README.md) to check a snapshot and recount the results
 - [Revision history](notes/revisions.md)
 
 ## Boundaries
 
-No book or paper content, .torrent file or magnet link is published here, and the study has not downloaded any book or paper content. The test server that serves descriptors has only been run on closed test setups and has not been offered to the public; the study's experimental cache of recently seen peers, for finding seeders that come and go, has only been simulated. Case 1's [per-torrent table](cases/case-1/torrents.md) lists each catalog torrent's info-hash, with the size and SHA-256 of any descriptor held; it holds no descriptor itself. Nothing here identifies a peer: peers appear only as counts, per torrent or in total, and two IPFS peers are described only by how many folders they announced or said they have, whether they could be reached, and what they answered. This is an independent study.
+No book or paper content, .torrent file or magnet link is in this repository, and the study has not downloaded any book or paper content. Snapshot R3 itself, with what is needed to restore original .torrent files the library released, is published in [a separate repository](https://github.com/gua1/shadow-library-descriptor-snapshots); it is torrent metadata only. The test server that serves descriptors has only been run on closed test setups and has not been offered to the public; the study's experimental cache of recently seen peers, for finding seeders that come and go, has only been simulated. Case 1's [per-torrent table](cases/case-1/torrents.md) lists each catalog torrent's info-hash, with the size and SHA-256 of any descriptor held; the descriptors themselves are in that download. Nothing here identifies a peer: peers appear only as counts, per torrent or in total, and two IPFS peers are described only by how many folders they announced or said they have, whether they could be reached, and what they answered. This is an independent study.
 
 ## License
 

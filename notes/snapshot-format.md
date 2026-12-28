@@ -1,6 +1,6 @@
 # Snapshot format, version 1
 
-A snapshot is a folder of four files that holds verified BitTorrent descriptors and says how they relate to a pinned catalog. A descriptor is a torrent's info dictionary, byte for byte. This page is the contract for reading one, or for building one that the study's tools accept. The three snapshots of case 1 follow it, but none is published here; [a small synthetic pair](../examples/synthetic-snapshot/README.md) shows the format on invented data.
+A snapshot is a folder of four files that holds verified BitTorrent descriptors and says how they relate to a pinned catalog. A descriptor is a torrent's info dictionary, byte for byte. This page is the contract for reading one, or for building one that the study's tools accept. The three snapshots of case 1 follow it. R3 is published, in [a separate repository](https://github.com/gua1/shadow-library-descriptor-snapshots); it carries every descriptor of R1 and R2, which are not published separately. [A small synthetic pair](../examples/synthetic-snapshot/README.md) shows the format on invented data.
 
 ## The folder
 

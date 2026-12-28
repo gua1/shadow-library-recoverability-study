@@ -2,7 +2,7 @@
 
 Files for independent checking, in JSON and CSV. Every file here so far belongs to case 1. **Start at [index.json](index.json).** It lists every result file with its SHA-256, when it was produced, its basis (measured, documented, inferred or synthetic; `index` for the register of numbers), the snapshot and catalog it was computed from, and the files planned but not produced yet. Someone fetching files needs only that one address to find the rest.
 
-No file here holds a peer address, a .torrent file, a magnet link, a list of info-hashes or any snapshot manifest; the info-hashes are in case 1's [per-torrent table](../cases/case-1/torrents.md), outside this folder. Files from real data carry aggregate measurements, test conditions, outcomes and checksums. A snapshot's own files are identified here by their SHA-256 and row counts; every manifest field except the pack offset is in that table; the descriptors themselves are not.
+No file here holds a peer address, a .torrent file, a magnet link, a list of info-hashes or any snapshot manifest; the info-hashes are in case 1's [per-torrent table](../cases/case-1/torrents.md), outside this folder. Files from real data carry aggregate measurements, test conditions, outcomes and checksums. A snapshot's own files are identified here by their SHA-256 and row counts; every manifest field except the pack offset is in that table. The descriptors themselves are in snapshot R3, published in [a separate repository](https://github.com/gua1/shadow-library-descriptor-snapshots).
 
 ## Reference inputs
 
@@ -26,7 +26,7 @@ The check scripts, which are not published here:
 ## How to check a file
 
 1. Fetch `index.json` and the file, and compare the file's SHA-256 with its entry: `sha256sum <file>`.
-2. Only for someone who holds the snapshot and the check scripts, neither of which is published here: confirm that your catalog and snapshot hash to the values above. Rerunning the audit or coverage script should reproduce `restore-drill/r1audit.json` and `restore-drill/coverage.csv` exactly. Rerunning a timed or synthetic test should reproduce its outcomes, not its exact times.
+2. Only for someone who holds the snapshot and the check scripts; the scripts, and snapshots R1 and R2, are not published: confirm that your catalog and snapshot hash to the values above. Rerunning the audit or coverage script should reproduce `restore-drill/r1audit.json` and `restore-drill/coverage.csv` exactly. Rerunning a timed or synthetic test should reproduce its outcomes, not its exact times.
 3. Report a mismatch with the file name and both hashes.
 
 ## Contents
